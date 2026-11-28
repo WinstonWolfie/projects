@@ -1,5 +1,6 @@
 ---
 date: 2026-11-23
+status: not discussed
 ---
 Key points:
 
