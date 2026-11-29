@@ -4,5 +4,5 @@ status: not discussed
 ---
 Sources/inspiration:
 
-- [[The Dark Side of Mindfulness]]
+- [[The Dark Side of Mindfulness (The Atlantic)]]
 - [[Lost in Thought]]
