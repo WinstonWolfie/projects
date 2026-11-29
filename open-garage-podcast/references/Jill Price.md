@@ -1,0 +1,12 @@
+---
+date: 2026-11-29
+wp: https://en.wikipedia.org/wiki/Jill_Price
+---
+First known case of hyperthymesia, diagnosed in 2006, when she was 40 years old. Her ability to recall everything started when she was 14.
+
+Her brain resembled those with OCD.
+
+Newspaper articles about her:
+
+- [[The Woman Who Can't Forget]]
+- [[the people who never forget]]

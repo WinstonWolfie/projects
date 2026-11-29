@@ -2,6 +2,8 @@
 date: 2026-11-29
 src: https://www.wired.com/2009/03/ff-perfectmemory/
 ---
+about [[Jill Price]]
+
 # Annotations  
 (29/11/2026 20:19:20)
 
