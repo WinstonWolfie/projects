@@ -1,6 +1,6 @@
 ---
 date: 2026-11-23
-status: discussed a little bit; on hiatus for now
+status: abandoned
 desc: about how Stoicism's modern interpretation and how it deviated
 ---
 Rough outline:
