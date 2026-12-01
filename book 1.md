@@ -35,3 +35,7 @@ You know what your duties are. Take a step back, and will [[laugh at impressions
 Think about what Marcus said:
 
 > τί τοῦ ἔργου τὸ ἀφόρητον καὶ ἀνύποιστον; αἰσχυνθήσῃ γὰρ ὁμολογῆσαι. — [Meditations, 8.36](https://readaurelius.org/passage/8/36)
+
+# 2026-12-02
+
+Most of our impressions and impulses aren't examined. Memento mori: if you were to die today, will you still choose to have that impression, or be driven by that impulse?
