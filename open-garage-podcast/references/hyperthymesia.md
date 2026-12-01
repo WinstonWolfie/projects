@@ -11,9 +11,9 @@ It's a severe disruption to daily life. I was in one occasion suicidal, haunted 
 
 Neurologically:
 
-- Temporal lobe is enlarged. The hippocampus, located in the medial temporal lobe, is involved in encoding declarative memories. The temporal lobe as a whole retains those memories.
-- Caudate nucleus is also enlarged. It's primary associated with procedural memory (ie, habit formation), thus intrinsically linked with OCD.
-  - one of structures of the striatum, which is a structure of the basal ganglia
+- Temporal lobe is enlarged. The hippocampus, located in the medial temporal lobe, is involved in encoding declarative memories. The temporal lobe as a whole retains these memories.
+- [[Caudate nucleus]] is also enlarged. It's primary associated with procedural memory (ie, habit formation), thus intrinsically linked with OCD.
+  - caudate nucleus is one of structures of the [[striatum]], which is a structure of the [[basal ganglia]]
     - both are notable for motor functions. For example:
       - Huntington's disease involves damage to the striatum
       - Parkinson's disease involves degeneration of the dopamine-producing cells in the substantia nigra (a part of basal ganglia)
