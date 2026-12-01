@@ -10,3 +10,5 @@ Newspaper articles about her:
 
 - [[The Woman Who Can't Forget]]
 - [[the people who never forget]]
+
+A book about her is The Woman Who Can't Forget: The Extraordinary Story of Living with the Most Remarkable Memory Known to Science.

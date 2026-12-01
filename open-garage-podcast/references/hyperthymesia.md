@@ -7,7 +7,7 @@ Fewer than 100 people in the world were diagnosed with this.
 
 It's first known in 2006, with the case of [[Jill Price]]. Symptoms include the ability to remember extensive details of their own lives, especially events associated with a date. The action of remembering itself is OCD-like, uncontrollable, vivid, without conscious effort.
 
-It's a severe disruption to daily life. I was in one occasion suicidal, haunted by rumination. Sadly, writers cannot stop romanticising this in fictions.
+It's a severe disruption to daily life. I was in one occasion suicidal, haunted by rumination. Sadly, writers cannot stop romanticising it in fictions.
 
 Neurologically:
 

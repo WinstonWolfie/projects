@@ -2,7 +2,7 @@
 date: 2026-11-29
 status: more-or-less-researched, not discussed
 ---
-about [[hyperthymesia]]
+about [[hyperthymesia]], and memory in general
 
 Inspiration:
 - [[The Woman Who Can't Forget]]
