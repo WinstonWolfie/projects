@@ -38,4 +38,10 @@ Think about what Marcus said:
 
 # 2026-12-02
 
+## 1
+
 Most of our impressions and impulses aren't examined. Memento mori: if you were to die today, will you still choose to have that impression, or be driven by that impulse?
+
+## 2
+
+Ancient [[external]]s and modern externals aren't that different. In ancient times your stuff could get stolen. In modern times your bank or social media account could be frozen or deleted. In a word, they are simply not up to you.
