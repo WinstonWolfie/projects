@@ -9,7 +9,7 @@ layout: null
   <title>Projects</title>
 </head>
 <body>
-  {% assign project_files = site.pages | concat: site.static_files %}
+  {% assign project_files = site.pages %}
   {% assign folder_entries = "" %}
   {% for file in project_files %}
     {% assign path_parts = file.dir | split: "/" %}
