@@ -10,6 +10,7 @@ tags:
   - clippings
   - modular-arithmetic
 ---
+{% raw %}
 ![Left: Analog clock reading 9 o'clock. Right: After four hours have passed, the clock now reads 1 o'clock.](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Clock_group.svg/330px-Clock_group.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Time-keeping on this clock uses arithmetic modulo 12. Adding 4 hours to 9 o'clock gives 1 o'clock, since 13 is congruent to 1 modulo 12.
@@ -213,3 +214,4 @@ Solving a system of non-linear modular arithmetic equations is [NP-complete](htt
 [^9]: ["Euler's sum of powers conjecture"](https://rosettacode.org/wiki/Euler%27s_sum_of_powers_conjecture#QL_SuperBASIC). *rosettacode.org*. [Archived](https://web.archive.org/web/20230326025754/https://rosettacode.org/wiki/Euler%27s_sum_of_powers_conjecture#QL_SuperBASIC) from the original on 26 March 2023. Retrieved 11 November 2020.
 
 [^10]: [Garey & Johnson 1979](#CITEREFGareyJohnson1979).
+{% endraw %}
