@@ -136,18 +136,63 @@
         }
 
         const urlPattern = /https?:\/\/[^\s"'<>]+/g;
+        const wikiLinkPattern = /(!?)\[\[([^\]]+)\]\]/g;
         const frontmatterText = frontmatter[1];
-        let cursor = 0;
-        let match;
-        while ((match = urlPattern.exec(frontmatterText)) !== null) {
-          frontmatterBlock.append(document.createTextNode(frontmatterText.slice(cursor, match.index)));
-          const link = document.createElement("a");
-          link.href = match[0];
-          link.textContent = match[0];
-          frontmatterBlock.append(link);
-          cursor = match.index + match[0].length;
+        
+        // Process both URLs and wikilinks
+        const tokens = [];
+        let lastIndex = 0;
+        
+        const urlMatches = Array.from(frontmatterText.matchAll(urlPattern));
+        const wikiMatches = Array.from(frontmatterText.matchAll(wikiLinkPattern));
+        const allMatches = [...urlMatches, ...wikiMatches].sort((a, b) => a.index - b.index);
+        
+        for (const match of allMatches) {
+          if (match.index >= lastIndex) {
+            if (match.index > lastIndex) {
+              tokens.push({ type: 'text', value: frontmatterText.slice(lastIndex, match.index) });
+            }
+            if (match[0].startsWith('http')) {
+              tokens.push({ type: 'url', value: match[0] });
+            } else {
+              tokens.push({ type: 'wikilink', value: match[0], embed: match[1], target: match[2] });
+            }
+            lastIndex = match.index + match[0].length;
+          }
         }
-        frontmatterBlock.append(document.createTextNode(frontmatterText.slice(cursor)));
+        if (lastIndex < frontmatterText.length) {
+          tokens.push({ type: 'text', value: frontmatterText.slice(lastIndex) });
+        }
+        
+        for (const token of tokens) {
+          if (token.type === 'text') {
+            frontmatterBlock.append(document.createTextNode(token.value));
+          } else if (token.type === 'url') {
+            const link = document.createElement("a");
+            link.href = token.value;
+            link.textContent = token.value;
+            frontmatterBlock.append(link);
+          } else if (token.type === 'wikilink') {
+            const target = token.target.split('|')[0].trim();
+            const label = token.target.includes('|') ? token.target.split('|')[1].trim() : target;
+            if (token.embed) {
+              const image = document.createElement("img");
+              image.src = rawUrl(resolveEmbedTarget(target));
+              image.alt = label || target;
+              frontmatterBlock.append(image);
+            } else {
+              const resolvedPath = resolveWikiTarget(target);
+              if (resolvedPath) {
+                const link = document.createElement("a");
+                link.href = noteUrl(resolvedPath);
+                link.textContent = label || target;
+                frontmatterBlock.append(link);
+              } else {
+                frontmatterBlock.append(document.createTextNode(token.value));
+              }
+            }
+          }
+        }
         frontmatterBlock.hidden = false;
       })
       .catch((error) => {
