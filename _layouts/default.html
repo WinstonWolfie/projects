@@ -216,6 +216,40 @@
       wikiWarning.hidden = false;
       wikiWarning.textContent = `Unresolved wikilinks: ${Array.from(unresolvedLinks).join(", ")}`;
     }
+
+    // Convert bare URLs to clickable links
+    const urlPattern = /https?:\/\/[^\s<>"'{}|\\^`\[\]]*[^\s<>"'{}|\\^`\[\].,;:!?()]/g;
+    const urlWalker = document.createTreeWalker(noteContent, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue.includes("http://") && !node.nodeValue.includes("https://")) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return node.parentElement.closest("a, code, pre, script, style")
+          ? NodeFilter.FILTER_REJECT
+          : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const urlTextNodes = [];
+    while (urlWalker.nextNode()) {
+      urlTextNodes.push(urlWalker.currentNode);
+    }
+
+    for (const node of urlTextNodes) {
+      const text = node.nodeValue;
+      const fragment = document.createDocumentFragment();
+      let cursor = 0;
+      let match;
+      while ((match = urlPattern.exec(text)) !== null) {
+        fragment.append(document.createTextNode(text.slice(cursor, match.index)));
+        const link = document.createElement("a");
+        link.href = match[0];
+        link.textContent = match[0];
+        fragment.append(link);
+        cursor = match.index + match[0].length;
+      }
+      fragment.append(document.createTextNode(text.slice(cursor)));
+      node.parentNode.replaceChild(fragment, node);
+    }
   </script>
 </body>
 </html>
