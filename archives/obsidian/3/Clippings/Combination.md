@@ -9,8 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-{% raw %}
-
 [[combination]] More formally, a *k*-combination of a set *S* is a subset of *k* distinct elements of *S*. So, two combinations are identical [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") each combination has the same members. (The arrangement of the members in each set does not matter.) [[combination]] This formula can be derived from the fact that each *k* -combination of a set *S* of *n* members has ${\displaystyle k!}$ permutations so ${\displaystyle P_{k}^{n}=C_{k}^{n}\times k!}$ or ${\displaystyle C_{k}^{n}=P_{k}^{n}/k!}$.[^1] The set of all *k* -combinations of a set *S* is often denoted by ${\displaystyle \textstyle {\binom {S}{k}}}$.
 
 A combination is a selection of *n* things taken *k* at a time *without repetition*. To refer to combinations in which repetition is allowed, the terms *k* -combination with repetition, *k* - [multiset](https://en.wikipedia.org/wiki/Multiset "Multiset"),[^2] or *k* -selection,[^3] are often used.[^4] If, in the above example, it were possible to have two of any one kind of fruit there would be 3 more 2-selections: one with two apples, one with two oranges, and one with two pears.
@@ -280,4 +278,3 @@ $$
 [^14]: [Benjamin & Quinn 2003](#CITEREFBenjaminQuinn2003), p. 71
 
 [^15]: [Mazur 2010](#CITEREFMazur2010), p. 10 where the stars and bars are written as binary numbers, with stars = 0 and bars = 1.
-{% endraw %}

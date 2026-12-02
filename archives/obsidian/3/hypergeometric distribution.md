@@ -1,4 +1,3 @@
-{% raw %}
 The **hypergeometric distribution** is a [discrete probability distribution](https://en.wikipedia.org/wiki/Probability_distribution#Discrete_probability_distribution "Probability distribution") that describes the probability of ${\displaystyle k}$ successes in ${\displaystyle n}$ draws, *without* replacement, from a finite [population](https://en.wikipedia.org/wiki/Statistical_population "Statistical population") of size ${\displaystyle N}$ that contains exactly ${\displaystyle K}$ objects with that feature, where in each draw is either a success or a failure. In contrast, the [[binomial distribution]] describes the probability of ${\displaystyle k}$ successes in ${\displaystyle n}$ draws *with* replacement.
 
 A [random variable](https://en.wikipedia.org/wiki/Random_variable "Random variable") ${\displaystyle X}$ follows the hypergeometric distribution if its [probability mass function](https://en.wikipedia.org/wiki/Probability_mass_function "Probability mass function") is given by
@@ -36,4 +35,3 @@ The probability that exactly one of the next two cards turned is a club can be c
 The probability that both of the next two cards turned are clubs can be calculated using hypergeometric with ${\displaystyle k=2,n=2,K=9}$ and ${\displaystyle N=47}$. (about 3.33%)
 
 The probability that neither of the next two cards turned are clubs can be calculated using hypergeometric with ${\displaystyle k=0,n=2,K=9}$ and ${\displaystyle N=47}$. (about 65.03%)
-{% endraw %}
