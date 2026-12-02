@@ -1,4 +1,4 @@
----
+﻿---
 title: "Das Ei - Eine Kurzgeschichte"
 source: "https://www.youtube.com/watch?v=VmHAuMGJwe4"
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - short-story
 ---
-
 ![](https://www.youtube.com/watch?v=VmHAuMGJwe4)
 
 Das Ei

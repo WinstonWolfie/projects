@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 91 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_91
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 ON THE LESSON TO BE DRAWN FROM THE BURNING OF LYONS [^1]
 
 <sup><b>1.</b></sup> Our friend Liberalis [^2] is now downcast; for he has just heard of the fire which has wiped out the colony of Lyons. Such a calamity might upset anyone at all, not to speak of a man who dearly loves his country. But this incident has served to make him inquire about the strength of his own character, which he has trained, I suppose, just to meet situations that he thought might cause him fear. I do not wonder, however, that he was free from apprehension touching an evil so unexpected and practically unheard of as this, since it is without precedent. For fire has damaged many a city, but has annihilated none. Even when fire has been hurled against the walls by the hand of a foe, the flame dies out in many places, and although continually renewed, rarely devours so wholly as to leave nothing for the sword. Even an earthquake has scarcely ever been so violent and destructive as to overthrow whole cities. Finally, no conflagration has ever before blazed forth so savagely in any town that nothing was left for a second. <sup><b>2.</b></sup> So many beautiful buildings, any single one of which would make a single town famous, were wrecked in one night. In time of such deep peace an event has taken place worse than men can possibly fear even in time of war. Who can believe it? When weapons are everywhere at rest, and when peace prevails throughout the world, Lyons, the pride of Gaul,[^3] is missing!

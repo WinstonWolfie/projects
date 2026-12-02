@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Ench. 33
 source: "[[Enchiridion of Epictetus]]"
@@ -7,7 +7,6 @@ created: 2026-10-18
 tags:
   - review
 ---
-
 Also see:
 
 - [[Stoic principles (Waterfield translation)]]

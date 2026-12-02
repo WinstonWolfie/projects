@@ -1,4 +1,4 @@
----
+﻿---
 title: "Characteristic (algebra)"
 source: "https://en.wikipedia.org/wiki/Characteristic_(algebra)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[characteristic]]
 
 ## Motivation

@@ -1,4 +1,4 @@
----
+﻿---
 title: Kamma - Actions and Results
 source: https://www.thebuddhistsociety.org/page/kamma-actions-and-results
 author:
@@ -9,7 +9,6 @@ tags:
   - clippings
   - buddhism
 ---
-
 ![](https://www.thebuddhistsociety.org/content/library/images/wp-content/uploads/2013/03/Wheel_of_Existence.jpg)
 
 The teaching about actions and results is the Buddhist moral law of Kamma-Vipaka. Kamma (Karma in Sanskrit) is the action and Vipaka the result, though generally the word Kamma is used to cover both actions and results.

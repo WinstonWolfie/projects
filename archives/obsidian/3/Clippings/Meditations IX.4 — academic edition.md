@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations IX.4 — academic edition"
 source: "https://readaurelius.org/passage/9/4"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[whoever acts unjustly acts unjustly against himself]]
 
 Related

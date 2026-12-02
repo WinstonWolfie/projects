@@ -1,4 +1,4 @@
----
+﻿---
 title: "Volunteering in Southeast Asia: the Experience is the Reward"
 source: https://www.visitsoutheastasia.travel/activity/volunteering-in-southeast-asia-the-experience-is-the-reward/
 author:
@@ -10,7 +10,6 @@ tags:
   - travel
   - southeast-asia
 ---
-
 ![](https://www.visitsoutheastasia.travel/wp-content/uploads/2018/04/10675560175_a1240293be_k-1.jpg)
 
 Australian volunteer in Indonesia. Photo by Jennifer Owens / AusAID /Creative Commons

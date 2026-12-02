@@ -1,4 +1,4 @@
----
+﻿---
 title: "2011 : WHAT SCIENTIFIC CONCEPT WOULD IMPROVE EVERYBODY'S COGNITIVE TOOLKIT?"
 source: https://www.edge.org/responses/what-scientific-concept-would-improve-everybodys-cognitive-toolkit
 author:
@@ -9,7 +9,6 @@ tags:
   - clippings
   - cognitive-science
 ---
-
 [![timo_hannay's picture](https://www.edge.org/sites/default/files/styles/mini-thumbnail/public/member-pictures/bk_774_timo_hannay.jpg?itok=s10ZhnCG)](https://www.edge.org/memberbio/timo_hannay)
 
 [**Timo Hannay**](https://www.edge.org/memberbio/timo_hannay)

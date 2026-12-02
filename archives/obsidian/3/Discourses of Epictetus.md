@@ -1,4 +1,4 @@
----
+﻿---
 gutenberg: "[[A Selection from the Discourses of Epictetus with the Encheiridion]]"
 book-file:
   - "[[The Complete Works - Handbook, Discourses, and Fragments (Epictetus, Waterfield).epub]]"
@@ -12,5 +12,4 @@ created: 2026-09-03
 tags:
   - stoicism
 ---
-
 This one seems a bit more difficult to read than [[Enchiridion of Epictetus|Enchiridion]], also much longer. But I suppose those two are for different uses: Discourses are natural conversations recorded by [[Arrian]], Enchiridion is concise teachings.

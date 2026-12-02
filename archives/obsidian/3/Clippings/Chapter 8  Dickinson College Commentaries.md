@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chapter 8 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-8"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[wish things to happen as they do happen]]
 
 notes

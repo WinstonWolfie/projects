@@ -1,4 +1,4 @@
----
+﻿---
 title: "Zero-product property"
 source: "https://en.wikipedia.org/wiki/Zero-product_property"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zero_product_property.svg/250px-Zero_product_property.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 A zero product equation with three solutions

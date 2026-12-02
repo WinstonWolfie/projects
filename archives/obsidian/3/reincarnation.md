@@ -1,10 +1,9 @@
----
+﻿---
 wikipedia: https://en.wikipedia.org/wiki/Reincarnation
 created: 2026-09-06
 tags:
   - buddhism
 ---
-
 I used to have a reoccurring vision, usually before sleep, that I was on a guillotine being beheaded. This vision most often happens when I'm [[depression|depressed]]. Just for fun, if we think this is a vision from my past life, it would not be so far-fetched. I would definitely be with revolutionaries on any time period, and I felt like I never really spent any effort learning French.
 
 [[Tenzin Palmo]] had an interesting conversation with elderly British relatives:

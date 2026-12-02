@@ -1,4 +1,4 @@
----
+﻿---
 title: Finite integral domain
 source: https://math.stackexchange.com/questions/1556415/finite-integral-domain
 author:
@@ -10,7 +10,6 @@ description: Q&A for professional and enthusiast programmers
 tags:
   - clippings
 ---
-
 I encountered a problem:
 
 > Every finite integral domain is isomorphic to $\mathbb{ Z }_{p}.$

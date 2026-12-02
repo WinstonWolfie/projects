@@ -1,4 +1,4 @@
----
+﻿---
 title: "Seneca effect"
 source: "https://en.wikipedia.org/wiki/Seneca_effect"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://en.wikipedia.org/wiki/File:Seneca_Effect_after_H._Bardi.png)
 
 Illustration of asymmetrical growth and decline

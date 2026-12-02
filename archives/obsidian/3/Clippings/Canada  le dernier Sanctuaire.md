@@ -1,4 +1,4 @@
----
+﻿---
 title: "Canada : le dernier Sanctuaire"
 source: https://www.youtube.com/watch?v=WQEnVcPaCn0&t=1493s
 author:
@@ -12,7 +12,6 @@ tags:
   - documentary
   - wild-animal
 ---
-
 ![](https://www.youtube.com/watch?v=WQEnVcPaCn0)
 
 SOS bêtes sauvages est un documentaire qui nous amène en plein cœur des activités du Refuge Pageau et de ses employés au quotidien unique et surprenant. De l’appel d’urgence qui suit la découverte d’un animal en détresse jusqu’à son sauvetage, le film nous fait découvrir les situations auxquelles font face l’équipe, l’émotion qui entoure les interventions, ainsi que les remises en liberté, avec Marie-Frédérique, une passionnée qui s’investit pour la cause des animaux sauvages depuis son enfance.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "【Minecraft】ありきたりな歯車宇宙 #13【CreateAstral】【ゆっくり実況】"
 source: https://www.youtube.com/watch?v=nPZGXguRphA
 author:
@@ -11,7 +11,6 @@ tags:
   - ja
   - humour
 ---
-
 ![](https://www.youtube.com/watch?v=nPZGXguRphA)
 
 マインクラフトのMODパック「CreateAstral」を導入した、ゆっくり実況プレイ動画です。

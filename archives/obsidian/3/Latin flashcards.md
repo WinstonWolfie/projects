@@ -1,9 +1,8 @@
----
+﻿---
 created: 2026-10-07
 tags:
   - flashcards/la
 ---
-
 [[committendus]]::![[committendus]]
 
 <!--SR:!fsrs,2026-11-27T05:17:22.259Z,42,41.57871783,1,2,2,0,0,2026-10-16T05:17:22.259Z-->

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations X.16 — academic edition"
 source: "https://readaurelius.org/passage/10/16"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[no more talk—be one]]
 
 Related

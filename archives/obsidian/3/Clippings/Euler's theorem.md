@@ -1,4 +1,4 @@
----
+﻿---
 title: "Euler's theorem"
 source: "https://en.wikipedia.org/wiki/Euler's_theorem"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[Euler's theorem]]
 
 In 1736, [Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler "Leonhard Euler") published a proof of [Fermat's little theorem](https://en.wikipedia.org/wiki/Fermat's_little_theorem "Fermat's little theorem") [^1] (stated by [Fermat](https://en.wikipedia.org/wiki/Pierre_de_Fermat "Pierre de Fermat") without proof), which is the restriction of Euler's theorem to the case where n is a prime number. Subsequently, Euler presented other proofs of the theorem, culminating with his paper of 1763, in which he proved a generalization to the case where n is not prime.[^2]

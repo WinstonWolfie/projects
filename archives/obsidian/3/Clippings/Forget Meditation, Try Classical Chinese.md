@@ -1,4 +1,4 @@
----
+﻿---
 title: Forget Meditation, Try Classical Chinese
 source: https://www.oldnorthwhale.com/p/forget-meditation-try-classical-chinese
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - lzh
 ---
-
 Contemporary wellness culture prescribes a singular cure for modern anxiety: “clear the mind.”
 
 For the hyper-active modern intellect, this is often a trap. The brain, trained by years of dopamine loops to seek, define, and categorize, does not resemble a clear sky. When the modern mind attempts to “do nothing,” the neural circuitry rebels and screams for input.

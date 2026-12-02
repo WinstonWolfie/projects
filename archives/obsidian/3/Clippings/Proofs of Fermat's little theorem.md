@@ -1,4 +1,4 @@
----
+﻿---
 title: "Proofs of Fermat's little theorem"
 source: "https://en.wikipedia.org/wiki/Proofs_of_Fermat%27s_little_theorem"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 This article collects together a variety of [proofs](https://en.wikipedia.org/wiki/Mathematical_proof "Mathematical proof") of [Fermat's little theorem](https://en.wikipedia.org/wiki/Fermat's_little_theorem "Fermat's little theorem"), which states that
 
 ${\displaystyle a^{p}\equiv a{\pmod {p}}}$

@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations II.10 — academic edition
 source: https://readaurelius.org/passage/2/10
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 Related
 
 TERM

@@ -1,7 +1,6 @@
----
+﻿---
 mathLink: $P(n,k)$
 ---
-
 A $k$-permutation of $n$ (aka [partial permutation](https://en.wikipedia.org/wiki/Partial_permutation#Restricted_partial_permutations "Partial permutation")) means an ordered arrangement of a $k$-element subset of an $n$-set. The number of such $k$-permutations of $n$ is computed by the formula:
 
 $$

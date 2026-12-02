@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations I.5 — academic edition"
 source: "https://readaurelius.org/passage/1/5"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 George Long · 1862EN · Long
 
 From my governor<sup class="fn-mark t-trans" data-fn-key="6" data-fn-num="1">1</sup>, to be neither of the green nor of the blue party at the games in the Circus<sup class="fn-mark t-trans" data-fn-key="7" data-fn-num="2">2</sup>, nor a partizan either of the Parmularius or the Scutarius at the gladiators' fights; from him too I learned endurance of labour, and to want little, and to work with my own hands, and not to meddle with other people's affairs, and not to be ready to listen to slander.

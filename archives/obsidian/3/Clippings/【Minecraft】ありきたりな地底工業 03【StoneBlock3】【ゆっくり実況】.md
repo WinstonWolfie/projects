@@ -1,4 +1,4 @@
----
+﻿---
 title: "【Minecraft】ありきたりな地底工業 #03【StoneBlock3】【ゆっくり実況】"
 source: https://www.youtube.com/watch?v=CUB3BOmLM98
 author:
@@ -11,7 +11,6 @@ tags:
   - ja
   - humour
 ---
-
 ![](https://www.youtube.com/watch?v=CUB3BOmLM98)
 
 マインクラフトのMODパック「StoneBlock3」を導入した、ゆっくり実況プレイ動画です。

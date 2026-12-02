@@ -1,4 +1,4 @@
----
+﻿---
 title: "Binary operation"
 source: "https://en.wikipedia.org/wiki/Binary_operation"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Binary_operations_as_black_box.svg/250px-Binary_operations_as_black_box.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 A binary operation {\\displaystyle \\circ } is a rule for combining the arguments {\\displaystyle x} and {\\displaystyle y} to produce {\\displaystyle x\\circ y}

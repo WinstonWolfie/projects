@@ -1,4 +1,4 @@
----
+﻿---
 title: "Euler's totient function"
 source: "https://en.wikipedia.org/wiki/Euler's_totient_function"
 author:

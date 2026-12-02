@@ -1,4 +1,4 @@
----
+﻿---
 title: "Cartesian product"
 source: "https://en.wikipedia.org/wiki/Cartesian_product"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cartesian_Product_qtl1.svg/250px-Cartesian_Product_qtl1.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 [[Cartesian product]]

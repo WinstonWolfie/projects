@@ -1,4 +1,4 @@
----
+﻿---
 title: "GF(2)"
 source: "https://en.wikipedia.org/wiki/GF(2)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[finite field of order 2]]
 
 Notations **Z** <sub>2</sub> and ${\displaystyle \mathbb {Z} _{2}}$ may be encountered although they can be confused with the notation of [2-adic integers](https://en.wikipedia.org/wiki/P-adic_integer "P-adic integer").

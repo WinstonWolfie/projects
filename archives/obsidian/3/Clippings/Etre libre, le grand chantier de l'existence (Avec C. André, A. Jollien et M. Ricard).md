@@ -1,4 +1,4 @@
----
+﻿---
 title: Etre libre, le grand chantier de l'existence (Avec C. André, A. Jollien et M. Ricard)
 source: https://www.youtube.com/watch?v=o7-D4iagd5k&list=WL&index=1&t=1174s
 author:
@@ -11,7 +11,6 @@ description: « Être libre, le grand chantier de l’existence », une confére
 tags:
   - clippings
 ---
-
 ![](https://www.youtube.com/watch?v=o7-D4iagd5k)
 
 « Être libre, le grand chantier de l’existence », une conférence de Matthieu Ricard, Alexandre Jollien et Christophe André enregistrée au Palais des Congrès de Paris le 1er février 2019.

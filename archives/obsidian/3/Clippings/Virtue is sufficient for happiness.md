@@ -1,4 +1,4 @@
----
+﻿---
 title: "Virtue is sufficient for happiness"
 source: "https://readaurelius.org/dogma/virtue-is-sufficient"
 author:
@@ -10,7 +10,6 @@ description: "Virtue is sufficient for happiness"
 tags:
   - "clippings"
 ---
-
 Appears in **52**
 
 Related **3**

@@ -1,11 +1,10 @@
----
+﻿---
 source: "[[How to Read a Book.epub#cfi=/6/116!/4[TI1E0-2148a5cb20e6432191e13e6b5de62442]/24/4/1:0&end=/6/116!/4[TI1E0-2148a5cb20e6432191e13e6b5de62442]/856/2/1:11]]"
 related: "[[A spreadsheet of the Great Books of the Western World]]"
 created: 2026-07-27
 tags:
   - reading-list
 ---
-
 Titles included in [[Great Books of The Western World]] are identified by a single asterisk; authors represented in Gateway to the Great Books are identified by a double asterisk.
 
 1\. Homer (9th century B.C.?)

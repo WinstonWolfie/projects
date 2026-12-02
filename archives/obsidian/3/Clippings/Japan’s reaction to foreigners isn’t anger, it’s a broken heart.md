@@ -1,4 +1,4 @@
----
+﻿---
 title: Japan’s reaction to foreigners isn’t anger, it’s a broken heart
 source: https://intojapan.substack.com/p/japan-foreign-resident-broken-heart
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - japan
 ---
-
 ![](https://substackcdn.com/image/fetch/$s_!ARPK!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd45d95f8-b8bd-4bd2-81e5-6f14c392af56_1800x1200.jpeg)
 
 The last few months have been a difficult time for Japan’s foreign residents. You can barely switch on the news or scan through your YouTube stream without learning about some new obstacle placed in their path, from increased visa fees to new language requirements. You quickly get the feeling that the nation’s leaders are on the warpath, venting their anger at immigrants. But a recent trip to Japan’s rural climes tells a different story.

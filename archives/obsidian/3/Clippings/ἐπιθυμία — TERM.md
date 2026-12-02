@@ -1,4 +1,4 @@
----
+﻿---
 title: ἐπιθυμία — TERM
 source: https://readaurelius.org/term/epithymia
 author:
@@ -9,7 +9,6 @@ description: desire, appetite, craving
 tags:
   - clippings
 ---
-
 RU
 
 вожделение, страстное желание, влечение

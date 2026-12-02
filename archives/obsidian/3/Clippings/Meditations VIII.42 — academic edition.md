@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations VIII.42 — academic edition
 source: https://readaurelius.org/passage/8/42
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[I have never deliberately hurt anyone else]]
 
 Related

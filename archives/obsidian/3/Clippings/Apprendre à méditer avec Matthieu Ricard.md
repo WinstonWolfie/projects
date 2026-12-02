@@ -1,4 +1,4 @@
----
+﻿---
 title: Apprendre à méditer avec Matthieu Ricard
 source: https://www.youtube.com/watch?v=0FAz5XF6s78
 author:
@@ -12,7 +12,6 @@ tags:
   - fr
   - meditation
 ---
-
 ![](https://www.youtube.com/watch?v=0FAz5XF6s78)
 
 Enseignements complets mais exprimés clairement par Matthieu Ricard !

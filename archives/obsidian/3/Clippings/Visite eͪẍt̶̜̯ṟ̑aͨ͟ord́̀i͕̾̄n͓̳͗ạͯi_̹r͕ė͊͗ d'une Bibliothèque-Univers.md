@@ -1,4 +1,4 @@
----
+﻿---
 title: Visite eͪẍt̶̜̯ṟ̑aͨ͟ord́̀i͕̾̄n͓̳͗ạͯi_̹r͕ė͊͗ d'une Bibliothèque-Univers.
 source: https://www.youtube.com/watch?v=foabbu6v7ok
 author:
@@ -9,7 +9,6 @@ description: "Pour explorer les tréfonds d’internet avec Opera, rendez-vous i
 tags:
   - clippings
 ---
-
 ![](https://www.youtube.com/watch?v=foabbu6v7ok)
 
 Pour explorer les tréfonds d’internet avec Opera, rendez-vous ici : https://opr.as/Opera-browser-egoone

@@ -1,11 +1,10 @@
----
+﻿---
 description: Some thoughts on the games I liked
 published-url: https://opengarage.substack.com/p/theory-of-fun
 created: 2026-10-20
 tags:
   - essay
 ---
-
 I care much about fun. In my lifetime I played many games and read many books. In the end, what mattered was the experience, not whatever my end goal might be. So, realising this more and more, I began to drop goals, instead just listening to myself in the present moment.
 
 Being good at something makes it fun. I remember playing [[Street Fighter 4]], I was rather good at combos, sucked at real matches, but I had fun. More like [[addiction]], perhaps, yet I don't find many lingering bad effects, ten years later.

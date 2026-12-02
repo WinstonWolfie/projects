@@ -1,4 +1,4 @@
----
+﻿---
 title: "Commutative ring"
 source: "https://en.wikipedia.org/wiki/Commutative_ring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[commutative ring]] Complementarily, [noncommutative algebra](https://en.wikipedia.org/wiki/Noncommutative_algebra "Noncommutative algebra") is the study of ring properties that are not specific to commutative rings. This distinction results from the high number of fundamental properties of commutative rings that do not extend to noncommutative rings.
 
 Commutative rings appear in the following chain of [class inclusions](https://en.wikipedia.org/wiki/Subclass_(set_theory) "Subclass (set theory)"):

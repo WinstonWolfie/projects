@@ -1,4 +1,4 @@
----
+﻿---
 title: An American-Muslim comedian on being typecast as a terrorist
 source: https://www.youtube.com/watch?v=QeBuWVkUL4A&list=PLoNZzFaplPoCNWxFmvwtSV59e6DgAdRQ5
 author:
@@ -12,7 +12,6 @@ tags:
   - islam
   - comedian
 ---
-
 ![](https://www.youtube.com/watch?v=QeBuWVkUL4A)
 
 Ahmed Ahmed explains the challenges that are specific to a Muslim-American comedian.

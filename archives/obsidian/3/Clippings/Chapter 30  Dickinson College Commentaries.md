@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chapter 30 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-30"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 30.1 [[Epictetus on relations]]
 
 notes

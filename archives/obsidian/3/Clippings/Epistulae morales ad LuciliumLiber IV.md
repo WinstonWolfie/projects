@@ -1,4 +1,4 @@
----
+﻿---
 title: "Epistulae morales ad Lucilium/Liber IV"
 source: "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IV"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 | [Liber III](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_III "Epistulae morales ad Lucilium/Liber III") | [Liber V](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_V "Epistulae morales ad Lucilium/Liber V") |
 | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 |                                                                                                                               |                                                                                                                         |

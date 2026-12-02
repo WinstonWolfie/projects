@@ -1,4 +1,4 @@
----
+﻿---
 title: Warum Solo-Gaming "GESUND" ist (laut Wissenschaft)
 source: https://www.youtube.com/watch?v=JCitsvO7Ol8
 author:
@@ -12,7 +12,6 @@ tags:
   - video-game
   - mental-health
 ---
-
 ![](https://www.youtube.com/watch?v=JCitsvO7Ol8)
 
 Solo Gaming ist nicht das Problem – es ist Teil der Lösung. In diesem Video zeige ich dir, was Hunderte von wissenschaftlichen Studien aus Oxford, Rochester, Genf und anderen Universitäten wirklich über Singleplayer-Games sagen: Weniger Stress, bessere Kognition, Hilfe bei Depression – und ja, ein Videospiel ist offizielle medizinische Empfehlung für Therapie.

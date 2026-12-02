@@ -1,4 +1,4 @@
----
+﻿---
 title: "Dedekind cut"
 source: "https://en.wikipedia.org/wiki/Dedekind_cut"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[Dedekind cut]]
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[Dedekind cut]] A Dedekind cut is a [partition](https://en.wikipedia.org/wiki/Partition_of_a_set "Partition of a set") of the rational numbers into two nonempty [sets](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") *A* and *B*, such that each element of *A* is less than every element of *B*, and *A* contains no [greatest element](https://en.wikipedia.org/wiki/Greatest_element "Greatest element"). The set *B* may or may not have a smallest element among the rationals. If *B* has a smallest element among the rationals, the cut corresponds to that rational. Otherwise, that cut defines a unique [irrational number](https://en.wikipedia.org/wiki/Irrational_number "Irrational number") which, loosely speaking, fills the "gap" between *A* and *B*.[^3] In other words, *A* contains every rational number less than the cut, and *B* contains every rational number greater than or equal to the cut. An irrational cut is equated to an irrational number which is in neither set. Every real number, rational or not, is equated to one and only one cut of rationals.[^3]

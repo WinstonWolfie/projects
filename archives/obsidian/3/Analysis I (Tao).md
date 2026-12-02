@@ -1,4 +1,4 @@
----
+﻿---
 book-file: "[[Analysis I (Tao).pdf]]"
 solutions: https://taoanalysis.wordpress.com/analysis-i-exercises/
 lean: https://github.com/teorth/analysis
@@ -10,5 +10,4 @@ created: 2026-08-20
 tags:
   - analysis
 ---
-
 My notes: [[formal ways to prove or define obvious things]].

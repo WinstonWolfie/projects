@@ -1,4 +1,4 @@
----
+﻿---
 title: The Last True Hermit Survived Alone for 27 Years
 source: https://www.youtube.com/watch?v=uFcbAllQmxc
 author:
@@ -11,7 +11,6 @@ tags:
 related:
   - "[[The Last True Hermit Was Alone for 27 Years]]"
 ---
-
 ![](https://www.youtube.com/watch?v=uFcbAllQmxc)
 
 For decades, the residents of Maine’s Kennebec Valley believed that the North Pond Hermit was a myth. According to local lore, a hermit had been living undetected in the woods since the 1980s; every so often, he would break into seasonal cabins to steal food and other resources. But no one could prove the hermit’s existence—if he was out there, he had taken great pains to guarantee his isolation.

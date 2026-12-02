@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - πρόχειρον
 title: Procheiron — keeping the teachings ready to hand
@@ -11,7 +11,6 @@ description: Procheiron — keeping the teachings ready to hand
 tags:
   - clippings
 ---
-
 Appears in **46**
 
 Related **0**

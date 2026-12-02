@@ -1,4 +1,4 @@
----
+﻿---
 title: "Dharma"
 source: "https://en.wikipedia.org/wiki/Dharma"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ***Dharma*** ([/ ˈ d ɑːr m ə /](https://en.wikipedia.org/wiki/Help:IPA/English "Help:IPA/English"); [Sanskrit](https://en.wikipedia.org/wiki/Sanskrit_language "Sanskrit language"): [धर्म](https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE#Sanskrit "wikt:धर्म"), pronounced [\[dʱɐrmɐ\]](https://en.wikipedia.org/wiki/Help:IPA/Sanskrit "Help:IPA/Sanskrit") ) is a key concept in various [Indian-origin religions](https://en.wikipedia.org/wiki/Indian_religions "Indian religions"). The term *dharma* does not have a single, clear [translation](https://en.wikipedia.org/wiki/Untranslatability "Untranslatability") and conveys a multifaceted idea. Etymologically, it comes from the Sanskrit *dhr-*, meaning *to hold* or *to support*, thus referring to the law that sustains things—from one's life to society, and to the universe at large. Most commonly, dharma refers to an individual's moral responsibilities or duties; the dharma of a farmer differs from the dharma of a soldier, thus making the concept a dynamic one. The antonym of dharma is *[adharma](https://en.wikipedia.org/wiki/Adharma "Adharma")*.
 
 In [Hinduism](https://en.wikipedia.org/wiki/Hinduism "Hinduism"), *dharma* denotes behaviours that are considered to be in accord with *[Ṛta](https://en.wikipedia.org/wiki/%E1%B9%9Ata "Ṛta")* —the "order and custom" that makes [life](https://en.wikipedia.org/wiki/Life "Life") and the universe possible.[^1] This includes duties, rights, laws, conduct, virtues, and ethics, forming the "righteous way of living", which differs depending on one's identity, gender, and stage of life. The concept of *dharma* appears in the earliest Vedic texts, and its meaning and conceptual scope has evolved over several millennia. *Dharma* is believed to have a transtemporal validity, and is one of the [puruṣārthas](https://en.wikipedia.org/wiki/Puru%E1%B9%A3%C4%81rtha "Puruṣārtha").

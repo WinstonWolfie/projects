@@ -1,4 +1,4 @@
----
+﻿---
 title: Bézout's identity
 source: https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - number-theory
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), **Bézout's identity** (also called **Bézout's lemma**), named after [Étienne Bézout](https://en.wikipedia.org/wiki/%C3%89tienne_B%C3%A9zout "Étienne Bézout") who proved it for polynomials, is a [theorem](https://en.wikipedia.org/wiki/Theorem "Theorem") which relates two arbitrary [integers](https://en.wikipedia.org/wiki/Integers "Integers") with their [greatest common divisor](https://en.wikipedia.org/wiki/Greatest_common_divisor "Greatest common divisor"). The theorem's statement is as follows:
 
 **Bézout's identity** —[[Bézout's identity]] Moreover, the integers of the form *az* + *bt* are exactly the multiples of *d*.

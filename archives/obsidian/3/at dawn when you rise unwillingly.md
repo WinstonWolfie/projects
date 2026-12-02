@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Med. 5.1
 source: "[[Meditations]]"
@@ -11,7 +11,6 @@ sr-due: 2026-11-16
 sr-interval: 2
 sr-ease: 130
 ---
-
 Also see: [[at dawn when you are reluctant to get up (Waterfield translation)]]
 
 > At dawn, when you rise unwillingly, let this be ready to hand: I am rising to the work of a human being. Why then am I discontented, if I am going out to do the things for which I exist and for which I was brought into the world? Or was I fashioned for this — to lie under the blankets and keep myself warm? "But this is pleasanter." So were you made to take your pleasure, and not at all for action, for the exertion of your powers? Do you not see the little plants, the little birds, the ants, the spiders, the bees, each doing its own work, each helping as it can to frame the order of the world? And are you unwilling to do the work of a human being — do you not hasten to what is according to your own nature?

@@ -1,4 +1,4 @@
----
+﻿---
 title: συγγενής — TERM
 source: https://readaurelius.org/term/syngenes
 author:
@@ -9,7 +9,6 @@ description: kindred, akin
 tags:
   - clippings
 ---
-
 RU
 
 родственный, родной, сородич

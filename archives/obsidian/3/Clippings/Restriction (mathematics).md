@@ -1,4 +1,4 @@
----
+﻿---
 title: "Restriction (mathematics)"
 source: "https://en.wikipedia.org/wiki/Restriction_(mathematics)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[restriction]]
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[restriction]]

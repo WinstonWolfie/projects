@@ -1,4 +1,4 @@
----
+﻿---
 title: "Ahmed Ahmed - Let Freedom Laugh! The Bill of Rights Comedy Concert"
 source: "https://www.youtube.com/watch?v=0khcISM2FyM"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "stand-up"
 ---
-
 ![](https://www.youtube.com/watch?v=0khcISM2FyM)
 
 Standup Comedian Ahmed Ahmed's segment on Lewis Black's "Let Freedom Laugh!" concert.

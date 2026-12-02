@@ -1,4 +1,4 @@
----
+﻿---
 title: "A 97-Year-Old Philosopher Ponders Life and Death: 'What Is the Point?'"
 source: https://www.theatlantic.com/video/index/604840/being-97/
 author:
@@ -13,7 +13,6 @@ related:
   - "[[A 97-Year-Old Philosopher Faces His Own Death]]"
   - "[[Herbert Fingarette]]"
 ---
-
 In his 1996 [book](https://www.amazon.com/Death-Philosophical-Soundings-Herbert-Fingarette/dp/0812693302) about death, Herbert Fingarette argued that fearing one’s own demise was irrational. When you die, he wrote, “there is nothing.” Why should we fear the absence of being when we won’t be there ourselves to suffer it?
 
 Twenty years later, facing his own mortality, the philosopher realized that he’d been wrong. Death began to frighten him, and he couldn’t think himself out of it. Fingarette, who for 40 years taught philosophy at the University of California at Santa Barbara, had also written extensively on [self-deception](https://www.amazon.com/exec/obidos/ASIN/B003AU4DQ4). Now, at 97, he wondered whether he’d been deceiving himself about the meaning of life and death.

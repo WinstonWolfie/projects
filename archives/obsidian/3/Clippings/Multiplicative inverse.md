@@ -1,4 +1,4 @@
----
+﻿---
 title: "Multiplicative inverse"
 source: "https://en.wikipedia.org/wiki/Multiplicative_inverse"
 author:

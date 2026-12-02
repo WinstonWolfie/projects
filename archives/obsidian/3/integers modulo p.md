@@ -1,7 +1,6 @@
----
+﻿---
 mathLink: $\mathbb Z/p\mathbb Z$
 ---
-
 $p$ is a [[prime number]].
 
 $\mathbb Z/p\mathbb Z$ is a [[defining a field from a ring]]. Proof:

@@ -1,4 +1,4 @@
----
+﻿---
 title: The Unending Violence of Vincent van Gogh
 source: https://www.youtube.com/watch?v=GgikYwXb55k
 author:
@@ -12,7 +12,6 @@ tags:
 related:
   - "[[Vincent van Gogh]]"
 ---
-
 ![](https://www.youtube.com/watch?v=GgikYwXb55k)
 
 Find the full, uncensored versions of my essays and more at: https://horses.land/

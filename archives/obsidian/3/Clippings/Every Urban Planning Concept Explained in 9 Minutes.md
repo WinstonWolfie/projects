@@ -1,4 +1,4 @@
----
+﻿---
 title: Every Urban Planning Concept Explained in 9 Minutes
 source: https://www.youtube.com/watch?v=Pj1vNBdQ2GA
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - urban-design
 ---
-
 ![](https://www.youtube.com/watch?v=Pj1vNBdQ2GA)
 
 Have you ever been stuck in traffic and wondered why your city spent millions on a highway that just made things worse? Or why you have to drive 15 minutes just to buy milk, or why your daily commute feels like torture? These aren't accidents. In this video, as a real urban planner, I clearly explain every urban planning concept that shapes your life. We'll explore why some cities thrive while others fail, and how these concepts decide whether your city is a paradise or a hell.

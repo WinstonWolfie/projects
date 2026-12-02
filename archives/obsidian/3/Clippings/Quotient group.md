@@ -1,4 +1,4 @@
----
+﻿---
 title: "Quotient group"
 source: "https://en.wikipedia.org/wiki/Quotient_group"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In the branch of [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics") known as [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a **quotient group** or **factor group** is a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") obtained by aggregating similar elements of a larger group using an [equivalence relation](https://en.wikipedia.org/wiki/Equivalence_relation "Equivalence relation") that preserves some of the group structure (the rest of the structure is "factored out").
 
 For example, the [cyclic group](https://en.wikipedia.org/wiki/Cyclic_group "Cyclic group") of [addition modulo *n*](https://en.wikipedia.org/wiki/Modular_arithmetic "Modular arithmetic") can be obtained from the group of [integers](https://en.wikipedia.org/wiki/Integer "Integer") under addition by identifying elements that differ by a multiple of ${\displaystyle n}$ and defining a group structure that operates on each such class (known as a [congruence class](https://en.wikipedia.org/wiki/Congruence_class "Congruence class")) as a single entity.

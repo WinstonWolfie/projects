@@ -1,4 +1,4 @@
----
+﻿---
 title: "Invariant (mathematics)"
 source: "https://en.wikipedia.org/wiki/Invariant_(mathematics)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://en.wikipedia.org/wiki/File:Wallpaper_group-p2-3.jpg)
 
 A wallpaper is invariant under some transformations. This one is invariant under horizontal and vertical translation, as well as rotation by 180° (but not under reflection).

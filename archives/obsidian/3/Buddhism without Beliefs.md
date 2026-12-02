@@ -1,4 +1,4 @@
----
+﻿---
 full-title: "Buddhism without Beliefs: A Contemporary Guide to Awakening"
 book-file:
   - "[[Buddhism without Beliefs.epub]]"
@@ -9,5 +9,4 @@ created: 2026-08-16
 tags:
   - buddhism
 ---
-
 This book is remarkably short, perhaps can be read under an hour, and is split into three big parts, each having one-word chapters, so it's easy to look up stuff. No jargons too.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "I Was Almost A School Shooter | Aaron Stark | TEDxBoulder"
 source: "https://www.youtube.com/watch?v=azRl1dI-Cts&t=322s"
 author:
@@ -9,7 +9,6 @@ description: "After growing up in painful, abusive conditions, Aaron Stark was o
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=azRl1dI-Cts)
 
 After growing up in painful, abusive conditions, Aaron Stark was on his way to an atrocity, until simple acts of kindness changed his life forever. What is causing the rise of violence and are our current fears and solutions just making it worse? My name is Aaron stark. I am 39 years old with 4 children, 2 cats, one dog, and a beautiful wife. I am a stay at home dad; my wife is the breadwinner of the family. I am a comic book fan, a pop culture junkie, and a lover of the sciences. I have more knowledge about superheros, pro wrestling, and comedy than anyone really has a right to. After growing up in very abusive and violent circumstances followed by over a decade if personal recovery, I am now a happy family man. I recently shred a very personal story of my triumph over my past, and it has changed my life forever. My mission is to let people know that no matter how dark it may seem, there is light coming. We really are not alone. This talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at https://www.ted.com/tedx

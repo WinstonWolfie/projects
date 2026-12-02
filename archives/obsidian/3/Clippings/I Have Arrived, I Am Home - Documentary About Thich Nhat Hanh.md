@@ -1,4 +1,4 @@
----
+﻿---
 title: I Have Arrived, I Am Home - Documentary About Thich Nhat Hanh
 source: https://www.youtube.com/watch?v=mkJLqq6j0Ic
 author:
@@ -16,7 +16,6 @@ sr-due: 2026-12-18
 sr-interval: 40
 sr-ease: 250
 ---
-
 ![](https://www.youtube.com/watch?v=mkJLqq6j0Ic)
 
 Made specially for the first anniversary of the passing of Zen Master Thich Nhat Hanh, "I Have Arrived, I Am Home" is a new documentary from filmmaker Max Pugh (A Cloud Never Dies, Walk With Me). The film includes footage and commentary on Thich Nhat Hanh's return to his native Vietnam, where he lived from 2018 until his passing on 22 January 2022. It also traces his continuation through monastic and lay students at Plum Village practice centers around the world.

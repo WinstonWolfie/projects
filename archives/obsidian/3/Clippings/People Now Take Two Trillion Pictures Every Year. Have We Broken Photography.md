@@ -1,4 +1,4 @@
----
+﻿---
 title: People Now Take Two Trillion Pictures Every Year. Have We Broken Photography?
 source: https://www.michaeljensen.com/p/people-now-take-two-trillion-pictures
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - photography
 ---
-
 *[For the audio version of this article, read by the author, go here.](https://open.substack.com/pub/brentandmichaelaregoingplaces/p/people-now-take-two-trillion-pictures?r=hijsj&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)*
 
 ---

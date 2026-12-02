@@ -1,4 +1,4 @@
----
+﻿---
 title: Why Was Van Gogh's Career a Failure?
 source: https://www.youtube.com/watch?v=hHDwU_h5IyE
 author:
@@ -12,7 +12,6 @@ tags:
 related:
   - "[[Vincent van Gogh]]"
 ---
-
 ![](https://www.youtube.com/watch?v=hHDwU_h5IyE)
 
 Van Gogh is one of the most lauded artists on Earth, yet his lifetime was one of misery and obscurity. So why was his art career such a failure, and how did he become the international superstar he is today? That is what we'll explore in this episode of SideQuest.

@@ -1,4 +1,4 @@
----
+﻿---
 title: The Art of Being Peace | Dharma Talk by Thich Nhat Hanh, 2008 05 13
 source: https://www.youtube.com/watch?v=eh2G6_1i6tA&t=2949s
 author:
@@ -11,7 +11,6 @@ tags:
   - clippings
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=eh2G6_1i6tA)
 
 For the Fifth International Buddhist Conference in May 2008, the Venerable Zen Master Thich Nhat Hanh was invited to offer the opening keynote address. The event took place at the National Convention Center, Hanoi, Vietnam with the theme Buddhist Contribution to Building a Just, Democratic and Civilized Society. Hosted by the Socialist Republic of Vietnam and co-organized by International Organizing Vietnam Buddhist Sangha and National Coordinating Committee for the United Nations Day of Vesak. The date is May 13, 2008 and the talk is 53-minutes.

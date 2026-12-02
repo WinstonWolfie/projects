@@ -1,4 +1,4 @@
----
+﻿---
 title: "Kallithea: Best Neighborhood in Athens?!"
 source: https://www.youtube.com/watch?v=2l_vmAam8AQ
 author:
@@ -11,7 +11,6 @@ tags:
   - street-interview
   - el
 ---
-
 ![](https://www.youtube.com/watch?v=2l_vmAam8AQ)
 
 Easy Greek 223: We recently explored Kallithea, one of Athens' largest and most popular neighborhoods. We visited shops and talked to passers by...

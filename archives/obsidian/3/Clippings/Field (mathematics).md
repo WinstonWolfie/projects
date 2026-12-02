@@ -1,4 +1,4 @@
----
+﻿---
 title: "Field (mathematics)"
 source: "https://en.wikipedia.org/wiki/Field_(mathematics)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![Diagram of symbols of arithmetic operations](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Arithmetic_operations.svg/250px-Arithmetic_operations.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 A field is an algebraic structure that is closed under the four usual arithmetic operations.

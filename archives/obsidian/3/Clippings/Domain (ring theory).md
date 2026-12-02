@@ -1,4 +1,4 @@
----
+﻿---
 title: "Domain (ring theory)"
 source: "https://en.wikipedia.org/wiki/Domain_(ring_theory)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[domain]][^1] [^2] Mathematical literature contains multiple variants of the definition of "domain".[^3]
 
 [[domain]]

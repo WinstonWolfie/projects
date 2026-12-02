@@ -1,4 +1,4 @@
----
+﻿---
 title:
 source: https://math.stackexchange.com/questions/3646677/is-complex-mathbbc-a-galois-extension-of-rationals-mathbbq
 author:
@@ -9,7 +9,6 @@ description: Q&A for professional and enthusiast programmers
 tags:
   - clippings
 ---
-
 I would like to ask the following:
 
 > Is $\mathbb{C}$ the Galois extension of $\mathbb{Q}?$

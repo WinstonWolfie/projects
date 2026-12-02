@@ -1,4 +1,4 @@
----
+﻿---
 title: "Survivre par -40°C : Les enfants des égouts de Mongolie | Documentaire Extrême Pauvreté"
 source: https://www.youtube.com/watch?v=KFYJTITi3XE
 author:
@@ -13,7 +13,6 @@ tags:
   - poverty
   - fr
 ---
-
 ![](https://www.youtube.com/watch?v=KFYJTITi3XE)
 
 Dans la capitale la plus froide du monde, des enfants abandonnés doivent vivre dans les égouts et les canalisations souterraines pour survivre à des températures mortelles. Suivez leur combat quotidien poignant pour rester en vie à Oulan-Bator.

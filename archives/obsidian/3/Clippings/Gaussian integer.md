@@ -1,4 +1,4 @@
----
+﻿---
 title: Gaussian integer
 source: https://en.wikipedia.org/wiki/Gaussian_integer
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 In [number theory](https://en.wikipedia.org/wiki/Number_theory "Number theory"), [[Gaussian integer]] [^1]
 
 Gaussian integers share many properties with integers: they form a [Euclidean domain](https://en.wikipedia.org/wiki/Euclidean_domain "Euclidean domain"), and thus have a [Euclidean division](https://en.wikipedia.org/wiki/Euclidean_division "Euclidean division") and a [Euclidean algorithm](https://en.wikipedia.org/wiki/Euclidean_algorithm "Euclidean algorithm"); this implies [unique factorization](https://en.wikipedia.org/wiki/Unique_factorization "Unique factorization") and many related properties. However, Gaussian integers do not have a [total order](https://en.wikipedia.org/wiki/Total_order "Total order") that respects arithmetic.

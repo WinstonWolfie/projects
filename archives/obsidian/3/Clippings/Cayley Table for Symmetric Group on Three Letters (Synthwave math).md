@@ -1,4 +1,4 @@
----
+﻿---
 title: Cayley Table for Symmetric Group on Three Letters (Synthwave math)
 source: https://www.youtube.com/watch?v=0sMj_l32u44
 author:
@@ -11,7 +11,6 @@ tags:
   - abstract-algebra
   - combinatorics
 ---
-
 ![[symmetric-group-S3.png|187]]
 
 ![](https://www.youtube.com/watch?v=0sMj_l32u44)

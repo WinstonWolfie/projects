@@ -1,4 +1,4 @@
----
+﻿---
 title: "Hoi An itinerary: How many days should you spend in Hoi An?"
 source: https://www.emmasdaydream.com/blog/how-many-days-should-you-spend-in-hoi-an
 author:
@@ -12,7 +12,6 @@ tags:
   - travel
   - southeast-asia
 ---
-
 ![How Many Days should you spend in Hoi An?](https://images.squarespace-cdn.com/content/v1/63815c61c135605dd766f8d2/48f38982-67fe-4dba-b71f-2b580ce38b20/D572FCE1-7D22-4D0D-8140-124D6B17ED5D.JPG?format=2500w)
 
 How Many Days should you spend in Hoi An?

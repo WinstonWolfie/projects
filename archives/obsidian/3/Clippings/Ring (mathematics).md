@@ -1,4 +1,4 @@
----
+﻿---
 title: Ring (mathematics)
 source: https://en.wikipedia.org/wiki/Ring_(mathematics)
 author:

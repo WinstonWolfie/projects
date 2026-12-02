@@ -1,4 +1,4 @@
----
+﻿---
 title: "Spaced Repetition: Beginner Guide/FAQ"
 source: https://entropicthoughts.com/spaced-repetition-beginner-guide-faq
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - spaced-repetition
 ---
-
 ![spaced-repetition-beginner-guide-faq.jpg](https://entropicthoughts.com/image/banner/spaced-repetition-beginner-guide-faq.jpg)
 
 Spaced repetition is best introduced in the words of Gwern [^1]: it is

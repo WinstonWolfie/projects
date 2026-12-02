@@ -1,4 +1,4 @@
----
+﻿---
 title: "Pali Canon"
 source: "https://en.wikipedia.org/wiki/Pali_Canon"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://en.wikipedia.org/wiki/File:Pali_Canon_Structure.png)
 
 The structure of the books considered canonical within the Pali Tipitaka.

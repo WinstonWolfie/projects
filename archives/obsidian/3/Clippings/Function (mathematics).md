@@ -1,4 +1,4 @@
----
+﻿---
 title: "Function (mathematics)"
 source: "https://en.wikipedia.org/wiki/Function_(mathematics)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), a **function** from a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") X to a set Y assigns to each element of X exactly one element of Y.[^9] The set X is called the [domain](https://en.wikipedia.org/wiki/Domain_of_a_function "Domain of a function") of the function [^10] and the set Y is called the [codomain](https://en.wikipedia.org/wiki/Codomain "Codomain") of the function.[^11]
 
 Functions were originally the idealization of how a varying quantity depends on another quantity. For example, the position of a [planet](https://en.wikipedia.org/wiki/Planet "Planet") is a *function* of time. [Historically](https://en.wikipedia.org/wiki/History_of_the_function_concept "History of the function concept"), the concept was elaborated with the [infinitesimal calculus](https://en.wikipedia.org/wiki/Infinitesimal_calculus "Infinitesimal calculus") at the end of the 17th century, and, until the 19th century, the functions that were considered were [differentiable](https://en.wikipedia.org/wiki/Differentiable_function "Differentiable function") (that is, they had a high degree of regularity). The concept of a function was formalized at the end of the 19th century in terms of [set theory](https://en.wikipedia.org/wiki/Set_theory "Set theory"), and this greatly increased the possible applications of the concept.

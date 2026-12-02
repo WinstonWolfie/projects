@@ -1,4 +1,4 @@
----
+﻿---
 title: "Ideal (ring theory)"
 source: "https://en.wikipedia.org/wiki/Ideal_(ring_theory)"
 author:

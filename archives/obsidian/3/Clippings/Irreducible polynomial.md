@@ -1,4 +1,4 @@
----
+﻿---
 title: "Irreducible polynomial"
 source: "https://en.wikipedia.org/wiki/Irreducible_polynomial"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), an **irreducible polynomial** is, roughly speaking, a [polynomial](https://en.wikipedia.org/wiki/Polynomial "Polynomial") that cannot be [factored](https://en.wikipedia.org/wiki/Factored "Factored") into the product of two [non-constant polynomials](https://en.wikipedia.org/wiki/Constant_polynomial "Constant polynomial"). The property of irreducibility depends on the nature of the [coefficients](https://en.wikipedia.org/wiki/Coefficient "Coefficient") that are accepted for the possible factors, that is, the [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") to which the [coefficients](https://en.wikipedia.org/wiki/Coefficient "Coefficient") of the polynomial and its possible factors are supposed to belong. For example, [[irreducible polynomial]]
 
 Polynomial irreducibility can be considered for polynomials with coefficients in an [integral domain](https://en.wikipedia.org/wiki/Integral_domain "Integral domain"), and there are two common definitions. Most often, a polynomial over an integral domain R is said to be *irreducible* if it is not the product of two polynomials that have their coefficients in R, and that are not [unit](https://en.wikipedia.org/wiki/Unit_(ring_theory) "Unit (ring theory)") in R. Equivalently, for this definition, an irreducible polynomial is an [irreducible element](https://en.wikipedia.org/wiki/Irreducible_element "Irreducible element") in a ring of polynomials over R. If R is a field, the two definitions of irreducibility are equivalent. For the second definition, a polynomial is irreducible if it cannot be factored into polynomials with coefficients in the same domain that both have a positive degree. Equivalently, a polynomial is irreducible if it is irreducible over the [field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions "Field of fractions") of the integral domain. For example, the polynomial ${\displaystyle 2(x^{2}-2)\in \mathbb {Z} [x]}$ is irreducible for the second definition, and not for the first one. On the other hand, ${\displaystyle x^{2}-2}$ is irreducible in ${\displaystyle \mathbb {Z} [x]}$ for the two definitions, while it is reducible in ${\displaystyle \mathbb {R} [x].}$

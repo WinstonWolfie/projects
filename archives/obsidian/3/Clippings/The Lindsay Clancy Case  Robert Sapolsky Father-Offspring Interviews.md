@@ -1,4 +1,4 @@
----
+﻿---
 title: The Lindsay Clancy Case | Robert Sapolsky Father-Offspring Interviews
 source: https://www.youtube.com/watch?v=e7XUgR_hLDc
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
 wikipedia: https://en.wikipedia.org/wiki/Killing_of_the_Clancy_children
 ---
-
 ![](https://www.youtube.com/watch?v=e7XUgR_hLDc)
 
 Episode 127 of Father-Offspring Interviews. This episode focuses on the [[Lindsay Clancy]] trial, discussing both the scientific and legal aspects of it and their interaction, and how this could be a landmark case for psychiatric diseases and the law.

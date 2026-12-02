@@ -1,4 +1,4 @@
----
+﻿---
 title: Axiom of extensionality
 source: https://en.wikipedia.org/wiki/Axiom_of_extensionality
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 The **axiom of extensionality**,[^4] [^5] also called the **axiom of extent**,[^6] [^7] is an [axiom](https://en.wikipedia.org/wiki/Axiom "Axiom") used in many forms of [axiomatic set theory](https://en.wikipedia.org/wiki/Axiomatic_set_theory "Axiomatic set theory"), such as the [Zermelo–Fraenkel set theory](https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory "Zermelo–Fraenkel set theory").[^8] [^9] Informally, the axiom means that the two [sets](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") *A* and *B* are equal [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") *A* and *B* have the same members.
 
 ## Etymology

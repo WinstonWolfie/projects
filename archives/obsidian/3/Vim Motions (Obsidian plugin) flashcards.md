@@ -1,11 +1,10 @@
----
+﻿---
 created: 2026-09-21
 tags:
   - flashcards/vim
 related:
   - "[[Vim Motions (Obsidian plugin)]]"
 ---
-
 `<leader>fb`::switch buffers
 
 <!--SR:!fsrs,2026-12-15T21:38:05.319Z,66,65.62422648,1,2,2,0,0,2026-10-10T21:38:05.319Z-->

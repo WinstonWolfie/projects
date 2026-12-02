@@ -1,4 +1,4 @@
----
+﻿---
 title: "Zero divisor"
 source: "https://en.wikipedia.org/wiki/Zero_divisor"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra"), an [element](https://en.wikipedia.org/wiki/Element_(mathematics) "Element (mathematics)") *a* of a [ring](https://en.wikipedia.org/wiki/Ring_(algebra) "Ring (algebra)") *R* is called a **left zero divisor** if there exists a nonzero *x* in *R* such that *ax* = 0,[^2] or equivalently if the [map](https://en.wikipedia.org/wiki/Function_(mathematics) "Function (mathematics)") from *R* to *R* that sends *x* to *ax* is not [injective](https://en.wikipedia.org/wiki/Injective "Injective").[^1] Similarly, an element *a* of a ring is called a **right zero divisor** if there exists a nonzero *y* in *R* such that *ya* = 0. This is a partial case of [divisibility in rings](https://en.wikipedia.org/wiki/Divisibility_(ring_theory) "Divisibility (ring theory)"). An element that is a left or a right zero divisor is simply called a **zero divisor**.[^3] An element *a* that is both a left and a right zero divisor is called a **two-sided zero divisor** (the nonzero *x* such that *ax* = 0 may be different from the nonzero *y* such that *ya* = 0). If the ring is [commutative](https://en.wikipedia.org/wiki/Commutative_ring "Commutative ring"), then the left and right zero divisors are the same.
 
 An element of a ring that is not a left zero divisor (respectively, not a right zero divisor) is called **left regular** or **left cancellable** (respectively, **right regular** or **right cancellable**). An element of a ring that is left and right cancellable, and is hence not a zero divisor, is called **regular** or **cancellable**,[^4] or a **non-zero-divisor**. (*N.B.:* In "non-zero-divisor", the prefix "non-" is understood to modify "zero-divisor" as a whole rather than just the word "zero". In some texts, "zero divisor" is written as "zerodivisor" and "non-zero-divisor" as "nonzerodivisor" [^5] or "non-zerodivisor" [^6] for clarity). A zero divisor that is nonzero is called a **nonzero zero divisor** or a **nontrivial zero divisor**. A non- [zero ring](https://en.wikipedia.org/wiki/Zero_ring "Zero ring") with no nontrivial zero divisors is called a [domain](https://en.wikipedia.org/wiki/Domain_(ring_theory) "Domain (ring theory)").

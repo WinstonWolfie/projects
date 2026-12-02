@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations VIII.59 — academic edition
 source: https://readaurelius.org/passage/8/59
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - clippings
 ---
-
 [[teach or bear]]
 
 Related

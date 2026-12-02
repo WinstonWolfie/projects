@@ -1,7 +1,6 @@
----
+﻿---
 backlink: "[[Dalai Lama]]"
 ---
-
 See:
 
 - [[14th Dalai Lama#Economics and political stance]]

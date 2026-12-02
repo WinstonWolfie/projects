@@ -1,4 +1,4 @@
----
+﻿---
 title: ἀντιπρᾱ́σσειν — TERM
 source: https://readaurelius.org/term/antiprassein
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
 logeion: https://logeion.uchicago.edu/ἀντιπράσσω
 ---
-
 RU
 
 противодействовать, действовать против

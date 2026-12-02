@@ -1,4 +1,4 @@
----
+﻿---
 title: "Epistulae morales ad Lucilium/Liber IX"
 source: "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IX"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 | [Liber VIII](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_VIII "Epistulae morales ad Lucilium/Liber VIII") | [Liber X](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_X "Epistulae morales ad Lucilium/Liber X") |
 | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 |                                                                                                                                  |                                                                                                                         |

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations VIII.36 — academic edition"
 source: "https://readaurelius.org/passage/8/36"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[what is unbearable and insupportable in this task]]
 
 Related

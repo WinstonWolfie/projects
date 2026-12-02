@@ -1,4 +1,4 @@
----
+﻿---
 title: "Binomial coefficient"
 source: "https://en.wikipedia.org/wiki/Binomial_coefficient"
 author:

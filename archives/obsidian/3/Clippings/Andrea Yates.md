@@ -1,4 +1,4 @@
----
+﻿---
 title: Andrea Yates
 source: https://en.wikipedia.org/wiki/Andrea_Yates
 author:
@@ -11,7 +11,6 @@ tags:
 related:
   - "[[Postpartum psychosis]]"
 ---
-
 **Andrea Pia Yates** (née **Kennedy**; born July 3, 1964) [^2] is an American woman from [Houston](https://en.wikipedia.org/wiki/Houston "Houston"), Texas, who confessed to drowning her five children in their bathtub on June 20, 2001.[^3] The case of Yates—who had exhibited severe [postpartum depression](https://en.wikipedia.org/wiki/Postpartum_depression "Postpartum depression"), [postpartum psychosis](https://en.wikipedia.org/wiki/Postpartum_psychosis "Postpartum psychosis"), and [schizophrenia](https://en.wikipedia.org/wiki/Schizophrenia "Schizophrenia") in the years leading up to the murders—placed the [M'Naghten rules](https://en.wikipedia.org/wiki/M'Naghten_rules "M'Naghten rules"), along with the [irresistible impulse](https://en.wikipedia.org/wiki/Irresistible_impulse "Irresistible impulse") test for sanity, under close public scrutiny in the United States.
 
 At Yates' 2002 trial, [Chuck Rosenthal](https://en.wikipedia.org/wiki/Chuck_Rosenthal_(district_attorney) "Chuck Rosenthal (district attorney)"), the district attorney for [Harris County](https://en.wikipedia.org/wiki/Harris_County,_Texas "Harris County, Texas"), asked for the [death penalty](https://en.wikipedia.org/wiki/Capital_punishment_in_Texas "Capital punishment in Texas"). Yates was convicted of [capital murder](https://en.wikipedia.org/wiki/Capital_murder "Capital murder"), but the jury refused the death penalty option. She was sentenced to [life in prison](https://en.wikipedia.org/wiki/Life_imprisonment "Life imprisonment") with the possibility of [parole](https://en.wikipedia.org/wiki/Parole "Parole") after forty years. The verdict was overturned on appeal, in light of [false testimony](https://en.wikipedia.org/wiki/False_testimony "False testimony") by a prosecution witness, forensic psychiatrist [Park Dietz](https://en.wikipedia.org/wiki/Park_Dietz "Park Dietz").[^4]

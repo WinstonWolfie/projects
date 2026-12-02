@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Harsh Reality of Women's Attraction"
 source: "https://www.youtube.com/watch?v=SY0BNyFeQ9Q"
 author:
@@ -9,7 +9,6 @@ description: "Learn more from Dr. K: https://www.healthygamer.gg/about/guideLife
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=SY0BNyFeQ9Q)
 
 Learn more from Dr. K: https://www.healthygamer.gg/about/guide

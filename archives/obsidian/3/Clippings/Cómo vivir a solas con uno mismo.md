@@ -1,4 +1,4 @@
----
+﻿---
 title: Cómo vivir a solas con uno mismo
 source: https://www.youtube.com/watch?v=Q0rsdXZTBx0
 author:
@@ -11,7 +11,6 @@ tags:
   - es
   - solitude
 ---
-
 ![](https://www.youtube.com/watch?v=Q0rsdXZTBx0)
 
 La soledad es una poderosa herramienta, por eso es tan peligrosa. Mal empleada, te puede destruir; pero si logras dominarla, es el camino a convertirte en quien realmente eres.

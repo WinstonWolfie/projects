@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Cave in the Snow
 book-file:
@@ -20,7 +20,6 @@ sr-due: 2026-10-29
 sr-interval: 7
 sr-ease: 230
 ---
-
 This one is a page-turner. Absolutely fascinating and engaging stories.
 
 This book contains more or less four parts. Her childhood, her life in India before the cave, age 33-45 in the cave, and afterwards. After the cave, she first went to Italy, where she rediscovered her western roots and immersed herself in western philosophy and culture, then gave talks all around the world, and taught meditation to many. Finally she returned to India and opened a nunnery.

@@ -1,4 +1,4 @@
----
+﻿---
 title: 14th Dalai Lama
 source: https://en.wikipedia.org/wiki/14th_Dalai_Lama
 author:
@@ -11,7 +11,6 @@ tags:
   - buddhism
   - monk
 ---
-
 The **14th Dalai Lama** [^1] (born **Lhamo Thondup**,[^2] 6 July 1935; full spiritual name: **Jetsun Jamphel Ngawang Lobsang Yeshe Tenzin Gyatso**, shortened as **Tenzin Gyatso**) [^3] is the current [Dalai Lama](https://en.wikipedia.org/wiki/Dalai_Lama "Dalai Lama"), the highest spiritual leader and head of [Tibetan Buddhism](https://en.wikipedia.org/wiki/Tibetan_Buddhism "Tibetan Buddhism"). He served as the resident spiritual and temporal leader of [Tibet](https://en.wikipedia.org/wiki/Tibet "Tibet") before 1959, and subsequently led the Tibetan government in exile represented by the [Central Tibetan Administration](https://en.wikipedia.org/wiki/Central_Tibetan_Administration "Central Tibetan Administration") in [Dharamshala](https://en.wikipedia.org/wiki/Dharamshala "Dharamshala"), India.[^10] [^11]
 
 A belief central to the Tibetan Buddhist tradition as well as the institution of the Dalai Lama is that the reincarnated person is a living [Bodhisattva](https://en.wikipedia.org/wiki/Bodhisattva "Bodhisattva"), specifically an emanation of [Avalokiteśvara](https://en.wikipedia.org/wiki/Avalokite%C5%9Bvara "Avalokiteśvara") (in Sanskrit) or Chenrezig (in Tibetan), the Bodhisattva of Compassion.[^12] The [Mongolic](https://en.wikipedia.org/wiki/Mongolic_languages "Mongolic languages") word *dalai* means *ocean.*[^13] [^4] The 14th Dalai Lama is also known to Tibetans as **Gyalwa Rinpoche** ("The Precious Jewel-like Buddha-Master"), *Kundun* ("The Presence"), and *Yizhin Norbu* ("The Wish-Fulfilling Gem"). His devotees, as well as much of the Western world, often call him ***His Holiness the Dalai Lama***. He is the leader and a monk of the newest [Gelug](https://en.wikipedia.org/wiki/Gelug "Gelug") school of Tibetan Buddhism.[^15]

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Bernoulli trial"
 source: "https://en.wikipedia.org/wiki/Bernoulli_trial"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Bernoulli_trial_progression.svg/500px-Bernoulli_trial_progression.svg.png)
 
 Graphs of probability P of not observing independent events each of probability p after n Bernoulli trials vs np for various. Three examples are shown: Blue curve: Throwing a 6-sided die 6 times gives a 33.5% chance that 6 (or any other given number) never turns up; it can be observed that as increases, the probability of a 1/ -chance event never appearing after tries rapidly converges to 1/e. Grey curve: To get 50-50 chance of throwing a Yahtzee (5 cubic dice all showing the same number) requires 0.69 × 1296 ~ 898 throws. Green curve: Drawing a card from a deck of playing cards without jokers 100 (1.92 52) times with replacement gives 85.7% chance of drawing the ace of spades at least once.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Le biais qui te rend plus attachant"
 source: "https://www.youtube.com/watch?v=et5F7rFOAo0"
 author:
@@ -9,7 +9,6 @@ description: "Bonjour à tous ! Je me suis toujours demandé pourquoi je m'attac
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=et5F7rFOAo0)
 
 Bonjour à tous !

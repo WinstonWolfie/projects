@@ -1,4 +1,4 @@
----
+﻿---
 title: "Proof of Fermat Last Theorem FROM SCRATCH"
 source: "https://www.youtube.com/watch?v=9f-hGSh8lF0"
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - poverty
 ---
-
 ![](https://www.youtube.com/watch?v=9f-hGSh8lF0)
 
 Download PDF used in the video: https://drive.google.com/drive/folders/1Yt3MUcYmDb-w86wWnuT-yW2vRDSRiUXd?usp=share\_link

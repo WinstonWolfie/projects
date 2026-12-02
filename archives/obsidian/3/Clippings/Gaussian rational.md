@@ -1,4 +1,4 @@
----
+﻿---
 title: "Gaussian rational"
 source: "https://en.wikipedia.org/wiki/Gaussian_rational"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[Gaussian rational]]
 
 ## Properties of the field

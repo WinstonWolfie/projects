@@ -1,4 +1,4 @@
----
+﻿---
 title: "Book Review: Mastering The Core Teachings Of The Buddha"
 source: https://slatestarcodex.com/2017/09/18/book-review-mastering-the-core-teachings-of-the-buddha/
 author:
@@ -13,7 +13,6 @@ tags:
 related:
   - "[[Mastering the Core Teachings of the Buddha - An Unusually Hardcore Dharma Book]]"
 ---
-
 **I.**
 
 I always wanted to meditate more, but never really got around to it. And (I thought) I had an unimpeachable excuse. The demands of a medical career are incompatible with such a time-consuming practice.

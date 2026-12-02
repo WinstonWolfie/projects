@@ -1,4 +1,4 @@
----
+﻿---
 title: "Taming the Monkey Mind with Jetsunma Tenzin Palmo (filmed at KMSPKS Singapore)"
 source: "https://www.youtube.com/watch?v=ArbJSmgf-y8"
 author:
@@ -9,7 +9,6 @@ description: "Tibetan Buddhist nun Venerable Jetsunma Tenzin Palmo shares basic 
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=ArbJSmgf-y8)
 
 Tibetan Buddhist nun Venerable Jetsunma Tenzin Palmo shares basic Meditation techniques to calm the mind and to focus better. She also shares how you can transform your life into an ongoing Dharma practice through cultivating qualities such as Mindfulness, Patience, Generosity, Compassion and a good heart towards all.

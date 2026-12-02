@@ -1,4 +1,4 @@
----
+﻿---
 title: "Magma (algebra)"
 source: "https://en.wikipedia.org/wiki/Magma_(algebra)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra"), a **magma**, **binar**,[^1] or, rarely, **groupoid** is a basic kind of [algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure "Algebraic structure"). Specifically, a magma consists of a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") equipped with a single [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") that must be [closed](https://en.wikipedia.org/wiki/Closure_(binary_operation) "Closure (binary operation)") by definition. No other properties are imposed.
 
 ## History and terminology

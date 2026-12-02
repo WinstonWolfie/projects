@@ -1,4 +1,4 @@
----
+﻿---
 title: "Isomorphism"
 source: "https://en.wikipedia.org/wiki/Isomorphism"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[isomorphism between 5th roots of unity and rotations of a pentagon]]
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), an **isomorphism** is a structure-preserving [mapping](https://en.wikipedia.org/wiki/Map_(mathematics) "Map (mathematics)") or [morphism](https://en.wikipedia.org/wiki/Morphism "Morphism") between two [structures](https://en.wikipedia.org/wiki/Mathematical_structure "Mathematical structure") of the same type that can be reversed by an [inverse mapping](https://en.wikipedia.org/wiki/Inverse_function "Inverse function"). Two mathematical structures are **isomorphic** if an isomorphism exists between them, and this is often denoted as ⁠ ${\displaystyle A\cong B}$ ⁠. The word is derived from [Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language "Ancient Greek language") [ἴσος](https://en.wiktionary.org/wiki/%E1%BC%B4%CF%83%CE%BF%CF%82#Ancient_Greek "wikt:ἴσος") *(*isos*)* 'equal' and [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE#Ancient_Greek "wikt:μορφή") *(*morphe*)* 'form, shape'.

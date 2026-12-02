@@ -1,4 +1,4 @@
----
+﻿---
 title: "Oikeiôsis"
 source: "https://en.wikipedia.org/wiki/Oikei%C3%B4sis"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [Stoic ethics](https://en.wikipedia.org/wiki/Stoic_ethics "Stoic ethics"), ***oikeiôsis*** ([Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language "Ancient Greek language"): οἰκείωσις, [Latin](https://en.wikipedia.org/wiki/Latin_language "Latin language"): ***conciliatio***) is a technical term variously translated as "appropriation," "orientation," "familiarization," "affinity," "affiliation," [^1] and "endearment." [^2] *Oikeiôsis* signifies the perception of something as one's own, as belonging to oneself. The theory of *oikeiôsis* can be traced back to the work of the first Stoic philosopher, [Zeno of Citium](https://en.wikipedia.org/wiki/Zeno_of_Citium "Zeno of Citium").[^3]
 
 The Stoic philosopher [Hierocles](https://en.wikipedia.org/wiki/Hierocles_(Stoic) "Hierocles (Stoic)") saw it as the basis for all animal [impulses](https://en.wikipedia.org/wiki/Impulse_(psychology) "Impulse (psychology)") as well as human [ethical](https://en.wikipedia.org/wiki/Ethics "Ethics") [action](https://en.wikipedia.org/wiki/Action_(philosophy) "Action (philosophy)"). According to [Porphyry](https://en.wikipedia.org/wiki/Porphyry_(philosopher) "Porphyry (philosopher)"), "those who followed Zeno stated that *oikeiôsis* is the beginning of [justice](https://en.wikipedia.org/wiki/Justice "Justice") ".[^2]

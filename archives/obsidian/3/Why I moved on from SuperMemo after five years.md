@@ -1,9 +1,8 @@
----
+﻿---
 description: A personal story
 published-url: https://opengarage.substack.com/p/why-i-moved-on-from-supermemo-after
 created: 2026-07-08
 ---
-
 Technically, it’s been five and half years since I first started trying [[SuperMemo]]. But after many attempts, my final collection started at December 2021, which at the time of writing, was four and half years ago.
 
 During which time I built my entire life around SuperMemo. I was at my third year of college; my final paper was written with [[incremental writing]]. I studied all of my material with [[incremental reading]]. After college, I started tutoring. I prepared my teaching draft with SuperMemo. I also invest; I imported many news and business reports into SuperMemo and derived my investment decisions based on the readings. Years later, many of those decisions turned out to be good ones, and all the incremental reading and writing built a solid foundation for my self-learning now.

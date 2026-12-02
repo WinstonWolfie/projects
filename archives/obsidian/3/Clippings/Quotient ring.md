@@ -1,4 +1,4 @@
----
+﻿---
 title: "Quotient ring"
 source: "https://en.wikipedia.org/wiki/Quotient_ring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [ring theory](https://en.wikipedia.org/wiki/Ring_theory "Ring theory"), a branch of [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra"), a **quotient ring**, also known as **factor ring**, **difference ring** [^1] or **residue class ring**, is a construction quite similar to the [quotient group](https://en.wikipedia.org/wiki/Quotient_group "Quotient group") in [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory") and to the [quotient space](https://en.wikipedia.org/wiki/Quotient_space_(linear_algebra) "Quotient space (linear algebra)") in [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra "Linear algebra").[^2] [^3] It is a specific example of a [quotient](https://en.wikipedia.org/wiki/Quotient_(universal_algebra) "Quotient (universal algebra)"), as viewed from the general setting of [universal algebra](https://en.wikipedia.org/wiki/Universal_algebra "Universal algebra"). Starting with a [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") ${\displaystyle R}$ and a [two-sided ideal](https://en.wikipedia.org/wiki/Two-sided_ideal "Two-sided ideal") ${\displaystyle I}$ in ⁠ ${\displaystyle R}$ ⁠, a new ring, the quotient ring ⁠ ${\displaystyle R\ /\ I}$ ⁠, is constructed, whose elements are the [cosets](https://en.wikipedia.org/wiki/Cosets "Cosets") of ${\displaystyle I}$ in ${\displaystyle R}$ subject to ${\displaystyle +}$ and ${\displaystyle \cdot }$ operations compatible with ${\displaystyle +}$ and ${\displaystyle \cdot }$ in ⁠ ${\displaystyle R}$ ⁠. Quotient rings are denoted as a fraction, usually using the [fraction slash](https://en.wikipedia.org/wiki/Fraction_slash "Fraction slash") "⁠ ${\displaystyle /}$ ⁠" as the separator. The alternative of stacking the ring over the ideal using a horizontal line (i.e., the fraction bar) as a separator is sometimes used if the expressions for the ring or the ideal are long or cumbersome.
 
 Quotient rings are distinct from the "quotient field", or [field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions "Field of fractions"), of an [integral domain](https://en.wikipedia.org/wiki/Integral_domain "Integral domain") as well as from the more general "rings of quotients" obtained by [localization](https://en.wikipedia.org/wiki/Localization_of_a_ring "Localization of a ring").

@@ -1,4 +1,4 @@
----
+﻿---
 book-file:
   - "[[The Path to Nibbana.epub]]"
 full-title: "The Path to Nibbana: How Mindfulness of Loving-Kindness Progresses through the Tranquil Aware Jhanas to Awakening"
@@ -10,7 +10,6 @@ created: 2026-09-05
 tags:
   - meditation
 ---
-
 The book which first introduced me to different ways of [[meditation]] in June 2023. Before, I thought meditation is basically breath work or body scan. While still doubting some of the book's claims, it no doubt led me into more inquiries into ancient practices and modern testimonies.
 
 This book's main meditation technique is 6R, ie, recognise → release → relax → re-smile → return → repeat. It teaches the [[metta meditation]].

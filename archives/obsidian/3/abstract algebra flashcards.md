@@ -1,9 +1,8 @@
----
+﻿---
 created: 2026-09-11
 tags:
   - flashcards/abstract-algebra
 ---
-
 What's the characteristic of a ring?::![[characteristic]]
 
 <!--SR:!fsrs,2027-04-03T09:59:43.333Z,155,155.07606397,1,2,3,0,0,2026-10-30T09:59:43.333Z-->

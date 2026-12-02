@@ -1,4 +1,4 @@
----
+﻿---
 title: PSYCHOTHERAPY - Sigmund Freud
 source: https://www.youtube.com/watch?v=mQaqXK7z9LM
 author:
@@ -12,7 +12,6 @@ tags:
 related:
   - "[[Sigmund Freud]]"
 ---
-
 ![](https://www.youtube.com/watch?v=mQaqXK7z9LM)
 
 Sigmund Freud, the inventor of psychoanalysis, appreciated the many ways in which our minds are troubled and anxious. It isn't us in particular: it's the human condition.

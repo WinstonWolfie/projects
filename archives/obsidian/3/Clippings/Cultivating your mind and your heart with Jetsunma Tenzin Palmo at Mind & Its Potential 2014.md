@@ -1,4 +1,4 @@
----
+﻿---
 title: "Cultivating your mind and your heart with Jetsunma Tenzin Palmo at Mind & Its Potential 2014"
 source: "https://www.youtube.com/watch?v=w5pmbeGXc4k"
 author:
@@ -9,7 +9,6 @@ description: "LEARN TOOLS & TECHNIQUES FOR A HAPPIER LIFE24 - 25 June 2019, ICC 
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=w5pmbeGXc4k)
 
 LEARN TOOLS & TECHNIQUES FOR A HAPPIER LIFE

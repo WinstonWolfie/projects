@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Dalai Lama's Testament"
 source: "https://www.cfr.org/articles/dalai-lamas-testament-0"
 author:
@@ -9,7 +9,6 @@ description: "Approaching 90, the Dalai Lama has written what’s likely his las
 tags:
   - "clippings"
 ---
-
 Approaching 90, the Dalai Lama has written what’s likely his last book–about Tibet’s struggles with China and its future.
 
 Published

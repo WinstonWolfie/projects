@@ -1,4 +1,4 @@
----
+﻿---
 title: Der unmögliche Ausbruch aus Auschwitz
 source: https://www.youtube.com/watch?v=gyEb8ErG5x8
 author:
@@ -12,7 +12,6 @@ tags:
   - concentration-camp
   - documentary
 ---
-
 ![](https://www.youtube.com/watch?v=gyEb8ErG5x8)
 
 Mit carVertical deckst du die wahre Historie von Gebrauchtwagen auf. Von echten Kilometerständen bis hin zu versteckten Unfallschäden und Diebstahleinträgen. Mit dem Code SIMPLI kannst du dir 20% Rabatt unter https://simpli.deals/carVertical sichern. (Werbung)

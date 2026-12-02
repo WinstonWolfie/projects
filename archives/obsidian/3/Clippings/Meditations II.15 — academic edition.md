@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations II.15 — academic edition
 source: https://readaurelius.org/passage/2/15
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[all is opinion]]
 
 Related

@@ -1,4 +1,4 @@
----
+﻿---
 book-file: "[[Why Zebras Don't Get Ulcers.epub]]"
 author:
   - "[[Robert Sapolsky]]"
@@ -9,5 +9,4 @@ tags:
   - neuroscience
   - endocrinology
 ---
-
 A great book about [[stress]]. One of the first books about [[biology]] I've read.

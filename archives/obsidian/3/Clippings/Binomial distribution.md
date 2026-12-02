@@ -1,4 +1,4 @@
----
+﻿---
 title: "Binomial distribution"
 source: "https://en.wikipedia.org/wiki/Binomial_distribution"
 author:

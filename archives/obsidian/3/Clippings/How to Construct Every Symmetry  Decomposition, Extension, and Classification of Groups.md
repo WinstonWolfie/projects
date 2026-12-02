@@ -1,4 +1,4 @@
----
+﻿---
 title: How to Construct Every Symmetry | Decomposition, Extension, and Classification of Groups
 source: https://www.youtube.com/watch?v=n-YrdmlcNQ4
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - group-theory
 ---
-
 ![](https://www.youtube.com/watch?v=n-YrdmlcNQ4)
 
 Group is a mathematical abstraction used to describe symmetry. In this video, we introduce the theory of groups, group decomposition and extension, and computational aspects as to why classifying all finite groups is impossible.

@@ -1,4 +1,4 @@
----
+﻿---
 author: "[[Thich Nhat Hanh]]"
 created: 2026-09-04
 tags:
@@ -7,7 +7,6 @@ tags:
 clipping:
   - "[[Thay’s Poetry  Please Call Me by My True Names (song & poem)]]"
 ---
-
 Don’t say that I will depart tomorrow —
 
 even today I am still arriving.

@@ -1,4 +1,4 @@
----
+﻿---
 title: Intervention de Matthieu Ricard au colloque "Génétique et Société" à l'Institut Imagine
 source: https://www.youtube.com/watch?v=CraQXK-TfUg
 author:
@@ -11,7 +11,6 @@ tags:
   - clippings
   - fr
 ---
-
 ![](https://www.youtube.com/watch?v=CraQXK-TfUg)
 
 Entre puissance, sagesse et compassion : quel avenir pour le vivant ? | Matthieu Ricard

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Rng (algebra)"
 source: "https://en.wikipedia.org/wiki/Rng_(algebra)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra"), [[rng]][^1]
 
 There is no consensus in the community as to whether the existence of a multiplicative identity must be one of the [ring axioms](https://en.wikipedia.org/wiki/Ring_axioms "Ring axioms") (see *[Ring (mathematics) § History](https://en.wikipedia.org/wiki/Ring_(mathematics)#History "Ring (mathematics)")*). The term *rng* was coined to alleviate this ambiguity when people want to refer explicitly to a ring without the axiom of multiplicative identity.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Identity element"
 source: "https://en.wikipedia.org/wiki/Identity_element"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), an **identity element** or **neutral element** of a [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") is an element that leaves unchanged every element when the operation is applied.[^1] [^2] [[identity element]] This concept is used in [algebraic structures](https://en.wikipedia.org/wiki/Algebraic_structure "Algebraic structure") such as [groups](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") and [rings](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)"). The term *identity element* is often shortened to *identity* (as in the case of *additive identity* for 0 and *multiplicative identity* for 1) [^3] when there is no possibility of confusion, but [[identity element]]
 
 ## Definitions

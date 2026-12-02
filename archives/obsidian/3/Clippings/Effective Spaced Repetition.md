@@ -1,4 +1,4 @@
----
+﻿---
 title: Effective Spaced Repetition
 source: https://borretti.me/article/effective-spaced-repetition#ratnums
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - spaced-repetition
 ---
-
 You won’t get smarter by drilling IQ tests or playing the violin. Dual n-back [probably](https://gwern.net/dnb-faq#personal-reflection-on-results) won’t improve your working memory. But you can remember anything you choose to with [spaced repetition](https://gwern.net/spaced-repetition).
 
 Spaced repetition is, by far, the most effective cognitive hack I’ve used. It used to be that I’d read a book and afterwards remember almost nothing. Sometimes I’d take Kindle highlights, or notes, but never review them. And I hoped that though I could not necessarily *name* what I recalled (because whose memory has an index?) that somehow the important information was woven into my knowledge, tacitly. This is mostly a cope.

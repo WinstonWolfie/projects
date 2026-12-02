@@ -1,4 +1,4 @@
----
+﻿---
 title: "EGO x WWF : Lettre d’amour à l’espoir"
 source: https://www.youtube.com/watch?v=WSbeMZlz61k
 author:
@@ -12,7 +12,6 @@ tags:
   - ecology
   - fr
 ---
-
 ![](https://www.youtube.com/watch?v=WSbeMZlz61k)
 
 Les populations d'animaux sauvages ont décliné de 73 % en moyenne depuis 1970 selon le Rapport Planète Vivante 2026. Un constat alarmant, mais pas une fatalité. Des espèces reviennent, des systèmes changent de cap et des solutions existent.

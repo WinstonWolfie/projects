@@ -1,4 +1,4 @@
----
+﻿---
 title: "How Ai Slop will Spark the Next Human Renaissance"
 source: "https://www.youtube.com/watch?v=0iT9HbaRwfM"
 author:
@@ -9,7 +9,6 @@ description: "Head to http://squarespace.com/afterskool to save 10% off your fir
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=0iT9HbaRwfM)
 
 Head to http://squarespace.com/afterskool to save 10% off your first purchase of a website or domain using code afterskool.

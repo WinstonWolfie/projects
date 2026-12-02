@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 3 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_3
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 III. ON TRUE AND FALSE FRIENDSHIP
 
 [[post amicitiam credendum est, ante amicitiam iudicandum]] <sup><b>3.</b></sup> As to yourself, although you should live in such a way that you trust your own self with nothing which you could not entrust even to your enemy, yet, since certain matters occur which convention keeps secret, you should share with a friend at least all your worries and reflections. Regard him as loyal, and you will make him loyal. Some, for example, fearing to be deceived, have taught men to deceive; by their suspicions they have given their friend the right to do wrong. Why need I keep back any words in the presence of my friend? Why should I not regard myself as alone when in his company?

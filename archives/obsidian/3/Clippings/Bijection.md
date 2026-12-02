@@ -1,4 +1,4 @@
----
+﻿---
 title: "Bijection"
 source: "https://en.wikipedia.org/wiki/Bijection"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bijection.svg/250px-Bijection.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 A bijective function, f: X → Y, where set X is {1, 2, 3, 4} and set Y is {D, C, B, A}. For example, (1) = D.

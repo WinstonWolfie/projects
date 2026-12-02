@@ -1,4 +1,4 @@
----
+﻿---
 title: "Word of the day: θυμός"
 source: https://www.reddit.com/r/AncientGreek/comments/qmj4ow/word_of_the_day_%CE%B8%CF%85%CE%BC%CF%8C%CF%82/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - grc
 ---
-
 **04/11/21**
 
 **θυμός** (**OP**: θυμός is a favourite word of mine as it is a permanent feature residing in man, being defined as *the spirit of life*. This definition of θυμός is especially remarkable suggesting that in your final breath your θυμός leaves you. In the Homeric poems, a person under particular duress is able to converse with his own θυμός. A phrase I recall when undergoing hardships is the Homeric line: *Τέτλαθι δή, κραδίη καὶ κύντερον ἄλλο ποτ ἔτλης* - *stay strong heart for you have seen more dog-faced sights than this.* θυμός is, in the Homeric landscape, a place where emotions, desires and intellect dwell. It is a word that moves from story-telling into the realm of philosophy with Plato, in particular, discussing θυμός as one of the three constituent parts of the human psyche, the *tripartite theory of soul*. In the *Cratylus* (419e), Plato gives us a definition like that of a mixing pot of different emotions causing θυμός:

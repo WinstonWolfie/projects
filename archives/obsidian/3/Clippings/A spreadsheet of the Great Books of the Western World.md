@@ -1,4 +1,4 @@
----
+﻿---
 title: A spreadsheet of the Great Books of the Western World
 source: https://www.readingallowedsundays.com/2024/07/a-spreadsheet-of-great-books-of-western.html
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
 related: "[[Great Books of The Western World]]"
 ---
-
 I entered the house where the Mom smiled. Her 'kiddos', Jimmy and Gina both had puppy smells except Gina's was like she rolled in fresh cut grass and flowers whereas Jimmy just smelled like the inside of a shoe. Their dad, Tom, smelled like cars, since he made his living crawling under them.
 
 I liked Tom. He actually talked to me. Most adults just ignored me (easily done since I was in my invisible phase) or mumbled in my direction.

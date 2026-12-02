@@ -1,4 +1,4 @@
----
+﻿---
 title: "Physis"
 source: "https://en.wikipedia.org/wiki/Physis"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 **Physis** ([/ ˈ f aɪ s ɪ s /](https://en.wikipedia.org/wiki/Help:IPA/English "Help:IPA/English"); [Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language "Ancient Greek language"): [φύσις](https://en.wiktionary.org/wiki/%CF%86%CF%8D%CF%83%CE%B9%CF%82 "wikt:φύσις") [\[pʰýsis\]](https://en.wikipedia.org/wiki/Help:IPA/Greek "Help:IPA/Greek"); pl. **physeis**, φύσεις) is a Greek [philosophical](https://en.wikipedia.org/wiki/Philosophy "Philosophy"), [theological](https://en.wikipedia.org/wiki/Theology "Theology"), and [scientific](https://en.wikipedia.org/wiki/Science "Science") term, usually translated into [English](https://en.wikipedia.org/wiki/English_language "English language") —according to its [Latin](https://en.wikipedia.org/wiki/Latin_language "Latin language") translation "natura"—as " [nature](https://en.wikipedia.org/wiki/Nature_(philosophy) "Nature (philosophy)") ". The term originated in ancient [Greek philosophy](https://en.wikipedia.org/wiki/Greek_philosophy "Greek philosophy"), and was later used in [Christian theology](https://en.wikipedia.org/wiki/Christian_theology "Christian theology") and [Western philosophy](https://en.wikipedia.org/wiki/Western_philosophy "Western philosophy"). [[φύσις]][^3]
 
 ## Linguistics

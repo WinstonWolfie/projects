@@ -1,4 +1,4 @@
----
+﻿---
 title: Interview with Matthieu Ricard
 source: https://www.takingcharge.csh.umn.edu/interview-matthieu-ricard
 author:
@@ -10,7 +10,6 @@ tags:
 related:
   - "[[Matthieu Ricard]]"
 ---
-
 *More than 35 years ago, Matthieu Ricard left a promising career in cellular genetics to study Buddhism in the Himalayas. After earning a doctorate in biology from the prestigious Pasteur Institute in France, Ricard left Paris and moved to Darjeeling, India to study with a great Tibetan master. Today, Ricard draws upon his recent writings, research into brain plasticity and cognitive neuropsychology, and his work with neuroscientists and Buddhist practitioners at the Mind and Life Institute (co-founded by the Dalai Lama), while examining the interconnecting relationship between meditation, brain circuitry, and emotional balance.*
 
 **Will you briefly describe your background and area of expertise?**

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Thich Nhat Hanh: Extended Biography"
 source: https://plumvillage.org/about/thich-nhat-hanh/biography/thich-nhat-hanh-full-biography
 author:
@@ -9,7 +9,6 @@ tags:
   - clippings
   - biography
 ---
-
 Zen Master [[Thich Nhat Hanh]] is a global spiritual leader, poet, and peace activist, renowned for his powerful teachings and bestselling writings on mindfulness and peace.
 
 ##### Editor’s note on names:

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Oikeiōsis — appropriation expanding from the self to the rational community"
 source: "https://readaurelius.org/dogma/oikeiosis"
 author:
@@ -10,7 +10,6 @@ description: "Oikeiōsis — appropriation expanding from the self to the ration
 tags:
   - "clippings"
 ---
-
 Appears in **66**
 
 Related **3**

@@ -1,10 +1,9 @@
----
+﻿---
 created: 2026-07-10
 tags:
   - video-game
   - puzzle
 ---
-
 A fantastic puzzle game that can be finished under two hours. Some of my favourite quotes:
 
 > The worst thing you can do is focus on negativity. It won't spare you from the cage of death, the pain of disease, the cruelty of time, the cold shell of human nature or the eventual loss of everything you've ever held dear. Whatever you do, don't focus on that!

@@ -1,4 +1,4 @@
----
+﻿---
 title: The Thirty-Seven Practices of Bodhisattvas
 source: https://www.37practices.info/wp-content/uploads/2018/01/37practices.pdf
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 Homage to Lokeshvaraya!
 
 At all times I prostrate with respectful three doors to the supreme guru and the Protector Chenrezig who, though realizing that all phenomena neither come nor go, strive solely for the welfare of migrators.

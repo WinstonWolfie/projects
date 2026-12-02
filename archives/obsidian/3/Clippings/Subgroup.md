@@ -1,4 +1,4 @@
----
+﻿---
 title: "Subgroup"
 source: "https://en.wikipedia.org/wiki/Subgroup"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a branch of [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[subgroup]]
 
 Formally, given a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") G under a [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") ∗, a [subset](https://en.wikipedia.org/wiki/Subset "Subset") H of G is called a **subgroup** of G if H also forms a group under the operation ∗. More precisely, H is a subgroup of G if the [restriction](https://en.wikipedia.org/wiki/Restriction_(mathematics) "Restriction (mathematics)") of ∗ to *H* × *H* is a group operation on H. This is often denoted *H* ≤ *G*, read as "H is a subgroup of G".

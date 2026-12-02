@@ -1,4 +1,4 @@
----
+﻿---
 z-lib:
   - "[Abstract Algebra (Herstein)](https://reader.z-library.sk/read/6387429ab1186bb8e1011e7d5d58ea83eee2f37e7c09fda6e2b4e02faacb1a24/book/V8vlQ2KqOe/abstract-algebra.html/abstract-algebra.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=c3319e3467f3240c8cd56ed16f3e053fa2ac5de5b079770b0c87d80f445bbf65&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FOowRn0qPwl&file_access_token=eyJleHAiOjE3ODgzOTUwODEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNjM4NzQyOWFiMTE4NmJiOGUxMDExZTdkNWQ1OGVhODNlZWUyZjM3ZTdjMDlmZGE2ZTJiNGUwMmZhYWNiMWEyNCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.WLo01KnL0FqIjCzThIi0Pl7XLf9DGy1cWaUKF8tmPRU)"
   - "[Herstein solutions](https://reader.z-lib.sk/read/2ffe3599361f995753acada0921eb820b76537dc9a22770f34a4883366e515a2/book/3zaBlkaWqb/complete-solution-guide-to-in-herstein-abstract-algebra-3ed.html/complete-solution-guide-to-in-herstein-abstract-algebra-3ed.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=20c72430df7ebfc2080c8d8cab7d23b67858b92d06d4d56e4ab39ffed9e5764c&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2F0mJovEK4A7&file_access_token=eyJleHAiOjE3ODk4MTEzNzUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMmZmZTM1OTkzNjFmOTk1NzUzYWNhZGEwOTIxZWI4MjBiNzY1MzdkYzlhMjI3NzBmMzRhNDg4MzM2NmU1MTVhMiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.ROT6GF4ZfvBI6XvGMwHyxYw32L10oA-7aQ5i2PvStv8)"
@@ -14,7 +14,6 @@ sr-due: 2026-11-25
 sr-interval: 11
 sr-ease: 210
 ---
-
 also see [[Abstract Algebra - Applications to Galois Theory, Algebraic Geometry, Representation Theory and Cryptography]]
 
 Artin's Algebra is full of examples. I like it. You are going to review a ton of related stuff along the way.

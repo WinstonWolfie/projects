@@ -1,4 +1,4 @@
----
+﻿---
 title: Morning meditation
 source: https://readaurelius.org/exercise/morning-meditation
 author:
@@ -9,7 +9,6 @@ description: Morning meditation
 tags:
   - clippings
 ---
-
 Appears in **5**
 
 Related **0**

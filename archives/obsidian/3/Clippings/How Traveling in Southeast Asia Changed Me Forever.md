@@ -1,4 +1,4 @@
----
+﻿---
 title: How Traveling in Southeast Asia Changed Me Forever
 source: https://www.thisamericangirl.com/2014/06/16/traveling-southeast-asia-changed-forever/
 author:
@@ -12,7 +12,6 @@ tags:
   - southeast-asia
 note: this website stopped updating in 2018
 ---
-
 [![What I Learned In SEA - 01](https://www.thisamericangirl.com/wp-content/uploads/2014/06/What-I-Learned-In-SEA-01.jpg)](https://www.thisamericangirl.com/wp-content/uploads/2014/06/What-I-Learned-In-SEA-01.jpg)
 
 When I flew to Vietnam eight months ago, I had no idea what I was getting myself into.
