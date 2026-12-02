@@ -137,15 +137,17 @@
 
         const urlPattern = /https?:\/\/[^\s"'<>]+/g;
         const wikiLinkPattern = /(!?)\[\[([^\]]+)\]\]/g;
+        const markdownLinkPattern = /\[([^\]]+)\]\(([^)]+)\)/g;
         const frontmatterText = frontmatter[1];
         
-        // Process both URLs and wikilinks
+        // Process URLs, wikilinks, and markdown links
         const tokens = [];
         let lastIndex = 0;
         
         const urlMatches = Array.from(frontmatterText.matchAll(urlPattern));
         const wikiMatches = Array.from(frontmatterText.matchAll(wikiLinkPattern));
-        const allMatches = [...urlMatches, ...wikiMatches].sort((a, b) => a.index - b.index);
+        const markdownMatches = Array.from(frontmatterText.matchAll(markdownLinkPattern));
+        const allMatches = [...urlMatches, ...wikiMatches, ...markdownMatches].sort((a, b) => a.index - b.index);
         
         for (const match of allMatches) {
           if (match.index >= lastIndex) {
@@ -154,8 +156,12 @@
             }
             if (match[0].startsWith('http')) {
               tokens.push({ type: 'url', value: match[0] });
-            } else {
-              tokens.push({ type: 'wikilink', value: match[0], embed: match[1], target: match[2] });
+            } else if (match[0].startsWith('[')) {
+              if (match[0].startsWith('[[')) {
+                tokens.push({ type: 'wikilink', value: match[0], embed: match[1], target: match[2] });
+              } else {
+                tokens.push({ type: 'markdown-link', value: match[0], text: match[1], href: match[2] });
+              }
             }
             lastIndex = match.index + match[0].length;
           }
@@ -171,6 +177,11 @@
             const link = document.createElement("a");
             link.href = token.value;
             link.textContent = token.value;
+            frontmatterBlock.append(link);
+          } else if (token.type === 'markdown-link') {
+            const link = document.createElement("a");
+            link.href = token.href;
+            link.textContent = token.text;
             frontmatterBlock.append(link);
           } else if (token.type === 'wikilink') {
             const target = token.target.split('|')[0].trim();
