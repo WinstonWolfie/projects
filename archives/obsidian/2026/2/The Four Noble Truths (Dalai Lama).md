@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/74ce719708cbff72f98c043977b76725417197fcba64ee00a45525020312f343/book/PNOVogoARk/the-four-noble-truths.html/the-four-noble-truths.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=fd37c8dee0c5c7f61be9213c6f78bbae739ea7bc70ab56e81c342552ce445283&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FglZpAMA2jD&file_access_token=eyJleHAiOjE3OTIwNTQ1ODUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNzRjZTcxOTcwOGNiZmY3MmY5OGMwNDM5NzdiNzY3MjU0MTcxOTdmY2JhNjRlZTAwYTQ1NTI1MDIwMzEyZjM0MyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.Y108aCIabwgBz9dc3jN7RzPPalCLVJkb8YQq8PiZrWU
+author:
+  - "[[Dalai Lama]]"
+created: 2026-10-08
+tags:
+  - buddhism
+---

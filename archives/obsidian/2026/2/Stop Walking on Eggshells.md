@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/f1903fd489e6f7150cc88ce8b0792fc2629cab67a1679228553cf1f3e70349ba/book/8vl01kM0ve/stop-walking-on-eggshells-3rd.html/stop-walking-on-eggshells-3rd.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=04303d82b029e63bc7e6b77ab1ae0175e767339d70a07cc0a4ea78c75dbe8996&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FowRA928ABl&file_access_token=eyJleHAiOjE3ODk2MDY0NTksInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZjE5MDNmZDQ4OWU2ZjcxNTBjYzg4Y2U4YjA3OTJmYzI2MjljYWI2N2ExNjc5MjI4NTUzY2YxZjNlNzAzNDliYSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.xFTCLmZsWmKVm_Ignf1mB3YlCwIiyRBEoO1UWivoO2Y
+created: 2026-09-10
+tags:
+  - borderline-personality-disorder
+---

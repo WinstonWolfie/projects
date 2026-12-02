@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="-73 28 480 360">
+ <title>Binomial expansion visualisation</title>
+ <desc>Visualisation of binomial expansion up to the 4th power by CMG Lee.</desc>
+ <defs>
+  <circle id="end" cx="0" cy="0" r="2" stroke-width="0.5" stroke="#000000" fill="none"/>
+
+  <g id="lab">
+   <path id="la" d="M -36,-36 L 0,0" stroke-dasharray="9,2" stroke="#cc0000"/>
+   <path id="lb" d="M  12,12  L 0,0" stroke-dasharray="2,2" stroke="#0000cc"/>
+  </g>
+
+  <g id="g3"><use xlink:href="#n3" stroke-opacity="0.0625" fill-opacity="0"/></g>
+  <g id="aaa" stroke="#cc0000" fill="#ff6666">
+   <path d="M 5,-5 h -30 l -15,15 v 30 h 30 l 15,-15 z"/>
+   <path d="M 5,-5 h -30 l -15,15 h 30 z"    fill="#ffffff" opacity="0.25"/>
+   <path d="M 5,-5 l -15,15 v 30 l 15,-15 z" fill="#000000" opacity="0.25"/>
+  </g>
+  <g id="aab3">
+   <g id="aab" stroke="#cc0000" fill="#ff6699">
+    <path d="M 10,-10 h -30 l -5,5 v 30 h 30 l 5,-5 z"/>
+    <path d="M 10,-10 h -30 l -5,5 h 30 z"  fill="#ffffff" opacity="0.25"/>
+    <path d="M 10,-10 l -5,5 v 30 l 5,-5 z" fill="#000000" opacity="0.25"/>
+    <path d="M 10,-10 l -5,5" stroke="#0000ff"/>
+   </g>
+   <g id="aba" stroke="#cc0000" fill="#ff66cc">
+    <path d="M 5,-15 h -30 l -15,15 v 10 h 30 l 15,-15 z"/>
+    <path d="M 5,-15 h -30 l -15,15 h 30 z"    fill="#ffffff" opacity="0.25"/>
+    <path d="M 5,-15 l -15,15 v 10 l 15,-15 z" fill="#000000" opacity="0.25"/>
+    <path d="M 5,-15 v 10 M -40,0 v 10 M -10,0 v 10" stroke="#0000ff"/>
+   </g>
+   <g id="baa" stroke="#cc0000" fill="#ff66cc">
+    <path d="M 15,-5 h -10 l -15,15 v 30 h 10 l 15,-15 z"/>
+    <path d="M 15,-5 h -10 l -15,15 h 10 z"    fill="#ffffff" opacity="0.25"/>
+    <path d="M 15,-5 l -15,15 v 30 l 15,-15 z" fill="#000000" opacity="0.25"/>
+    <path d="M 5,-5 h 10 M -10,10 h 10 M -10,40 h 10" stroke="#0000ff"/>
+   </g>
+  </g>
+  <g id="abb3">
+   <g id="abb" stroke="#0000cc" fill="#cc66ff">
+    <path d="M 10,-20 h -30 l -5,5 v 10 h 30 l 5,-5 z"/>
+    <path d="M 10,-20 h -30 l -5,5 h 30 z"  fill="#ffffff" opacity="0.25"/>
+    <path d="M 10,-20 l -5,5 v 10 l 5,-5 z" fill="#000000" opacity="0.25"/>
+    <path d="M 10,-20 h -30 M 5,-15 h -30 M 5,-5 h -30" stroke="#cc0000"/>
+   </g>
+   <g id="bab" stroke="#0000cc" fill="#cc66ff">
+    <path d="M 20,-10 h -10 l -5,5 v 30 h 10 l 5,-5 z"/>
+    <path d="M 20,-10 h -10 l -5,5 h 10 z"  fill="#ffffff" opacity="0.25"/>
+    <path d="M 20,-10 l -5,5 v 30 l 5,-5 z" fill="#000000" opacity="0.25"/>
+    <path d="M 20,-10 v 30 M 15,-5 v 30 M 5,-5 v 30" stroke="#cc0000"/>
+   </g>
+   <g id="bba" stroke="#0000cc" fill="#9966ff">
+    <path d="M 15,-15 h -10 l -15,15 v 10 h 10 l 15,-15 z"/>
+    <path d="M 15,-15 h -10 l -15,15 h 10 z"    fill="#ffffff" opacity="0.25"/>
+    <path d="M 15,-15 l -15,15 v 10 l 15,-15 z" fill="#000000" opacity="0.25"/>
+    <path d="M 5,-15 l -15,15 M 15,-15 l -15,15 M 15,-5 l -15,15" stroke="#cc0000"/>
+   </g>
+  </g>
+  <g id="bbb" stroke="#0000cc" fill="#6666ff">
+   <path d="M 20,-20 h -10 l -5,5 v 10 h 10 l 5,-5 z"/>
+   <path d="M 20,-20 h -10 l -5,5 h 10 z"  fill="#ffffff" opacity="0.25"/>
+   <path d="M 20,-20 l -5,5 v 10 l 5,-5 z" fill="#000000" opacity="0.25"/>
+  </g>
+ </defs>
+
+ <circle cx="0" cy="0" r="99999" fill="#ffffff"/>
+
+ <g font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="middle" stroke-linejoin="round" stroke-width="1.5" stroke="none" fill="#000000">
+  <g transform="translate(0,55)">
+   <g transform="translate(-17,-10)">
+    <text x="0" y="0"><tspan>(</tspan><tspan font-style="italic">a</tspan><tspan>+</tspan><tspan font-style="italic">b</tspan><tspan>)</tspan><tspan dy="-6" font-size="12">1</tspan></text>
+    <text x="50" y="0"><tspan>=</tspan></text>
+    <text x="90" y="0"><tspan font-style="italic">a</tspan></text>
+    <text x="245" y="0"><tspan>+</tspan></text>
+    <text x="407" y="0"><tspan font-style="italic">b</tspan></text>
+   </g>
+   <g id="n1">
+    <g id="a">
+     <path d="M -40,0 h 30" stroke="#cc0000" stroke-width="3"/>
+     <use xlink:href="#end" transform="translate(-10,0)"/>
+     <use xlink:href="#end" transform="translate(-40,0)"/>
+    </g>
+    <g id="b">
+     <path d="M -10,0 h 10" stroke="#0000cc" stroke-width="3"/>
+     <use xlink:href="#end"/>
+     <use xlink:href="#end" transform="translate(-10,0)"/>
+    </g>
+   </g>
+   <g id="g1"><use xlink:href="#n1" stroke-opacity="0.125" fill-opacity="0"/></g>
+   <g transform="translate(100,0)"><use xlink:href="#n1" opacity="0.2"/><use xlink:href="#a"/></g>
+   <g transform="translate(395,0)"><use xlink:href="#n1" opacity="0.2"/><use xlink:href="#b"/></g>
+  </g>
+
+  <g transform="translate(0,100)">
+   <g transform="translate(-17,-10)">
+    <text x="0" y="0"><tspan>(</tspan><tspan font-style="italic">a</tspan><tspan>+</tspan><tspan font-style="italic">b</tspan><tspan>)</tspan><tspan dy="-6" font-size="12">2</tspan></text>
+    <text x="51" y="0"><tspan>=</tspan></text>
+    <text x="95" y="0"><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">2</tspan></text>
+    <text x="165" y="0"><tspan>+</tspan></text>
+    <text x="245" y="0"><tspan>2</tspan><tspan font-style="italic">ab</tspan></text>
+    <text x="325" y="0"><tspan>+</tspan></text>
+    <text x="408" y="0"><tspan font-style="italic">b</tspan><tspan dy="-6" font-size="12">2</tspan></text>
+   </g>
+   <g id="n2">
+    <rect id="aa" x="-40" y="10" width="30" height="30" stroke="#cc0000" fill="#ff6666"/>
+    <g id="ab" stroke="#cc0000" fill="#ff66ff">
+     <rect x="-10" y="10" width="10" height="30"/>
+     <rect x="-40" y="0"  width="30" height="10"/>
+     <path d="M -10,10 h 10 M -10,40 h 10  M -40,0 v 10 M -10,0 v 10" stroke="#0000ff"/>
+    </g>
+    <rect id="bb" x="-10" y="0"  width="10" height="10" stroke="#0000cc" fill="#6666ff"/>
+   </g>
+   <g id="g2"><use xlink:href="#n2" stroke-opacity="0.125" fill-opacity="0"/></g>
+   <g transform="translate(100,0)"><use xlink:href="#g2"/><use xlink:href="#aa"/></g>
+   <g transform="translate(250,0)"><use xlink:href="#g2"/><use xlink:href="#ab"/></g>
+   <g transform="translate(395,0)"><use xlink:href="#g2"/><use xlink:href="#bb"/></g>
+  </g>
+
+  <g transform="translate(0,200)">
+   <g transform="translate(-17,-30)">
+    <text x="0" y="0"><tspan>(</tspan><tspan font-style="italic">a</tspan><tspan>+</tspan><tspan font-style="italic">b</tspan><tspan>)</tspan><tspan dy="-6" font-size="12">3</tspan></text>
+    <text x="53" y="0"><tspan>=</tspan></text>
+    <text x="100" y="0"><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">3</tspan></text>
+    <text x="145" y="0"><tspan>+</tspan></text>
+    <text x="200" y="0"><tspan>3</tspan><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">2</tspan><tspan dy="6" font-style="italic">b</tspan></text>
+    <text x="250" y="0"><tspan>+</tspan></text>
+    <text x="305" y="0"><tspan>3</tspan><tspan font-style="italic">ab</tspan><tspan dy="-6" font-size="12">2</tspan></text>
+    <text x="360" y="0"><tspan>+</tspan></text>
+    <text x="406" y="0"><tspan font-style="italic">b</tspan><tspan dy="-6" font-size="12">3</tspan></text>
+   </g>
+   <g id="n3">
+    <use xlink:href="#aaa"/>
+    <use xlink:href="#abb"/>
+    <use xlink:href="#bab"/>
+    <use xlink:href="#bbb"/>
+    <use xlink:href="#aba"/>
+    <use xlink:href="#baa"/>
+    <use xlink:href="#bba"/>
+   </g>
+   <g transform="translate(100,0)"><use xlink:href="#g3"/><use xlink:href="#aaa" /></g>
+   <g transform="translate(195,0)"><use xlink:href="#g3"/><use xlink:href="#aab3"/></g>
+   <g transform="translate(290,0)"><use xlink:href="#g3"/><use xlink:href="#abb3"/></g>
+   <g transform="translate(375,0)"><use xlink:href="#g3"/><use xlink:href="#bbb" /></g>
+  </g>
+
+  <g transform="translate(0,332)">
+   <g transform="translate(-17,-64)">
+    <text x="0" y="0"><tspan>(</tspan><tspan font-style="italic">a</tspan><tspan>+</tspan><tspan font-style="italic">b</tspan><tspan>)</tspan><tspan dy="-6" font-size="12">4</tspan></text>
+    <text x="55" y="0"><tspan>=</tspan></text>
+    <text x="100" y="0"><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">4</tspan></text>
+    <text x="135" y="0"><tspan>+</tspan></text>
+    <text x="175" y="0"><tspan>4</tspan><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">3</tspan><tspan dy="6" font-style="italic">b</tspan></text>
+    <text x="215" y="0"><tspan>+</tspan></text>
+    <text x="260" y="0"><tspan>6</tspan><tspan font-style="italic">a</tspan><tspan dy="-6" font-size="12">2</tspan><tspan dy="6" font-style="italic">b</tspan><tspan dy="-6" font-size="12">2</tspan></text>
+    <text x="300" y="0"><tspan>+</tspan></text>
+    <text x="340" y="0"><tspan>4</tspan><tspan font-style="italic">ab</tspan><tspan dy="-6" font-size="12">3</tspan></text>
+    <text x="375" y="0"><tspan>+</tspan></text>
+    <text x="406" y="0"><tspan font-style="italic">b</tspan><tspan dy="-6" font-size="12">4</tspan></text>
+   </g>
+   <g id="n4" transform="translate(8,0)">
+    <use xlink:href="#n3" transform="translate(-36,-36)"/>
+    <use xlink:href="#n3" opacity="0.25"/>
+    <use xlink:href="#n3" transform="translate(12,12)"/>
+    <use xlink:href="#lab" transform="translate(20,-20)"/>
+    <use xlink:href="#lab" transform="translate(-40,40)"/>
+   </g>
+   <g transform="translate(130,0)">
+    <use xlink:href="#g4"/>
+    <use xlink:href="#aaa" opacity="0.25"/>
+    <use xlink:href="#aaa" transform="translate(-36,-36)"/>
+    <use xlink:href="#la"  transform="translate(5,-5)"/>
+    <use xlink:href="#la"  transform="translate(-40,40)"/>
+   </g>
+   <g transform="translate(205,0)">
+    <use xlink:href="#g4"/>
+    <use xlink:href="#aab3" transform="translate(-36,-36)"/>
+    <g opacity="0.25">
+     <use xlink:href="#aaa"/>
+     <use xlink:href="#aba"/>
+     <use xlink:href="#baa"/>
+    </g>
+    <use xlink:href="#aaa"  transform="translate(12,12)"/>
+    <use xlink:href="#la"   transform="translate(5,-15)"/>
+    <use xlink:href="#la"   transform="translate(-40,10)"/>
+    <use xlink:href="#lb"   transform="translate(-40,40)"/>
+    <use xlink:href="#lb"   transform="translate(5,-5)"/>
+   </g>
+   <g transform="translate(275,0)">
+    <use xlink:href="#g4"/>
+    <use xlink:href="#abb3" transform="translate(-36,-36)"/>
+    <g opacity="0.25">
+     <use xlink:href="#aab3"/>
+     <use xlink:href="#abb3"/>
+    </g>
+    <use xlink:href="#aab3" transform="translate(12,12)"/>
+    <use xlink:href="#la"   transform="translate(10,-20)"/>
+    <use xlink:href="#la"   transform="translate(-25,-5)"/>
+    <use xlink:href="#lb"   transform="translate(-40,10)"/>
+    <use xlink:href="#lb"   transform="translate(5,-15)"/>
+   </g>
+   <g transform="translate(335,0)">
+    <use xlink:href="#g4"/>
+    <use xlink:href="#bbb"  transform="translate(-36,-36)"/>
+    <g opacity="0.25">
+     <use xlink:href="#bbb"/>
+     <use xlink:href="#abb3"/>
+    </g>
+    <use xlink:href="#abb3" transform="translate(12,12)"/>
+    <use xlink:href="#la"   transform="translate(20,-20)"/>
+    <use xlink:href="#la"   transform="translate(5,-5)"/>
+    <use xlink:href="#lb"   transform="translate(-25,-5)"/>
+    <use xlink:href="#lb"   transform="translate(10,-20)"/>
+   </g>
+   <g transform="translate(370,0)">
+    <use xlink:href="#g4"/>
+    <use xlink:href="#bbb" opacity="0.25"/>
+    <use xlink:href="#bbb" transform="translate(12,12)"/>
+    <use xlink:href="#lb"  transform="translate(20,-20)"/>
+    <use xlink:href="#lb"  transform="translate(5,-5)"/>
+   </g>
+  </g>
+ </g>
+</svg>

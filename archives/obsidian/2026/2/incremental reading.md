@@ -1,0 +1,1 @@
+A technique pioneered by [[SuperMemo]] in which you import materials, split long materials and prioritise each pieces to be read later. It benefited me for many years, but gradually dropped due to me getting more comfortable just reading.

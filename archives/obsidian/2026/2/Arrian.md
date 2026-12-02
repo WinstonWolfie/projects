@@ -1,0 +1,4 @@
+Arrian was [[Epictetus]]'s student. Epictetus didn't write anything down, so Arrian was the sole contributor for most of what we now know about Epictetus, much like [[Plato]] with [[Socrates]]. [[James Stockdale|Stockdale]] had a funny anecdote:
+
+> [!ob-epub|yellow] [[Books/The Philosophy of Cognitive-Behavioural Therapy (CBT) - Stoic Philosophy as Rational and Cognitive Psychotherapy.epub#cfi=/6/72!/4[ch04]/2/2/30/1:0&end=/6/72!/4[ch04]/2/2/30/1:348|Part I Philosophy and cognitive-behavioural therapy › 4 Stoic philosophy and psychology]]
+> The most important precepts for Stoic students to rehearse, derived from the lectures of Epictetus, appear to have been carefully collected together by his follower Arrian. “After hearing his first few lectures, he is reported to have exclaimed something like, ‘Son of a gun! We’ve got to get this guy down on papyrus!’ ” (Stockdale, 1995, p. 186).

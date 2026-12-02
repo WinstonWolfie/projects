@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/ba1c7ec049c521d14653a2384a63023748b5c39ed0632098b7107996a0afe429/book/VOwQ459Jj3/living-untethered-beyond-the-human-predicament.html/living-untethered-beyond-the-human-predicament.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=61d0758285de85e8e6d56e99aca7f2f95fec029dd4ffe722100b9e7552e7e5e1&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FMBGWnRz8BV&file_access_token=eyJleHAiOjE3ODg2MDc4NDgsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYmExYzdlYzA0OWM1MjFkMTQ2NTNhMjM4NGE2MzAyMzc0OGI1YzM5ZWQwNjMyMDk4YjcxMDc5OTZhMGFmZTQyOSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.bMFJv8IwieVj-_vAuHDHOaqwgDLxTmz4bXqDcebfKLY
+goodreads: https://www.goodreads.com/book/show/59552636-living-untethered
+author:
+  - "[[Michael Singer]]"
+created: 2026-08-29
+---

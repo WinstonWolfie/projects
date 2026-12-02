@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/7a6512d325c65887ee482fd2c5a76d2adbbef4a5e3d456abb5f5a842500d5a38/book/gjGZX5mWRW/the-essential-epicurus-letters-principal-doctrines-vatican-sayings-and-fragments.html/the-essential-epicurus-letters-principal-doctrines-vatican-sayings-and-fragments.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=6b4868112a0332a370fb211cf6fc12ffe81178767cecb11195e65543b4371e5d&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FXB99DQ2PBd&file_access_token=eyJleHAiOjE3OTIyNzgwMzcsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiN2E2NTEyZDMyNWM2NTg4N2VlNDgyZmQyYzVhNzZkMmFkYmJlZjRhNWUzZDQ1NmFiYjVmNWE4NDI1MDBkNWEzOCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.Dy1U0UzEKiKloe5vBxplBx15yfo-HVVpW_VRR0k9D0s
+author: "[[Epicurus]]"
+created: 2026-10-11
+tags:
+  - epicureanism
+---

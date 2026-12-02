@@ -1,0 +1,3 @@
+In [[SUSY]], you get quartz sand by [[macerator|macerating]] [[sand]]. It has the formula $\ce{SiO_2},$ same as [[silicon dioxide]].
+
+See its real-life form: [[How is quartz sand different from beach sand]].

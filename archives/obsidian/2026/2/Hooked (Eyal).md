@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/8d60a0c47419bc6ea68bae64e88564847b19f950b42f01e17ed74fa4add01434/book/0OZLpQqojd/hooked.html/hooked.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=6c5328e4059f49d78f0fcf9782d06ce6b33ccfe776b278896f87935abab79534&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FlZl4VYoAZK&file_access_token=eyJleHAiOjE3ODg0OTg2MzgsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiOGQ2MGEwYzQ3NDE5YmM2ZWE2OGJhZTY0ZTg4NTY0ODQ3YjE5Zjk1MGI0MmYwMWUxN2VkNzRmYTRhZGQwMTQzNCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.0z4z7GAsGQxTgWZBoG0lgeNvr_bLq5XvIng0xfGo3-s
+goodreads: https://www.goodreads.com/en/book/show/22668729-hooked
+created: 2026-08-28
+tags:
+  - addiction
+---

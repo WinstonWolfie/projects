@@ -1,0 +1,1 @@
+The function that maps each integer $x$ to its remainder modulo 4 (a number in {0, 1, 2, 3}) is a [[homomorphism]] from the [[ring]] ${\displaystyle \mathbb {Z} }$ to the quotient ring ${\displaystyle \mathbb {Z} /4\mathbb {Z} }.$

@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/e5f032f532d74e741d57c90aeeeeb95e27c20846e372a3c09a93765b01fcc973/book/6Ej8W4o3R9/cognitivebehavioural-therapy-research-practice-and-philosophy-library-of-social-work-practice.html/cognitivebehavioural-therapy-research-practice-and-philosophy-library-of-social-work-practice.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=6727b0786b372d1b52d6d2068cff5fd1b23d82073f9687b55aeefa5f97ab08a6&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FVABVJvYgBz&file_access_token=eyJleHAiOjE3OTIwNTAwNzMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZTVmMDMyZjUzMmQ3NGU3NDFkNTdjOTBhZWVlZWI5NWUyN2MyMDg0NmUzNzJhM2MwOWE5Mzc2NWIwMWZjYzk3MyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.msN6x1xhelReF1BfXMn5iLYxlBmqM7vl-SFllNQtArE
+author:
+  - "[[Brian Sheldon]]"
+created: 2026-10-08
+tags:
+  - cognitive-behavioural-therapy
+---

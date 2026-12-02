@@ -1,0 +1,1 @@
+Walking. Really, this is just like *walking*. But if we have to be jargony about it, it's moderate-intensity [[aerobic exercise]] below the [[lactate]] threshold, at 60% to 70% of the maximum [[heart rate]].

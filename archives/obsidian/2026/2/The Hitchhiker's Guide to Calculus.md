@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/15c32ceee944b986eb9581182d3d4eba7e0fc658ddc5e606dec1c17b5a3398d6/book/0vpLqLaNvr/the-hitchhikers-guide-to-calculus.html/the-hitchhikers-guide-to-calculus.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=6392e89f1d0a26bc011d01d87f0e12b8535713b4e34d3d77d0494966a455afbc&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F5ZKQpQ4yB3&file_access_token=eyJleHAiOjE3OTA2NzkzNDMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMTVjMzJjZWVlOTQ0Yjk4NmViOTU4MTE4MmQzZDRlYmE3ZTBmYzY1OGRkYzVlNjA2ZGVjMWMxN2I1YTMzOThkNiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.7a7AryXB_tSRQwUR1xrcU_XUCken-HasgUdIXjsEkLU
+author:
+  - "[[Michael Spivak]]"
+created: 2026-09-22
+tags:
+  - calculus
+---

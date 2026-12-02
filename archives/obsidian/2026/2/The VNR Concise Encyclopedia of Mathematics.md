@@ -1,0 +1,8 @@
+---
+internet-archive: https://archive.org/details/vnrconciseencycl00gell
+z-lib: https://reader.z-library.sk/read/70e23d83767cb8ac95d5b782105362079d3aecf624895fe11e346f12d1040422/book/JveWED33RE/the-vnr-concise-encyclopedia-of-mathematics.html/the-vnr-concise-encyclopedia-of-mathematics.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=296b3dfea25b0ab98e0c07ec0bb5d3a924f7453b765f965709bdff8a8311cd0e&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FmZDMRGqqjY&file_access_token=eyJleHAiOjE3ODgxMDI4NTEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNzBlMjNkODM3NjdjYjhhYzk1ZDViNzgyMTA1MzYyMDc5ZDNhZWNmNjI0ODk1ZmUxMWUzNDZmMTJkMTA0MDQyMiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.sNfDI-8evhVyc7UQLYruxS5bWLlEi17btLKBuHDCBAY
+created: 2026-08-23
+tags:
+  - math
+note: borrowed from Internet Archive
+---

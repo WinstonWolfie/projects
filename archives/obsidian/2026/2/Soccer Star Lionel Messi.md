@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/bbeb928615927aefaa830d34b8a25030a284b2c5b5a0f54f1dbc33a1274d21bc/book/ojLQYGBevL/soccer-star-lionel-messi.html/soccer-star-lionel-messi.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=ee5b7c19dc722288019ccf6a097d334ef19aaf07fde588e22b7375ada1ab19b1&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F7j1g2d5nwb&file_access_token=eyJleHAiOjE3OTM3NTcxMzUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYmJlYjkyODYxNTkyN2FlZmFhODMwZDM0YjhhMjUwMzBhMjg0YjJjNWI1YTBmNTRmMWRiYzMzYTEyNzRkMjFiYyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.u66TpZ-qkWkaZSAJgmjQvZCJcjaRfjlg5NZkUCeI6Wc
+author: ""
+created: 2026-10-28
+tags:
+  - biography
+---

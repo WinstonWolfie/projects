@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/19d4ac15c8394a403c0c080abf1c4d29702abbae8b7740dbd031d6813d7a53a3/book/2R2JXxoGRG/homo-deus-a-brief-history-of-tomorrow.html/homo-deus-a-brief-history-of-tomorrow.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=4a5beae2507d00cd533a815600499919e10cdb359c852be2deeafe50a260d868&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F8BQ1Q7JxBb&file_access_token=eyJleHAiOjE3ODk4NjEwMDAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMTlkNGFjMTVjODM5NGE0MDNjMGMwODBhYmYxYzRkMjk3MDJhYmJhZThiNzc0MGRiZDAzMWQ2ODEzZDdhNTNhMyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.OyLKbjBYLDCe9nD2H085AI-vmYEipsvO7wRu1B6EZhs
+author:
+  - "[[Yuval Noah Harari]]"
+created: 2026-09-13
+---

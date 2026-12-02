@@ -1,0 +1,1 @@
+The contact process is a method for manufacturing [[sulfuric acid]]. [[Vanadium(V) oxide]] is the preferred catalyst, replacing the earlier [[platinum]], which is susceptible to reacting with [[arsenic]] impurities in the sulfur feedstock.

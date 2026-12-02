@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/89d0f24ebc1c055ba58d75eec2efafb1ac30b6719ca600737b7efb977d11226e/book/5R0lkpNwRp/21-lessons-for-the-21st-century.html/21-lessons-for-the-21st-century.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=c581df084cda921da64910fc2da18ab6343b9f8392a55ac3b7da7a4680ee1b8e&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaBkbG1pAje&file_access_token=eyJleHAiOjE3ODk4NjEwMTQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiODlkMGYyNGViYzFjMDU1YmE1OGQ3NWVlYzJlZmFmYjFhYzMwYjY3MTljYTYwMDczN2I3ZWZiOTc3ZDExMjI2ZSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.ao5GyDPpZd7h78OGPTte4dsQO16c4sN_XSYom9lBD0M
+author:
+  - "[[Yuval Noah Harari]]"
+created: 2026-09-13
+---

@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/7cbd157b327b3ddd76d3b64f7428389e2a08bea3a4b50043283d1aeec78218e1/book/rZO9AwkyOe/the-democracy-project-a-history-a-crisis-a-movement.html/the-democracy-project-a-history-a-crisis-a-movement.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=ab45859aa77689237c0ed16808f9366794d35dd70c45dea7cf689b6ba989ce37&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FYywJ0Y92jD&file_access_token=eyJleHAiOjE3OTAzODc5NDAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiN2NiZDE1N2IzMjdiM2RkZDc2ZDNiNjRmNzQyODM4OWUyYTA4YmVhM2E0YjUwMDQzMjgzZDFhZWVjNzgyMThlMSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.mVr2d8SxwXuEfU7gJ5iMPOBa91PlG02EpUbx7MxRnLM
+author:
+  - "[[David Graeber]]"
+created: 2026-09-19
+---

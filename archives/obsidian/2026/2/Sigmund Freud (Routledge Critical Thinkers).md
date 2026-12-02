@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/4bc8c6cfac9f63d4713219e8cd6fb1affcbe4abd75e0f1ffaf5c6ccd99ca731a/book/JR65oBP6ON/sigmund-freud.html/sigmund-freud.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=c6da717165b699f1af91b27344975c8e0731e480eeb5eb2a1eb47c45598dea1d&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2Fewzqm6VxBb&file_access_token=eyJleHAiOjE3OTM2Njg4NzEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNGJjOGM2Y2ZhYzlmNjNkNDcxMzIxOWU4Y2Q2ZmIxYWZmY2JlNGFiZDc1ZTBmMWZmYWY1YzZjY2Q5OWNhNzMxYSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.gODuNm3DQGutKG2wXDRZ0jbyOt2Vdy1z-Mw4ZWio8_g
+author: "[[Pamela Thurschwell]]"
+created: 2026-10-27
+tags:
+  - psychology
+---

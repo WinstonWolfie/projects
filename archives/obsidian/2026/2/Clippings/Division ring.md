@@ -1,0 +1,72 @@
+---
+title: "Division ring"
+source: "https://en.wikipedia.org/wiki/Division_ring"
+author:
+  - "[[Wikipedia]]"
+published: 2002-01-03
+created: 2026-08-31
+description:
+tags:
+  - "clippings"
+---
+In [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[division ring]]
+
+[Wedderburn's little theorem](https://en.wikipedia.org/wiki/Wedderburn's_little_theorem "Wedderburn's little theorem") asserts that all finite division rings are commutative and therefore [finite fields](https://en.wikipedia.org/wiki/Finite_field "Finite field").
+
+Historically, division rings were sometimes referred to as fields, while fields were called "commutative fields".[^5] In some languages, such as [French](https://en.wikipedia.org/wiki/French_language "French language"), the word equivalent to "field" ("corps") is used for both commutative and noncommutative cases, and the distinction between the two cases is made by adding qualificatives such as "corps commutatif" (commutative field) or "corps gauche" (skew field).
+
+All division rings are [simple](https://en.wikipedia.org/wiki/Simple_ring "Simple ring"). That is, they have no two-sided [ideal](https://en.wikipedia.org/wiki/Ideal_(ring_theory) "Ideal (ring theory)") besides the [zero ideal](https://en.wikipedia.org/wiki/Zero_ideal "Zero ideal") and itself.
+
+## Relation to fields and linear algebra
+
+All fields are division rings, and every non-field division ring is noncommutative. The best known example is the ring of [quaternions](https://en.wikipedia.org/wiki/Quaternion "Quaternion"). If one allows only [rational](https://en.wikipedia.org/wiki/Rational_number "Rational number") instead of [real](https://en.wikipedia.org/wiki/Real_number "Real number") coefficients in the constructions of the quaternions, one obtains another division ring. In general, if *R* is a ring and *S* is a [simple module](https://en.wikipedia.org/wiki/Simple_module "Simple module") over *R*, then, by [Schur's lemma](https://en.wikipedia.org/wiki/Schur's_lemma "Schur's lemma"), the [endomorphism ring](https://en.wikipedia.org/wiki/Endomorphism_ring "Endomorphism ring") of *S* is a division ring;[^6] every division ring arises in this fashion from some simple module.
+
+Much of [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra "Linear algebra") may be formulated, and remains correct, for [modules](https://en.wikipedia.org/wiki/Module_(mathematics) "Module (mathematics)") over a division ring *D* instead of [vector spaces](https://en.wikipedia.org/wiki/Vector_space "Vector space") over a field. Doing so, one must specify whether one is considering right or left modules, and some care is needed in properly distinguishing left and right in formulas. In particular, every module has a [basis](https://en.wikipedia.org/wiki/Basis_(linear_algebra) "Basis (linear algebra)"), and [Gaussian elimination](https://en.wikipedia.org/wiki/Gaussian_elimination "Gaussian elimination") can be used. So, everything that can be defined with these tools works on division algebras. [Matrices](https://en.wikipedia.org/wiki/Matrix_(mathematics) "Matrix (mathematics)") and their products are defined similarly.
+
+[Determinants](https://en.wikipedia.org/wiki/Determinant "Determinant") are not defined over noncommutative division algebras. Most things that require this concept cannot be generalized to noncommutative division algebras, although generalizations such as [quasideterminants](https://en.wikipedia.org/wiki/Quasideterminant "Quasideterminant") allow some results to be recovered.
+
+Working in coordinates, elements of a finite-dimensional right module can be represented by column vectors, which can be multiplied on the right by scalars, and on the left by matrices (representing linear maps); for elements of a finite-dimensional left module, row vectors must be used, which can be multiplied on the left by scalars, and on the right by matrices. The dual of a right module is a left module, and vice versa. The transpose of a matrix must be viewed as a matrix over the opposite division ring *D* <sup>op</sup> in order for the rule (*AB*) <sup>T</sup> = *B* <sup>T</sup> *A* <sup>T</sup> to remain valid.
+
+Every module over a division ring is [free](https://en.wikipedia.org/wiki/Free_module "Free module"); that is, it has a basis, and all bases of a module [have the same number of elements](https://en.wikipedia.org/wiki/Invariant_basis_number "Invariant basis number"). Linear maps between finite-dimensional modules over a division ring can be described by [matrices](https://en.wikipedia.org/wiki/Matrix_(mathematics) "Matrix (mathematics)"); the fact that linear maps by definition commute with scalar multiplication is most conveniently represented in notation by writing them on the *opposite* side of vectors as scalars are. The [Gaussian elimination](https://en.wikipedia.org/wiki/Gaussian_elimination "Gaussian elimination") algorithm remains applicable. The column rank of a matrix is the dimension of the right module generated by the columns, and the row rank is the dimension of the left module generated by the rows; the same proof as for the vector space case can be used to show that these ranks are the same and define the rank of a matrix.
+
+Division rings are the only [rings](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") over which every module is free: a ring *R* is a division ring if and only if every *R* -module is [free](https://en.wikipedia.org/wiki/Free_module "Free module").[^7]
+
+The [center](https://en.wikipedia.org/wiki/Center_of_a_ring "Center of a ring") of a division ring is commutative and therefore a field.[^8] Every division ring is therefore a [division algebra](https://en.wikipedia.org/wiki/Division_algebra "Division algebra") over its center. Division rings can be roughly classified according to whether or not they are finite dimensional or infinite dimensional over their centers. The former are called *centrally finite* and the latter *centrally infinite*. Every field is one dimensional over its center. The ring of [Hamiltonian quaternions](https://en.wikipedia.org/wiki/Hamiltonian_quaternions "Hamiltonian quaternions") forms a four-dimensional algebra over its center, which is isomorphic to the real numbers.
+
+[[division ring]]
+- The subset of the quaternions *a* + *bi* + *cj* + *dk*, such that a, b, c, and d belong to a fixed subfield of the [real numbers](https://en.wikipedia.org/wiki/Real_number "Real number"), is a noncommutative division ring. When this subfield is the field of [rational numbers](https://en.wikipedia.org/wiki/Rational_number "Rational number"), this is the division ring of *rational quaternions*.
+- Let ${\displaystyle \sigma$ be an [automorphism](https://en.wikipedia.org/wiki/Automorphism "Automorphism") of the field ${\displaystyle \mathbb {C} }$. Let ${\displaystyle \mathbb {C} ((z,\sigma ))}$ denote the ring of [formal Laurent series](https://en.wikipedia.org/wiki/Formal_Laurent_series "Formal Laurent series") with complex coefficients, wherein multiplication is defined as follows: instead of simply allowing coefficients to commute directly with the indeterminate ${\displaystyle z}$, for ${\displaystyle \alpha \in \mathbb {C} }$, define ${\displaystyle z^{i}\alpha$ for each index ${\displaystyle i\in \mathbb {Z} }$. If ${\displaystyle \sigma }$ is a non-trivial automorphism of [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number") (such as [conjugation](https://en.wikipedia.org/wiki/Complex_conjugate "Complex conjugate")), then the resulting ring of Laurent series is a noncommutative division ring known as a *skew Laurent series ring*;[^9] if *σ* = [id](https://en.wikipedia.org/wiki/Identity_function "Identity function") then it features the [standard multiplication of formal series](https://en.wikipedia.org/wiki/Ring_of_formal_Laurent_series "Ring of formal Laurent series"). This concept can be generalized to the ring of Laurent series over any fixed field ${\displaystyle F}$, given a nontrivial ${\displaystyle F}$ -automorphism ${\displaystyle \sigma }$.
+
+## Main theorems
+
+**[Wedderburn's little theorem](https://en.wikipedia.org/wiki/Wedderburn's_little_theorem "Wedderburn's little theorem")**: All finite division rings are commutative and therefore [finite fields](https://en.wikipedia.org/wiki/Finite_field "Finite field"). ([Ernst Witt](https://en.wikipedia.org/wiki/Ernst_Witt "Ernst Witt") gave a simple proof.)
+
+**[Frobenius theorem](https://en.wikipedia.org/wiki/Frobenius_theorem_(real_division_algebras) "Frobenius theorem (real division algebras)")**: The only finite-dimensional associative division algebras over the reals are the reals themselves, the [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number"), and the [quaternions](https://en.wikipedia.org/wiki/Quaternion "Quaternion").
+
+## Related notions
+
+Division rings *used to be* called "fields" in an older usage. In many languages, a word meaning "body" is used for division rings, in some languages designating either commutative or noncommutative division rings, while in others specifically designating commutative division rings (what we now call fields in English). A more complete comparison is found in the article on [fields](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)").
+
+The name "skew field" has an interesting [semantic](https://en.wikipedia.org/wiki/Lexical_semantics "Lexical semantics") feature: a modifier (here "skew") *widens* the scope of the base term (here "field"). Thus a field is a particular type of skew field, and not all skew fields are fields.
+
+While division rings and algebras as discussed here are assumed to have associative multiplication, [nonassociative division algebras](https://en.wikipedia.org/wiki/Division_algebra#Not_necessarily_associative_division_algebras "Division algebra") such as the [octonions](https://en.wikipedia.org/wiki/Octonion "Octonion") are also of interest.
+
+A [near-field](https://en.wikipedia.org/wiki/Near-field_(mathematics) "Near-field (mathematics)") is an algebraic structure similar to a division ring, except that it has only one of the two [distributive laws](https://en.wikipedia.org/wiki/Distributive_law "Distributive law").
+
+[^1]: In this article, rings have a 1.
+
+[^2]: 1948, Rings and Ideals. Northampton, Mass., Mathematical Association of America
+
+[^3]: Artin, Emil (1965), [Serge Lang](https://en.wikipedia.org/wiki/Serge_Lang "Serge Lang"); [John T. Tate](https://en.wikipedia.org/wiki/John_T._Tate "John T. Tate") (eds.), *Collected Papers*, New York: Springer
+
+[^4]: [Brauer, Richard](https://en.wikipedia.org/wiki/Richard_Brauer "Richard Brauer") (1932), "Über die algebraische Struktur von Schiefkörpern", *Journal für die reine und angewandte Mathematik*, **166** (4): 103–252
+
+[^5]: Within the English language area the terms "skew field" and "sfield" were mentioned 1948 by Neal McCoy [^2] as "sometimes used in the literature", and since 1965 *skewfield* has an entry in the [OED](https://en.wikipedia.org/wiki/OED "OED"). The German term [Schiefkörper](https://en.wikipedia.org/wiki/Schiefk%C3%B6rper?action=edit&redlink=1 "Schiefkörper (page does not exist)") is documented, as a suggestion by [van der Waerden](https://en.wikipedia.org/wiki/Van_der_Waerden "Van der Waerden"), in a 1927 text by [Emil Artin](https://en.wikipedia.org/wiki/Emil_Artin "Emil Artin"),[^3] and was used by [Emmy Noether](https://en.wikipedia.org/wiki/Emmy_Noether "Emmy Noether") as lecture title in 1928.[^4]
+
+[^6]: [Lam (2001)](#CITEREFLam2001), *[Schur's Lemma](https://books.google.com/books?id=f15FyZuZ3-4C&pg=PA33&dq=%22Schur%27s+Lemma%22)*, p. 33, at [Google Books](https://en.wikipedia.org/wiki/Google_Books "Google Books")
+
+[^7]: Grillet, Pierre Antoine. Abstract algebra. Vol. 242. Springer Science & Business Media, 2007
+
+[^8]: Simple commutative rings are fields. See [Lam (2001)](#CITEREFLam2001), *[simple commutative rings](https://books.google.com/books?id=f15FyZuZ3-4C&pg=PA39&dq=%22simple+commutative+rings%22)*, p. 39, at [Google Books](https://en.wikipedia.org/wiki/Google_Books "Google Books") and *[exercise 3.4](https://books.google.com/books?id=f15FyZuZ3-4C&pg=PA45&dq=%22center+of+a+simple+ring%22)*, p. 45, at [Google Books](https://en.wikipedia.org/wiki/Google_Books "Google Books")
+
+[^9]: [Lam (2001)](#CITEREFLam2001), p. 10.

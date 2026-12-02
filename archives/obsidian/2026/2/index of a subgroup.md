@@ -1,0 +1,1 @@
+The **index** of a [subgroup](https://en.wikipedia.org/wiki/Subgroup "Subgroup") _H_ in a group _G_ is the number of left [cosets](https://en.wikipedia.org/wiki/Coset "Coset") of _H_ in _G_, or equivalently, the number of right cosets of _H_ in _G_. See [[cosets and index]].

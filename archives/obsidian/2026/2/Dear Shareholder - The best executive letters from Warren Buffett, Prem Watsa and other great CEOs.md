@@ -1,0 +1,5 @@
+---
+z-lib: https://reader.z-library.sk/read/d6c3e136700bf9efc2a2ffb8ba533d76f65dd25ca1f213bf243bd140fb53772b/book/9vq62yQ5OA/dear-shareholder-the-best-executive-letters-from-warren-buffett-prem-watsa-and-other-great-ceos.html/dear-shareholder-the-best-executive-letters-from-warren-buffett-prem-watsa-and-other-great-ceos.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=556f6d503b91fc3c385269cb22316ebd34c9aa5db4970d93eb560c1af438330c&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FVBnrNkgDB1&file_access_token=eyJleHAiOjE3OTI5NzEzNTAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZDZjM2UxMzY3MDBiZjllZmMyYTJmZmI4YmE1MzNkNzZmNjVkZDI1Y2ExZjIxM2JmMjQzYmQxNDBmYjUzNzcyYiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.FCnE8vrvuodXouTXgNhYs9CQ5mxUmuY-QfGpg7nGt18
+author: 
+created: 2026-10-19
+---

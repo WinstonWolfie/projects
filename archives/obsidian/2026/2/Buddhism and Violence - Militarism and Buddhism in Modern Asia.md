@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/bf8d6afe5cbcd107e936db5c9d862ed4dc0af8de46e76bf3d6ed09dfa9599ba4/book/5jJkXaoQvp/buddhism-and-violence-militarism-and-buddhism-in-modern-asia-routledge-studies-in-religion.html/buddhism-and-violence-militarism-and-buddhism-in-modern-asia-routledge-studies-in-religion.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=cf156a29acc5ff21ee0f1306a13529397e8b54428efcbbe8722f2c96a0d3cd8a&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F0wEb7zePZz&file_access_token=eyJleHAiOjE3ODg1MDAyNTEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYmY4ZDZhZmU1Y2JjZDEwN2U5MzZkYjVjOWQ4NjJlZDRkYzBhZjhkZTQ2ZTc2YmYzZDZlZDA5ZGZhOTU5OWJhNCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.o5IIn4VYdtpKzzERQPV7fecPU3i5y9RWeFKB2aJVuV8
+created: 2026-08-28
+tags:
+  - buddhism
+---

@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/50c939311f1e76882f85431ac27ce45481158ee6a149aa4b95ec4dd6e0589f7c/book/ZjKeVVwXO0/i-am-a-strange-loop.html/i-am-a-strange-loop.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=b2af37f95ef6482e6139d2536f6a8a414cd2d708c3a427c426a7e7bba4e6ab08&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FXBe3rraRZb&file_access_token=eyJleHAiOjE3ODgyMjEzNjYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNTBjOTM5MzExZjFlNzY4ODJmODU0MzFhYzI3Y2U0NTQ4MTE1OGVlNmExNDlhYTRiOTVlYzRkZDZlMDU4OWY3YyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.PiRHSARuuFg_yPpG3cyKkQMLjI0ny81yc6fAPNOPbPQ
+goodreads: https://www.goodreads.com/book/show/123471
+author:
+  - "[[Douglas Hofstadter]]"
+created: 2026-08-25
+---

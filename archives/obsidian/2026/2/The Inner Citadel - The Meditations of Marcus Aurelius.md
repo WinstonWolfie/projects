@@ -1,0 +1,12 @@
+---
+original-title: "La citadelle intérieure: Introduction aux Pensées de Marc Aurèle"
+z-lib: https://reader.z-library.sk/read/214067f1edea253ad7e4b15f6e349f2eaa37c62158b8d15f6e72eb0d890279a9/book/qgjGpw87vW/the-inner-citadel-the-meditations-of-marcus-aurelius.html/the-inner-citadel-the-meditations-of-marcus-aurelius.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=a1bb4802825de16770666982224c5f4dfa5f2607a9a7cd982a3d1fbaa151bb97&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FAXB9Gqn5Zd&file_access_token=eyJleHAiOjE3OTI2Njg5NTIsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMjE0MDY3ZjFlZGVhMjUzYWQ3ZTRiMTVmNmUzNDlmMmVhYTM3YzYyMTU4YjhkMTVmNmU3MmViMGQ4OTAyNzlhOSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.NFLo8UniqSAQif4K6m3Ah1UC2VEHap57gVyxeco78Ao
+z-lib-fr: https://reader.z-library.sk/read/42b1ca58f8d83e6280aab5d737ddfb2adccbba3549e9bcadbe0affd17d86fb8e/book/qDOgxDy1RX/la-citadelle-intérieure-introduction-aux-pensées-de-marc-aurèle.html/la-citadelle-intérieure-introduction-aux-pensées-de-marc-aurèle.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=615217c5cd5732cdc00daa0a44274fbd3262bd8650de4e6941bdd0fdf51746ab&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2Fd2w8mlOYZm&file_access_token=eyJleHAiOjE3OTI2Njg4NTMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNDJiMWNhNThmOGQ4M2U2MjgwYWFiNWQ3MzdkZGZiMmFkY2NiYmEzNTQ5ZTliY2FkYmUwYWZmZDE3ZDg2ZmI4ZSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.ubwZjHnUUP2QItuNmuivNgrFy9zutXkvaKNrMejuvrg
+author: "[[Pierre Hadot]]"
+created: 2026-10-15
+tags:
+  - stoicism
+related:
+  - "[[A Short Guide to the Inner Citadel]]"
+  - "[[Meditations]]"
+---

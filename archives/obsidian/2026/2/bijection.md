@@ -1,0 +1,15 @@
+A **bijection**, **bijective function**, or **one-to-one correspondence** is a [function](https://en.wikipedia.org/wiki/Function_(mathematics) "Function (mathematics)") between two [[set]]s such that each element of the second set (the [codomain](https://en.wikipedia.org/wiki/Codomain "Codomain")) is the image of exactly one element of the first set (the [domain](https://en.wikipedia.org/wiki/Domain_of_a_function "Domain of a function")). Given a function ${\displaystyle f:A\to B}$, the image of an [element](https://en.wikipedia.org/wiki/Element_of_a_set "Element of a set") ${\displaystyle a\in A}$ is the element ${\displaystyle f(a)\in B}$ in the codomain. The pre-image of an element ${\displaystyle b\in B}$ is any element ${\displaystyle a\in A}$ in the domain such that ${\displaystyle f(a)=b}$. Equivalently, a bijection is a [relation](https://en.wikipedia.org/wiki/Binary_relation "Binary relation") between two sets such that each element of either set is paired with exactly one element of the other set.
+
+Bijections are precisely the [[isomorphism]]s in the [category](https://en.wikipedia.org/wiki/Category_theory "Category theory") *[Set](https://en.wikipedia.org/wiki/Category_of_sets "Category of sets")* of [sets](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") and set functions.
+
+## Properties
+
+- A function *f*: **R** → **R** is bijective if and only if its [graph](https://en.wikipedia.org/wiki/Graph_of_a_function "Graph of a function") meets every horizontal and vertical line exactly once.
+- If *X* is a set, then the bijective functions from *X* to itself, together with the operation of functional composition (${\displaystyle \circ }$), form a [group](https://en.wikipedia.org/wiki/Group_(algebra) "Group (algebra)"), the [symmetric group](https://en.wikipedia.org/wiki/Symmetric_group "Symmetric group") of *X*, which is denoted variously by S(*X*), *S <sub>X</sub>*, or *X*! (*X* [factorial](https://en.wikipedia.org/wiki/Factorial "Factorial")).
+- Bijections preserve [cardinalities](https://en.wikipedia.org/wiki/Cardinalities "Cardinalities") of sets: for a subset *A* of the domain with cardinality | *A* | and subset *B* of the codomain with cardinality | *B* |, one has the following equalities:
+	| *f* (*A*)| = | *A* | and | *f* <sup>−1</sup> (*B*)| = | *B* |.
+- If *X* and *Y* are [finite sets](https://en.wikipedia.org/wiki/Finite_set "Finite set") with the same cardinality, and *f*: *X → Y*, then the following are equivalent:
+	1. *f* is a bijection.
+	2. *f* is a [surjection](https://en.wikipedia.org/wiki/Surjection "Surjection").
+	3. *f* is an [injection](https://en.wikipedia.org/wiki/Injection_(mathematics) "Injection (mathematics)").
+- For a finite set *S*, there is a bijection between the set of possible [total orderings](https://en.wikipedia.org/wiki/Total_ordering "Total ordering") of the elements and the set of bijections from *S* to *S*. That is to say, the number of [permutations](https://en.wikipedia.org/wiki/Permutation "Permutation") of elements of *S* is the same as the number of total orderings of that set—namely, *n*!.

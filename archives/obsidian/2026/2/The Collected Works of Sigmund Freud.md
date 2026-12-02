@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/637a3b34deddae12ab5f88b959443e62d2f2ae24f35132102e53dc216e9eb5fc/book/6Ej8wMdmR9/the-collected-works-of-sigmund-freud.html/the-collected-works-of-sigmund-freud.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=6e5af3732a771f12710a3835ce0a109db1c5d260db8cde500fe52f6e1f03c265&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FVABVzOo0Bz&file_access_token=eyJleHAiOjE3OTM1NzU1NjAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNjM3YTNiMzRkZWRkYWUxMmFiNWY4OGI5NTk0NDNlNjJkMmYyYWUyNGYzNTEzMjEwMmU1M2RjMjE2ZTllYjVmYyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.oi9VVJCr2Vt6YYNmyBYCQfaJl_lhHVyjJWwy3rKMSHQ
+author: "[[Sigmund Freud]]"
+created: 2026-10-26
+tags:
+  - psychology
+---

@@ -1,0 +1,1 @@
+A **Gaussian rational** number is a [[complex number]] of the form *p* + *qi*, where *p* and *q* are both [[rational number]]s. The set of all Gaussian rationals forms the Gaussian rational [[field]], denoted **Q** (*i*), obtained by adjoining the [imaginary number](https://en.wikipedia.org/wiki/Imaginary_number "Imaginary number") *i* to the field of rationals **Q**.

@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/3d88c2b02dfba81c9922e0747caa5b8469a61d4d3ed1b7cbcc7623e2df2bc624/book/nDjEkg6zOo/the-stoic-sage-the-early-stoics-on-wisdom-sagehood-and-socrates.html/the-stoic-sage-the-early-stoics-on-wisdom-sagehood-and-socrates.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=de0dadba28872967653a484a24d35fd7e0885cd90bfb92880092a68638bfb6f0&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FAmZYMKYeZ5&file_access_token=eyJleHAiOjE3OTU1MTI0NjUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiM2Q4OGMyYjAyZGZiYTgxYzk5MjJlMDc0N2NhYTViODQ2OWE2MWQ0ZDNlZDFiN2NiY2M3NjIzZTJkZjJiYzYyNCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.kXnk9dhm1Hb_GJX7BFSdXya7560JJqHZvtuF1td7VIg
+author: "[[René Brouwer]]"
+created: 2026-11-17
+tags:
+---

@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/b3087cd00aa5c11308ea53e87e7bb34f71d10ef94fd9c7703f539a48425a062b/book/Lvy3KQo4RW/neurodiversity-for-dummies.html/neurodiversity-for-dummies.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=796ce0130f5bd6474cef848bc288f270be06e4a1f8d13f2d9285af96188f1434&file_access_token=eyJleHAiOjE3OTMxNDg1NjMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYjMwODdjZDAwYWE1YzExMzA4ZWE1M2U4N2U3YmIzNGY3MWQxMGVmOTRmZDljNzcwM2Y1MzlhNDg0MjVhMDYyYiIsImFjY2Vzc19sZXZlbCI6ImxpbWl0ZWQiLCJpc19wdWJsaWMiOnRydWV9.HHgOj0U9qBuph0IGI2BV1n8XKqfqNbat5VWTTXEdFaQ&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2FgZNmn8wlxL
+author:
+created: 2026-10-21
+tags:
+  - neurodiversity
+---

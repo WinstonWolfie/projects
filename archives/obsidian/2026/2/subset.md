@@ -1,0 +1,1 @@
+A [[set]] *A* is a **subset** of a set *B* [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") all [[element]]s of *A* are also elements of *B*; *B* is then a **superset** of *A*. It is possible for *A* and *B* to be equal; if they are unequal, then *A* is a **proper subset** of *B*.

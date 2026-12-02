@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/5544f408495d7137264d32e1eb16dbd9eb1189b930c153eeae77b5b0daaa27e9/book/eOWpg6lERb/atomic-habits-an-easy-proven-way-to-build-good-habits-break-bad-ones.html/atomic-habits-an-easy-proven-way-to-build-good-habits-break-bad-ones.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=3def5822ceed059d6cb37c74c20639f8269d08978ddf45389f3f9cb2fb8504c8&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FWZMVAQzMjx&file_access_token=eyJleHAiOjE3ODg5MTM2MjMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNTU0NGY0MDg0OTVkNzEzNzI2NGQzMmUxZWIxNmRiZDllYjExODliOTMwYzE1M2VlYWU3N2I1YjBkYWFhMjdlOSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.kyCVR1EZ3ucAfueDyoEbcHIHEDeEcbjTIATS5JTMROo
+created: 2026-09-02
+tags:
+  - popular
+  - self-help
+---

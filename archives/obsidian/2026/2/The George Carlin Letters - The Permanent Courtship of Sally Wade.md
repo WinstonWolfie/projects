@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/b56aecfe8ff7574f0c087dc78771fd08223542bd80a8ae2f160b77dba4455d0c/book/JveM1Vo3vE/the-george-carlin-letters-the-permanent-courtship-of-sally-wade.html/the-george-carlin-letters-the-permanent-courtship-of-sally-wade.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=51a6d322f0dd6ecfc56ab75f776b64383a003407a5787f1a8a7a6057a061e509&file_access_token=eyJleHAiOjE3ODg3NzY4NzYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYjU2YWVjZmU4ZmY3NTc0ZjBjMDg3ZGM3ODc3MWZkMDgyMjM1NDJiZDgwYThhZTJmMTYwYjc3ZGJhNDQ1NWQwYyIsImFjY2Vzc19sZXZlbCI6ImxpbWl0ZWQiLCJpc19wdWJsaWMiOnRydWV9.wtlS6pkbdBPqEUCNLWOuUi9bv0GXuKEqxWJpBBJCtas&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2FzeXnm0akZa
+created: 2026-08-31
+tags:
+  - letter
+---

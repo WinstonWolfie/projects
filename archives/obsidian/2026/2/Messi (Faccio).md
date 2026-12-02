@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/64ca32d794158cd2fbfb15565e41a3c58ce636c96381b1ab2a9fb1212ba42c76/book/QRMBP6wZjV/messi-a-biography.html/messi-a-biography.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=4a844fea46379094fea339481f7ffd1e80dbaf6b98aebb4dedd30c41cf5d7948&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FEBxRnv4GZd&file_access_token=eyJleHAiOjE3OTM3NjIxNzcsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNjRjYTMyZDc5NDE1OGNkMmZiZmIxNTU2NWU0MWEzYzU4Y2U2MzZjOTYzODFiMWFiMmE5ZmIxMjEyYmE0MmM3NiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.1Jfph6sGFCfC9WAbMoG5sOxfSxEbl-oAuJdEhGcE8a4
+author: "[[Leonardo Faccio]]"
+created: 2026-10-28
+tags:
+  - biography
+---
