@@ -1,5 +1,4 @@
 {% assign note_name = page.path | split: "/" | last | remove: ".md" %}
-{% assign metadata_fields = "date,status,episode,url,src,wp,doi,desc,aka" | split: "," %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -40,60 +39,15 @@
       border-left: 3px solid #ddd;
       color: #555;
     }
-
-    .metadata {
-      display: grid;
-      grid-template-columns: max-content minmax(0, 1fr);
-      gap: 0.25rem 1rem;
-      margin: 1.25rem 0 2rem;
-      padding: 1rem;
-      background: #f6f6f6;
-    }
-
-    .metadata dt {
-      font-weight: 600;
-    }
-
-    .metadata dd {
-      margin: 0;
-      overflow-wrap: anywhere;
-    }
   </style>
 </head>
-<body data-markdown-path="{{ page.path | escape }}" data-baseurl="{{ site.baseurl | escape }}">
+<body data-markdown-path="{{ page.path | escape }}" data-baseurl="{{ site.baseurl | escape }}" data-revision="{{ site.github.build_revision | escape }}">
   <main>
     <header>
       <a href="{{ site.baseurl }}/">Projects</a>
       <h1>{{ note_name | escape }}</h1>
     </header>
-    <dl class="metadata">
-      {% for field in metadata_fields %}
-        {% if field == "url" %}
-          <div id="frontmatter-url" hidden>
-            <dt>url</dt>
-            <dd id="frontmatter-url-value"></dd>
-          </div>
-        {% else %}
-          {% assign value = page[field] %}
-          {% if value %}
-            <div>
-              <dt>{{ field | escape }}</dt>
-              <dd>
-                {% if field == "date" %}
-                  {{ value | date: "%Y-%m-%d" }}
-                {% elsif field == "src" or field == "wp" %}
-                  <a href="{{ value | escape }}">{{ value | escape }}</a>
-                {% elsif field == "doi" %}
-                  <a href="https://doi.org/{{ value | escape }}">{{ value | escape }}</a>
-                {% else %}
-                  {{ value | escape }}
-                {% endif %}
-              </dd>
-            </div>
-          {% endif %}
-        {% endif %}
-      {% endfor %}
-    </dl>
+    <pre id="frontmatter" hidden></pre>
     <article id="note-content">{{ content }}</article>
     <p id="wiki-warning" role="status" hidden></p>
   </main>
@@ -116,6 +70,7 @@
       ? currentPath.slice(0, currentPath.lastIndexOf("/"))
       : "";
     const projectBase = document.body.dataset.baseurl.replace(/\/$/, "");
+    const buildRevision = document.body.dataset.revision || "main";
     const unresolvedLinks = new Set();
 
     const encodePath = (path) => path.split("/").map(encodeURIComponent).join("/");
@@ -152,9 +107,8 @@
 
     const noteUrl = (path) => `${projectBase}/${encodePath(path.replace(/\.md$/i, ".html"))}`;
     const rawUrl = (path) =>
-      `https://raw.githubusercontent.com/WinstonWolfie/projects/main/${encodePath(path)}`;
-    const urlMetadataRow = document.getElementById("frontmatter-url");
-    const urlMetadataValue = document.getElementById("frontmatter-url-value");
+      `https://raw.githubusercontent.com/WinstonWolfie/projects/${buildRevision}/${encodePath(path)}`;
+    const frontmatterBlock = document.getElementById("frontmatter");
     fetch(rawUrl(currentPath))
       .then((response) => {
         if (!response.ok) {
@@ -164,21 +118,16 @@
       })
       .then((markdown) => {
         const frontmatter = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
-        const urlField = frontmatter && frontmatter[1].match(/^url:\s*(.*?)\s*$/m);
-        if (!urlField || !urlField[1]) {
+        if (!frontmatter) {
           return;
         }
 
-        const value = urlField[1].trim().replace(/^(['"])(.*)\1$/, "$2");
-        const link = document.createElement("a");
-        link.href = value;
-        link.textContent = value;
-        urlMetadataValue.append(link);
-        urlMetadataRow.hidden = false;
+        frontmatterBlock.textContent = frontmatter[1];
+        frontmatterBlock.hidden = false;
       })
       .catch((error) => {
-        urlMetadataValue.textContent = "Unable to load url metadata.";
-        urlMetadataRow.hidden = false;
+        frontmatterBlock.textContent = "Unable to load frontmatter.";
+        frontmatterBlock.hidden = false;
         console.error(error);
       });
     const wikiLinkPattern = /(!?)\[\[([^\]]+)\]\]/g;
