@@ -94,21 +94,27 @@
         return null;
       }
 
-      const hasExtension = /\.md$/i.test(cleanedTarget);
-      const candidates = hasExtension ? [cleanedTarget] : [`${cleanedTarget}.md`];
+      // Extract anchor if present
+      const anchorMatch = cleanedTarget.match(/#(.*)$/);
+      const anchor = anchorMatch ? anchorMatch[0] : "";
+      const targetWithoutAnchor = anchorMatch ? cleanedTarget.slice(0, anchorMatch.index) : cleanedTarget;
+
+      const hasExtension = /\.md$/i.test(targetWithoutAnchor);
+      const candidates = hasExtension ? [targetWithoutAnchor] : [`${targetWithoutAnchor}.md`];
       for (const candidate of candidates) {
         const relativePath = currentDirectory ? `${currentDirectory}/${candidate}` : candidate;
         const resolved = pathsByLowercase.get(normalizeTarget(relativePath)) ||
           pathsByLowercase.get(normalizeTarget(candidate));
         if (resolved) {
-          return resolved;
+          return resolved + anchor;
         }
       }
 
-      const basename = normalizeTarget(cleanedTarget.split("/").pop().replace(/\.md$/i, ""));
-      return markdownPaths.find((path) =>
+      const basename = normalizeTarget(targetWithoutAnchor.split("/").pop().replace(/\.md$/i, ""));
+      const result = markdownPaths.find((path) =>
         normalizeTarget(path.split("/").pop().replace(/\.md$/i, "")) === basename
-      ) || null;
+      );
+      return result ? result + anchor : null;
     };
 
     const resolveEmbedTarget = (target) => {
@@ -118,7 +124,12 @@
         : [currentDirectory, cleanedTarget].filter(Boolean).join("/");
     };
 
-    const noteUrl = (path) => `${projectBase}/${encodePath(path.replace(/\.md$/i, ".html"))}`;
+    const noteUrl = (path) => {
+      const anchorMatch = path.match(/#(.*)$/);
+      const anchor = anchorMatch ? anchorMatch[0] : "";
+      const pathWithoutAnchor = anchorMatch ? path.slice(0, anchorMatch.index) : path;
+      return `${projectBase}/${encodePath(pathWithoutAnchor.replace(/\.md$/i, ".html"))}${anchor}`;
+    };
     const rawUrl = (path) =>
       `https://raw.githubusercontent.com/WinstonWolfie/projects/${buildRevision}/${encodePath(path)}`;
     const frontmatterBlock = document.getElementById("frontmatter");
