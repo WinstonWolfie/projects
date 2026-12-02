@@ -1,0 +1,47 @@
+# 2026-11-22
+
+I am here to do the work of a human being. Health itself isn't good nor bad, but health contributes to me fulfilling my virtue and responsibilities. Bad health in bad people is good for all mankind, just like the receding of cancer is good for the body as a whole.
+
+# 2026-11-23
+
+Everything happening around the world right now, isn't something you haven't seen before. Technological advancements? We have wheels, gunpowders, and everything from the industrial revolution. Bad economic times? There is always some place that the locals lament the economy. Financial security is at risk? What about war times, inflation times, natural disasters? Remind yourself that the thing stresses you happened countless times before, and you will [[laugh at impressions|laugh at yourself]] being stressful about it. Better yet, take action. If you don't want to repeat history, learn history.
+
+# 2026-11-24
+
+I am made from the same materials that made up stars, planets, earth, flowers, trees, and every other living being on planet earth. To reject this inter-connectness is to reject nature.
+
+Inspiration: [Méditation cosmique guidée par Thich Nhat Hanh](https://www.youtube.com/watch?v=pOsABf-K2W0)
+
+# 2026-11-25
+
+Your nature entails eating and drinking, but only in what's enough. So if you love yourself, love your nature as well.
+
+Inspiration:
+
+> οὐ γὰρ φιλεῖς σεαυτόν, ἐπεί τοι καὶ τὴν φύσιν ἄν σου καὶ τὸ βούλημα ταύτης ἐφίλεις. — [Meditations, 5.1](https://readaurelius.org/passage/5/1)
+
+# 2026-11-26
+
+The only thing worth fearing is fear itself.
+
+"I have fear. It has a start and an end." That's a fact.
+
+"I have fear. It's bad." That's an opinion.
+
+# 2026-11-27
+
+You know what your duties are. Take a step back, and will [[laugh at impressions|laugh at yourself]] for delaying them.
+
+Think about what Marcus said:
+
+> τί τοῦ ἔργου τὸ ἀφόρητον καὶ ἀνύποιστον; αἰσχυνθήσῃ γὰρ ὁμολογῆσαι. — [Meditations, 8.36](https://readaurelius.org/passage/8/36)
+
+# 2026-12-02
+
+## 1
+
+Most of our impressions and impulses aren't examined. Memento mori: if you were to die today, will you still choose to have that impression, or be driven by that impulse?
+
+## 2
+
+Ancient [[external]]s and modern externals aren't that different. In ancient times your stuff could get stolen. In modern times your bank or social media account could be frozen or deleted. In a word, they are simply not up to you.
