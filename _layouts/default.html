@@ -1,4 +1,5 @@
 {% assign note_name = page.path | split: "/" | last | remove: ".md" %}
+{% assign metadata_fields = "date,status,episode,url,src,wp,doi,desc,aka" | split: "," %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -39,6 +40,24 @@
       border-left: 3px solid #ddd;
       color: #555;
     }
+
+    .metadata {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      gap: 0.25rem 1rem;
+      margin: 1.25rem 0 2rem;
+      padding: 1rem;
+      background: #f6f6f6;
+    }
+
+    .metadata dt {
+      font-weight: 600;
+    }
+
+    .metadata dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
   </style>
 </head>
 <body data-markdown-path="{{ page.path | escape }}" data-baseurl="{{ site.baseurl | escape }}">
@@ -47,6 +66,39 @@
       <a href="{{ site.baseurl }}/">Projects</a>
       <h1>{{ note_name | escape }}</h1>
     </header>
+    <dl class="metadata">
+      {% for field in metadata_fields %}
+        {% assign value = page[field] %}
+        {% if value %}
+          <div>
+            <dt>
+              {% case field %}
+                {% when "date" %}Date
+                {% when "status" %}Status
+                {% when "episode" %}Episode
+                {% when "url" %}URL
+                {% when "src" %}Source
+                {% when "wp" %}Wikipedia
+                {% when "doi" %}DOI
+                {% when "desc" %}Description
+                {% when "aka" %}Also known as
+              {% endcase %}
+            </dt>
+            <dd>
+              {% if field == "date" %}
+                {{ value | date: "%Y-%m-%d" }}
+              {% elsif field == "url" or field == "src" or field == "wp" %}
+                <a href="{{ value | escape }}">{{ value | escape }}</a>
+              {% elsif field == "doi" %}
+                <a href="https://doi.org/{{ value | escape }}">{{ value | escape }}</a>
+              {% else %}
+                {{ value | escape }}
+              {% endif %}
+            </dd>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </dl>
     <article id="note-content">{{ content }}</article>
     <p id="wiki-warning" role="status" hidden></p>
   </main>
