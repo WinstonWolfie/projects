@@ -26,6 +26,4 @@ $$
 \pi \left[-e^{-\infty^2}-(-e^{-0^2}) \right]=\pi.
 $$
 
-![[Gaussian integral proof.png]]
-
 See 3B1B's video: https://www.youtube.com/watch?v=cy8r7WSuT1I
