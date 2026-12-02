@@ -223,10 +223,6 @@
       node.parentNode.replaceChild(fragment, node);
     }
 
-    if (unresolvedLinks.size > 0) {
-      wikiWarning.hidden = false;
-      wikiWarning.textContent = `Unresolved wikilinks: ${Array.from(unresolvedLinks).join(", ")}`;
-    }
 
     // Convert bare URLs to clickable links
     const urlPattern = /https?:\/\/[^\s<>"'{}|\\^`\[\]]*[^\s<>"'{}|\\^`\[\].,;:!?()]/g;
