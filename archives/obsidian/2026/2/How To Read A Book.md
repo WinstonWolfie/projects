@@ -1,5 +1,4 @@
 ---
-book-file: "[[How to Read a Book.epub]]"
 created: 2026-07-08
 tags:
   - humanist

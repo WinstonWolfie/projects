@@ -1,5 +1,4 @@
 ---
-book-file: "[[Analysis I (Tao).pdf]]"
 solutions: https://taoanalysis.wordpress.com/analysis-i-exercises/
 lean: https://github.com/teorth/analysis
 z-lib: https://reader.z-library.sk/read/aeb31513b82f002daaea66d6cfd34cfc21b61d41ba9c70a26dba22d19be57987/book/DOg1aP99jX/analysis-i-fourth-edition.html/analysis-i-fourth-edition.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=4529ed07d98ea1f15d05661ef6229729a9d3386c552f19af9e2dc2713ea81f01&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F2w8Y5JKKZm&file_access_token=eyJleHAiOjE3ODgxMzExMTcsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYWViMzE1MTNiODJmMDAyZGFhZWE2NmQ2Y2ZkMzRjZmMyMWI2MWQ0MWJhOWM3MGEyNmRiYTIyZDE5YmU1Nzk4NyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.u5WEppvAOJ63mUZV1RnnzLqeZ8vKxMMn-oNcievM8HQ

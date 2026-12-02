@@ -4,8 +4,6 @@ aliases:
 gutenberg:
   - "[[The Enchiridion]]"
   - "[[A Selection from the Discourses of Epictetus with the Encheiridion]]"
-book-file:
-  - "[[The Complete Works - Handbook, Discourses, and Fragments (Epictetus, Waterfield).epub]]"
 grc-wikisource: "[[Εγχειρίδιον - Βικιθήκη]]"
 scaife-viewer: https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0557.tlg002.perseus-eng3:1-5?right=perseus-grc2
 internet-archive:

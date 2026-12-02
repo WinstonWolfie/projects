@@ -1,8 +1,6 @@
 ---
 aliases:
   - Cave in the Snow
-book-file:
-  - "[[Cave in the Snow - A Western Womans Quest For Enlightenment.epub]]"
 z-lib: https://reader.z-library.sk/read/46f9bceb658809931f991a748155cd31294f71a506e108b4f151045eecd06900/book/Lvy5qkKYvW/cave-in-the-snow-a-western-womans-quest-for-enlightenment-1999-e2008.html/cave-in-the-snow-a-western-womans-quest-for-enlightenment-1999-e2008.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=eef4fe7df71eed4592893bb6f55e4c449ddfff711df3a0510a4abd796e9cb6da&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaBbovmkVw8&file_access_token=eyJleHAiOjE3OTAwNTE1NzksInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNDZmOWJjZWI2NTg4MDk5MzFmOTkxYTc0ODE1NWNkMzEyOTRmNzFhNTA2ZTEwOGI0ZjE1MTA0NWVlY2QwNjkwMCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.-MtzleZ8A154sd44uqCj2ihJxIHT4QdTAbPlGtyW2z0
 goodreads: https://www.goodreads.com/book/show/19304775-cave-in-the-snow
 author:

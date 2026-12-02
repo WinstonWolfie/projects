@@ -1,6 +1,5 @@
 ---
 full-title: "Moonwalking with Einstein: The Art and Science of Remembering Everything"
-book-file: "[[Moonwalking with Einstein.epub]]"
 author:
   - "[[Joshua Foer]]"
 created: 2026-07-30

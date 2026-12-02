@@ -1,6 +1,5 @@
 ---
 aliases: Notebooks of a Wandering Monk
-translated-book-file: "[[Notebooks of a Wandering Monk.epub]]"
 author:
   - "[[Matthieu Ricard]]"
 translator:

@@ -1,5 +1,4 @@
 ---
-book-file: "[[Why Greatness Cannot Be Planned.epub]]"
 created: 2026-07-08
 ---
 The book which I first encountered when I was still talking to people in [[sm.wiki Discord]] a lot. Later with my Chinese friends, this book also comes up quite frequently.

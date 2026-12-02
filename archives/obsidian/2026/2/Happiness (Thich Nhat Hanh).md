@@ -1,5 +1,4 @@
 ---
-book-file: "[[Happiness - Essential Mindfulness Practices.epub]]"
 z-lib: https://reader.z-library.sk/read/c36eec2399be7a590767e1e190bc689f7bd6943d2c3d255112f0e41d0f9bce1b/book/yqvBJ5mpv1/happiness-essential-mindfulness-practices.html/happiness-essential-mindfulness-practices.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=94647ef1a95a3b7579b7e9427762bd4d2c810e44eb42186e224b3efb79b59b72&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2Fq9BgmoVAZL&file_access_token=eyJleHAiOjE3ODg2NTQyNTIsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYzM2ZWVjMjM5OWJlN2E1OTA3NjdlMWUxOTBiYzY4OWY3YmQ2OTQzZDJjM2QyNTUxMTJmMGU0MWQwZjliY2UxYiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.LnSL0w1DOUCgeN5RWoLB2iRpb64UeaxlOaymPcPwz4Q
 goodreads: https://www.goodreads.com/en/book/show/6550421-happiness
 author:
