@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), more specifically in the field of [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a **solvable group** or **soluble group** is a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") that can be constructed from [abelian groups](https://en.wikipedia.org/wiki/Abelian_group "Abelian group") using [extensions](https://en.wikipedia.org/wiki/Group_extension "Group extension"). Equivalently, a solvable group is a group whose [derived series](https://en.wikipedia.org/wiki/Derived_series "Derived series") terminates in the [trivial subgroup](https://en.wikipedia.org/wiki/Trivial_subgroup "Trivial subgroup").
 
 ## Motivation
@@ -227,3 +229,4 @@ A finite group is p-solvable for some prime p if every factor in the composition
 [^3]: Rotman (1995), *[Theorem 5.16](https://books.google.com/books?id=lYrsiaHSHKcC&pg=PA102&dq=%22Every+quotient+of+a+solvable+group+is+solvable%22)*, p. 102, at [Google Books](https://en.wikipedia.org/wiki/Google_Books "Google Books")
 
 [^4]: ["p-solvable-groups"](https://groupprops.subwiki.org/wiki/P-solvable_group). *Group props wiki*.
+{% endraw %}

@@ -8,6 +8,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 [![File:Symmetric group 4; Cayley graph 4,9.svg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/960px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110216145207)](https://upload.wikimedia.org/wikipedia/commons/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
 
 Size of the above preview of this SVG file: [960 × 960 pixels](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/960px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail). Other resolutions: [250 × 250 pixels](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/250px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail) | [500 × 500 pixels](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/500px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail) | [1,280 × 1,280 pixels](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/1280px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail) | [3,840 × 3,840 pixels](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Symmetric_group_4%3B_Cayley_graph_4%2C9.svg/3840px-Symmetric_group_4%3B_Cayley_graph_4%2C9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail).
@@ -109,3 +111,4 @@ The following other wikis use this file:
 	- [对称群 (n次对称群)](https://zh.wikipedia.org/wiki/%E5%AF%B9%E7%A7%B0%E7%BE%A4_(n%E6%AC%A1%E5%AF%B9%E7%A7%B0%E7%BE%A4))
 
 Hidden categories:
+{% endraw %}
