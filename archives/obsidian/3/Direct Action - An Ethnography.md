@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/f45a75e075c9eaec611f10ae9d4f3a342ea77ee50af14b32c06be08de01f2b84/book/JO7rA7Y9v3/direct-action-an-ethnography-author-david-graeber-published-on-september-2009.html/direct-action-an-ethnography-author-david-graeber-published-on-september-2009.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=b7d6cec3a9041dd43c971a4bab9011ed218f58c4cecdb498a18c49bb9c983766&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FrZaKPEXrBW&file_access_token=eyJleHAiOjE3OTAzODc5MjgsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZjQ1YTc1ZTA3NWM5ZWFlYzYxMWYxMGFlOWQ0ZjNhMzQyZWE3N2VlNTBhZjE0YjMyYzA2YmUwOGRlMDFmMmI4NCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.b2cMscBZyeBlrHinOwwxcAzuaJyVAQ3FY8Ap4Xf-nb4
+author:
+  - "[[David Graeber]]"
+created: 2026-09-19
+---

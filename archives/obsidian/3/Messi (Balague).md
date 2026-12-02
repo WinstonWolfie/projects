@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/ad560259b76b5bc1f7abdb4795dff6b4d81e3201da1450d3a5bb086d998e4e50/book/JveDMPBGjE/messi.html/messi.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=44447059a719416268ab860569f34967e66a006c2eb09877cb1f7107813b1535&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FmZDGmknpwY&file_access_token=eyJleHAiOjE3OTM3NTcxMjEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYWQ1NjAyNTliNzZiNWJjMWY3YWJkYjQ3OTVkZmY2YjRkODFlMzIwMWRhMTQ1MGQzYTViYjA4NmQ5OThlNGU1MCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.pvKVRSDUVfTqHcZ0jbJdeLDicU4g-h3rPLLbbSkcasA
+author: "[[Guillem Balague]]"
+created: 2026-10-28
+tags:
+  - biography
+---

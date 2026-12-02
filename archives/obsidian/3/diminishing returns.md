@@ -1,0 +1,3 @@
+Overdoing something. Case in point, in [[Civilization 6|Civ6]], the early game tends to start out fun, it continued being fun until the mid game, where tediousness starts and micromanagement increases. The late game is like some sort of grind, where little creativity is involved, and many motions have been set. The maximum fun point is probably in the mid game, where things began to seem certain but there are still many uncertainties remain. A close game probably maxes out fun, since both viewers and players are on the edges of their seat.
+
+So the [[theory of fun]] seems simple. One needs a little bit of freshness, a little bit of uncertainty, and some certainty, like knowing the rules.

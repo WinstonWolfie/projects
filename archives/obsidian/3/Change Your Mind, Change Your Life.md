@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/de462efdf1e86d5a1b76dc2b8ec2c60f9253649241663b4cc4926a4d012f4bfa/book/ZO9QeYnpOe/change-your-mind-change-your-life-the-transformative-power-of-lojong-practice.html/change-your-mind-change-your-life-the-transformative-power-of-lojong-practice.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=517150fceb2a324fafcc0ae16c1a6a7b8282a68d2f4da221ec1cd57a9df289ad&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FywJ6RNqnwD&file_access_token=eyJleHAiOjE3OTM0ODk5NzEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZGU0NjJlZmRmMWU4NmQ1YTFiNzZkYzJiOGVjMmM2MGY5MjUzNjQ5MjQxNjYzYjRjYzQ5MjZhNGQwMTJmNGJmYSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.kC65Pn_0RPEeIyc7B9UqGazdSHJt33-vMFXccYoLNT0
+author: "[[Tenzin Palmo|Jetsunma Tenzin Palmo]]"
+created: 2026-10-25
+tags:
+---

@@ -1,0 +1,158 @@
+---
+title: "Subgroup"
+source: "https://en.wikipedia.org/wiki/Subgroup"
+author:
+  - "[[Wikipedia]]"
+published: 2001-09-10
+created: 2026-09-02
+description:
+tags:
+  - "clippings"
+---
+
+In [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a branch of [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[subgroup]]
+
+Formally, given a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") G under a [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") ∗, a [subset](https://en.wikipedia.org/wiki/Subset "Subset") H of G is called a **subgroup** of G if H also forms a group under the operation ∗. More precisely, H is a subgroup of G if the [restriction](https://en.wikipedia.org/wiki/Restriction_(mathematics) "Restriction (mathematics)") of ∗ to *H* × *H* is a group operation on H. This is often denoted *H* ≤ *G*, read as "H is a subgroup of G".
+
+The **trivial subgroup** of any group is the subgroup { *e* } consisting of just the identity element.[^1]
+
+A **proper subgroup** of a group G is a subgroup H which is a [proper subset](https://en.wikipedia.org/wiki/Subset "Subset") of G (that is, *H* ≠ *G*). This is often represented notationally by *H* < *G*, read as "H is a proper subgroup of G". Some authors also exclude the trivial group from being proper (that is, *H* ≠ { *e* }).[^2] [^3]
+
+If H is a subgroup of G, then G is sometimes called an **overgroup** of H.
+
+The same definitions apply more generally when G is an arbitrary [semigroup](https://en.wikipedia.org/wiki/Semigroup "Semigroup"), but this article will only deal with subgroups of groups.
+
+## Subgroup tests
+
+Suppose that G is a group, and H is a subset of G. For now, assume that the group operation of G is written multiplicatively, denoted by juxtaposition.
+
+- Then H is a subgroup of G [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") H is nonempty and [closed](https://en.wikipedia.org/wiki/Closure_(mathematics) "Closure (mathematics)") under products and inverses. *Closed under products* means that for every a and b in H, the product ab is in H. *Closed under inverses* means that for every a in H, the inverse *a* <sup>−1</sup> is in H. These two conditions can be combined into one, that for every a and b in H, the element *ab* <sup>−1</sup> is in H, but it is more natural and usually just as easy to test the two closure conditions separately.[^4]
+- When H is *finite*, the test can be simplified: H is a subgroup if and only if it is nonempty and closed under products. These conditions alone imply that every element a of H generates a finite cyclic subgroup of H, say of order n, and then the inverse of a is *a* <sup><i>n</i> −1</sup>.[^4]
+
+If the group operation is instead denoted by addition, then *closed under products* should be replaced by *closed under addition*, which is the condition that for every a and b in H, the sum *a* + *b* is in H, and *closed under inverses* should be edited to say that for every a in H, the inverse − *a* is in H.
+
+## Basic properties of subgroups
+
+- The [identity](https://en.wikipedia.org/wiki/Identity_element "Identity element") of a subgroup is the identity of the group: if G is a group with identity e <sub>G</sub>, and H is a subgroup of G with identity e <sub>H</sub>, then *e <sub>H</sub>* = *e <sub>G</sub>*.
+- The [inverse](https://en.wikipedia.org/wiki/Inverse_element "Inverse element") of an element in a subgroup is the inverse of the element in the group: if H is a subgroup of a group G, and a and b are elements of H such that *ab* = *ba* = *e <sub>H</sub>*, then *ab* = *ba* = *e <sub>G</sub>*.
+- If H is a subgroup of G, then the inclusion map *H* → *G* sending each element a of H to itself is a [homomorphism](https://en.wikipedia.org/wiki/Homomorphism "Homomorphism").
+- The [intersection](https://en.wikipedia.org/wiki/Intersection_(set_theory) "Intersection (set theory)") of subgroups A and B of G is again a subgroup of G.[^5] For example, the intersection of the x-axis and y-axis in ⁠ ${\displaystyle \mathbb {R} ^{2}}$ ⁠ under addition is the trivial subgroup. More generally, the intersection of an arbitrary collection of subgroups of G is a subgroup of G.
+- The [union](https://en.wikipedia.org/wiki/Union_(set_theory) "Union (set theory)") of subgroups A and B is a subgroup if and only if *A* ⊆ *B* or *B* ⊆ *A*. A non-example: ⁠ ${\displaystyle 2\mathbb {Z} \cup 3\mathbb {Z} }$ ⁠ is not a subgroup of ⁠ ${\displaystyle \mathbb {Z} ,}$ ⁠ because 2 and 3 are elements of this subset whose sum, 5, is not in the subset. Similarly, the union of the x-axis and the y-axis in ⁠ ${\displaystyle \mathbb {R} ^{2}}$ ⁠ is not a subgroup of ⁠ ${\displaystyle \mathbb {R} ^{2}.}$ ⁠
+- If S is a subset of G, then there exists a smallest subgroup containing S, namely the intersection of all of subgroups containing S; it is denoted by ⟨ *S* ⟩ and is called the [subgroup generated by S](https://en.wikipedia.org/wiki/Generating_set_of_a_group "Generating set of a group"). An element of G is in ⟨ *S* ⟩ if and only if it is a finite product of elements of S and their inverses, possibly repeated.[^6]
+- Every element a of a group G generates a cyclic subgroup ⟨ *a* ⟩. If ⟨ *a* ⟩ is [isomorphic](https://en.wikipedia.org/wiki/Group_isomorphism "Group isomorphism") to ⁠ ${\displaystyle \mathbb {Z} /n\mathbb {Z} }$ ⁠ ([the integers mod *n*](https://en.wikipedia.org/wiki/Integers_modulo_n "Integers modulo n")) for some positive integer n, then n is the smallest positive integer for which *a <sup>n</sup>* = *e*, and n is called the *order* of a. If ⟨ *a* ⟩ is isomorphic to ⁠ ${\displaystyle \mathbb {Z} ,}$ ⁠ then a is said to have *infinite order*.
+- The subgroups of any given group form a [complete lattice](https://en.wikipedia.org/wiki/Complete_lattice "Complete lattice") under inclusion, called the [lattice of subgroups](https://en.wikipedia.org/wiki/Lattice_of_subgroups "Lattice of subgroups"). (While the [infimum](https://en.wikipedia.org/wiki/Infimum "Infimum") here is the usual set-theoretic intersection, the [supremum](https://en.wikipedia.org/wiki/Supremum "Supremum") of a set of subgroups is the subgroup *generated by* the set-theoretic union of the subgroups, not the set-theoretic union itself.) If e is the identity of G, then the trivial group { *e* } is the [minimum](https://en.wikipedia.org/wiki/Partial_order "Partial order") subgroup of G, while the [maximum](https://en.wikipedia.org/wiki/Partial_order "Partial order") subgroup is the group G itself.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Left_cosets_of_Z_2_in_Z_8.svg/250px-Left_cosets_of_Z_2_in_Z_8.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+
+G is the group {\\displaystyle \\mathbb {Z} /8\\mathbb {Z},} the integers mod 8 under addition. The subgroup H contains only 0 and 4, and is isomorphic to {\\displaystyle \\mathbb {Z} /2\\mathbb {Z}.} There are four left cosets of: itself, 1 +, 2 +, and 3 + (written using additive notation since this is an additive group ). Together they partition the entire group into equal-size, non-overlapping sets. The index \[ \] is 4.
+
+## Cosets and Lagrange's theorem
+
+Given a subgroup H and some a in G, we define the **left [coset](https://en.wikipedia.org/wiki/Coset "Coset")** *aH* = { *ah*: *h* in *H* }. Because a is invertible, the map φ: *H* → *aH* given by φ(*h*) = *ah* is a [bijection](https://en.wikipedia.org/wiki/Bijection "Bijection"). Furthermore, every element of G is contained in precisely one left coset of H; the left cosets are the equivalence classes corresponding to the [equivalence relation](https://en.wikipedia.org/wiki/Equivalence_relation "Equivalence relation") *a* <sub>1</sub> ~ *a* <sub>2</sub> [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") ⁠ ${\displaystyle a_{1}^{-1}a_{2}}$ ⁠ is in H. The number of left cosets of H is called the [index](https://en.wikipedia.org/wiki/Index_of_a_subgroup "Index of a subgroup") of H in G and is denoted by \[*G*: *H*\].
+
+[Lagrange's theorem](https://en.wikipedia.org/wiki/Lagrange's_theorem_(group_theory) "Lagrange's theorem (group theory)") states that for a finite group G and a subgroup H,
+
+${\displaystyle [G:H]={|G| \over |H|}}$
+
+where |G| and |H| denote the [orders](https://en.wikipedia.org/wiki/Order_(group_theory) "Order (group theory)") of G and H, respectively. In particular, the order of every subgroup of G (and the order of every element of G) must be a [divisor](https://en.wikipedia.org/wiki/Divisor "Divisor") of |G|.[^7] [^8]
+
+**Right cosets** are defined analogously: *Ha* = { *ha*: *h* in *H* }. They are also the equivalence classes for a suitable equivalence relation and their number is equal to \[*G*: *H*\].
+
+If *aH* = *Ha* for every a in G, then H is said to be a [normal subgroup](https://en.wikipedia.org/wiki/Normal_subgroup "Normal subgroup"). Every subgroup of index 2 is normal: the left cosets, and also the right cosets, are simply the subgroup and its complement. More generally, if p is the lowest prime dividing the order of a finite group G, then any subgroup of index p (if such exists) is normal.
+
+[[subgroup]][^9]
+
+## Example: Subgroups of S4
+
+The [symmetric group](https://en.wikipedia.org/wiki/Symmetric_group "Symmetric group") S <sub>4</sub> is the group whose elements are the [permutations](https://en.wikipedia.org/wiki/Permutation "Permutation") of ${\displaystyle \{1,2,3,4\}}$.
+
+Below are all its subgroups, ordered by cardinality.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_all_30_subgroups.svg/250px-Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_all_30_subgroups.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+
+All 30 subgroups
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_11_different_cycle_graphs.svg/250px-Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_11_different_cycle_graphs.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+
+Simplified
+
+[Hasse diagrams](https://en.wikipedia.org/wiki/Hasse_diagram "Hasse diagram") of the [lattice of subgroups](https://en.wikipedia.org/wiki/Lattice_of_subgroups "Lattice of subgroups") of S <sub>4</sub>
+
+### 24 elements
+
+Like each group, S <sub>4</sub> is a subgroup of itself.
+
+### 12 elements
+
+The [alternating group](https://en.wikipedia.org/wiki/Alternating_group "Alternating group") A <sub>4</sub> consists of all the [even permutations](https://en.wikipedia.org/wiki/Parity_of_a_permutation "Parity of a permutation") in S <sub>4</sub>. Since it is of index 2, it is a [normal subgroup](https://en.wikipedia.org/wiki/Normal_subgroup "Normal subgroup").
+
+### 8 elements
+
+There are three subgroups of order 8, each isomorphic to the [dihedral group](https://en.wikipedia.org/wiki/Dihedral_group "Dihedral group") D <sub>4</sub>, the group of symmetries of a square.
+
+Labeling the vertices of a square ${\displaystyle 1,2,3,4}$ clockwise lets one view D <sub>4</sub> as a subgroup of S <sub>4</sub>. This subgroup is generated by the 90-degree clockwise rotation and by the reflection in the diagonal axis joining vertices 1 and 3; these are the permutations ${\displaystyle (1234)}$ and ${\displaystyle (24)}$.
+
+Up to symmetries of the square, there are three different ways to label the vertices of a square, distinguished by which pairs of numbers appear on opposite corners. In the labeling above, 1 and 3 were opposite, and 2 and 4 were opposite; another choice has 1 and 4 opposite, and 2 and 3 opposite; the third choice has 1 and 2 opposite, and 3 and 4 opposite. The three labelings give rise to three different subgroups of order 8 in S <sub>4</sub>, conjugate to each other, each isomorphic to D <sub>4</sub>.
+
+### 6 elements
+
+There are four subgroups of order 6, each isomorphic to S <sub>3</sub>. Each is the [stabilizer](https://en.wikipedia.org/wiki/Stabilizer_subgroup "Stabilizer subgroup") of one of the elements of ${\displaystyle \{1,2,3,4\}}$. For example, the stabilizer of 4 is the group of permutations in S <sub>4</sub> that map 4 to 4, while permuting ${\displaystyle \{1,2,3\}}$ in an arbitrary way; it is generated by the permutations ${\displaystyle (12)}$ and ${\displaystyle (123)}$, for instance. The four subgroups of order 6 are conjugate to each other.
+
+### 4 elements
+
+There are seven subgroups of order 4, falling into three conjugacy classes of subgroups:
+
+- The subset ${\displaystyle \{1,(12)(34),(13)(24),(14)(23)\}}$ is a normal subgroup isomorphic to the [Klein four-group](https://en.wikipedia.org/wiki/Klein_four-group "Klein four-group") V <sub>4</sub>.
+- The group generated by ${\displaystyle (12)}$ and ${\displaystyle (34)}$ is another subgroup isomorphic to V <sub>4</sub>, but it is not normal. Instead it has conjugates, namely the group generated by ${\displaystyle (13)}$ and ${\displaystyle (24)}$ and the group generated by ${\displaystyle (14)}$ and ${\displaystyle (23)}$.
+- Each of the six 4-cycles in S <sub>4</sub> generates a cyclic subgroup of order 4, but each 4-cycle generates the same subgroup as its inverse, so there are only three distinct subgroups of this type. These three subgroups are conjugate to each other because all 4-cycles in S <sub>4</sub> are conjugate to each other.
+
+### 3 elements
+
+There are four subgroups of order 3, each generated by a 3-cycle. There are eight 3-cycles in S <sub>4</sub>, but each generates the same subgroup as its inverse. The resulting four subgroups are conjugate to each other.
+
+### 2 elements
+
+There are nine subgroups of order 2, falling into two conjugacy classes of subgroups:
+
+- Each of the ${\displaystyle {\binom {4}{2}}=6}$ [transpositions](https://en.wikipedia.org/wiki/Cyclic_permutation#Transpositions "Cyclic permutation") (2-cycles) generates a subgroup of order 2. These six subgroups are conjugate.
+- Each of the double-transpositions ${\displaystyle (12)(34)}$, ${\displaystyle (13)(24)}$, ${\displaystyle (14)(23)}$ generates a subgroup of order 2. These three subgroups are conjugate.
+
+### 1 element
+
+The [trivial subgroup](https://en.wikipedia.org/wiki/Trivial_group "Trivial group") is the unique subgroup of order 1.
+
+## Other examples
+
+- The even integers form a subgroup ⁠ ${\displaystyle 2\mathbb {Z} }$ ⁠ of the [integer ring](https://en.wikipedia.org/wiki/Integer_ring "Integer ring") ⁠ ${\displaystyle \mathbb {Z}$ ⁠ the sum of two even integers is even, and the negative of an even integer is even.
+- Every [ideal](https://en.wikipedia.org/wiki/Ideal_(ring_theory)#Definitions "Ideal (ring theory)") in a ring R is a subgroup of the additive group of R.
+- Every [linear subspace](https://en.wikipedia.org/wiki/Linear_subspace "Linear subspace") of a [vector space](https://en.wikipedia.org/wiki/Vector_space "Vector space") is a subgroup of the additive group of vectors.
+- In an [abelian group](https://en.wikipedia.org/wiki/Abelian_group "Abelian group"), the elements of finite [order](https://en.wikipedia.org/wiki/Order_(group_theory) "Order (group theory)") form a subgroup called the [torsion subgroup](https://en.wikipedia.org/wiki/Torsion_subgroup "Torsion subgroup").
+
+## Notes
+
+## References
+
+- [Jacobson, Nathan](https://en.wikipedia.org/wiki/Nathan_Jacobson "Nathan Jacobson") (2009), *Basic algebra*, vol. 1 (2nd ed.), Dover, [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-0-486-47189-1](https://en.wikipedia.org/wiki/Special:BookSources/978-0-486-47189-1 "Special:BookSources/978-0-486-47189-1").
+- [Hungerford, Thomas](https://en.wikipedia.org/wiki/Thomas_W._Hungerford "Thomas W. Hungerford") (1974), *Algebra* (1st ed.), Springer-Verlag, [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [9780387905181](https://en.wikipedia.org/wiki/Special:BookSources/9780387905181 "Special:BookSources/9780387905181").
+- [Artin, Michael](https://en.wikipedia.org/wiki/Michael_Artin "Michael Artin") (2011), *Algebra* (2nd ed.), Prentice Hall, [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [9780132413770](https://en.wikipedia.org/wiki/Special:BookSources/9780132413770 "Special:BookSources/9780132413770").
+- Dummit, David S.; Foote, Richard M. (2004). *Abstract algebra* (3rd ed.). Hoboken, NJ: Wiley. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [9780471452348](https://en.wikipedia.org/wiki/Special:BookSources/9780471452348 "Special:BookSources/9780471452348"). [OCLC](https://en.wikipedia.org/wiki/OCLC_(identifier) "OCLC (identifier)") [248917264](https://search.worldcat.org/oclc/248917264).
+- [Gallian, Joseph A.](https://en.wikipedia.org/wiki/Joseph_Gallian "Joseph Gallian") (2013). *Contemporary abstract algebra* (8th ed.). Boston, MA: Brooks/Cole Cengage Learning. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-1-133-59970-8](https://en.wikipedia.org/wiki/Special:BookSources/978-1-133-59970-8 "Special:BookSources/978-1-133-59970-8"). [OCLC](https://en.wikipedia.org/wiki/OCLC_(identifier) "OCLC (identifier)") [807255720](https://search.worldcat.org/oclc/807255720).
+- Kurzweil, Hans; Stellmacher, Bernd (1998). [*Theorie der endlichen Gruppen*](https://dx.doi.org/10.1007/978-3-642-58816-7). Springer-Lehrbuch. [doi](https://en.wikipedia.org/wiki/Doi_(identifier) "Doi (identifier)"):[10.1007/978-3-642-58816-7](https://doi.org/10.1007%2F978-3-642-58816-7). [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-3-540-60331-3](https://en.wikipedia.org/wiki/Special:BookSources/978-3-540-60331-3 "Special:BookSources/978-3-540-60331-3").
+- Ash, Robert B. (2002). [*Abstract Algebra: The Basic Graduate Year*](https://faculty.math.illinois.edu/~r-ash/Algebra.html). Department of Mathematics University of Illinois.
+
+[^1]: [Gallian 2013](#CITEREFGallian2013), p. 61.
+
+[^2]: [Hungerford 1974](#CITEREFHungerford1974), p. 32.
+
+[^3]: [Artin 2011](#CITEREFArtin2011), p. 43.
+
+[^4]: [Kurzweil & Stellmacher 1998](#CITEREFKurzweilStellmacher1998), p. 4.
+
+[^5]: [Jacobson 2009](#CITEREFJacobson2009), p. 41.
+
+[^6]: [Ash 2002](#CITEREFAsh2002).
+
+[^7]: See a [didactic proof in this video](https://www.youtube.com/watch?v=TCcSZEL_3CQ).
+
+[^8]: [Dummit & Foote 2004](#CITEREFDummitFoote2004), p. 90.
+
+[^9]: [Gallian 2013](#CITEREFGallian2013), p. 81.

@@ -1,0 +1,1 @@
+Honor of Kings is a mobile MOBA game first introduced to me by [[Rexue]] in 2017, I played on and off, finally brought to an end by me deleting my QQ account in early 2026. At one point I was addicted to it, playing it until 2am one day. I often deleted and re-downloaded it, much like people around me and other competitive games, like [[Street Fighter]].

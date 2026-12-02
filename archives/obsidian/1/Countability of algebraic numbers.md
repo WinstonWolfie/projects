@@ -1,0 +1,1 @@
+Algebraic numbers are the roots of polynomials with rational/integer coefficients. [[Countability of rational numbers|Rational numbers and integers are countable]]; polynomials have finite zeros; therefore, algebraic numbers are countable.

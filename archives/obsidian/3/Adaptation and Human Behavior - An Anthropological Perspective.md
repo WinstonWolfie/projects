@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/4ec2b761a77b483eec5eb50ad60c972b2d3e77074792eff02975929ab217aef5/book/8Yv3dXM9Om/adaptation-and-human-behavior-an-anthropological-perspective-evolutionary-foundations-of-human-beh.html/adaptation-and-human-behavior-an-anthropological-perspective-evolutionary-foundations-of-human-beh.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=61adaff570452b0a5f9ac390f2e70479114ffe70ae636c7f28e17d888905e6af&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FYmj3DqL3Bd&file_access_token=eyJleHAiOjE3ODk3MTQ4NDQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNGVjMmI3NjFhNzdiNDgzZWVjNWViNTBhZDYwYzk3MmIyZDNlNzcwNzQ3OTJlZmYwMjk3NTkyOWFiMjE3YWVmNSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.9YzAn4vKdOvoEzGAGJog8KPqgpyal3xmthm3mBKahJY
+created: 2026-09-11
+tags:
+  - anthropology
+---

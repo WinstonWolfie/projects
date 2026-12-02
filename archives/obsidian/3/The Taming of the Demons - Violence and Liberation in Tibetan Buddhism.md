@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/4273846102c1d62b6de9ff0effb25db8cb982d12eb5a6c326641b15fe1ec9ed5/book/MQRMq23kRV/the-taming-of-the-demons-violence-and-liberation-in-tibetan-buddhism.html/the-taming-of-the-demons-violence-and-liberation-in-tibetan-buddhism.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=mobi&signature=f7ca4ffe5beb772a19cc299f0104791eec1d07955fd435051c524a19c072af53&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FqEBxlA8eBd&file_access_token=eyJleHAiOjE3ODg1MDAyNjUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNDI3Mzg0NjEwMmMxZDYyYjZkZTlmZjBlZmZiMjVkYjhjYjk4MmQxMmViNWE2YzMyNjY0MWIxNWZlMWVjOWVkNSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.hW4iQzMYDgcnXY0H5bxREPVhHZLdIqpRUy_S6rwE73M
+created: 2026-08-28
+tags:
+  - tibetan-buddhism
+---

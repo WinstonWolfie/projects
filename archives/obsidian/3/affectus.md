@@ -1,0 +1,6 @@
+---
+aliases:
+  - adfectus
+---
+
+emotion

@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/528c0c9488890fabdf665a172e53cd15a5a7fd9ac99eebd34ef402c46b56a27b/book/pdRzMdAMOo/lying.html/lying.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=4fc5098148a33ecb7f6216a61884a5076ae2487f649febfdf45d235e86be5b74&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2Fe2BqAzQABX&file_access_token=eyJleHAiOjE3OTAxNDQ5OTEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNTI4YzBjOTQ4ODg5MGZhYmRmNjY1YTE3MmU1M2NkMTVhNWE3ZmQ5YWM5OWVlYmQzNGVmNDAyYzQ2YjU2YTI3YiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.KnrmzkWiwKGmVddwD2UhKn0FKcFbr0wNQdrQLHVKak0
+author:
+  - "[[Sam Harris]]"
+created: 2026-09-16
+---

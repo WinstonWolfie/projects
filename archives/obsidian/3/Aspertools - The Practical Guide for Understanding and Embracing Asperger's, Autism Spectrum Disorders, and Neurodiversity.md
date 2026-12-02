@@ -1,0 +1,9 @@
+---
+z-lib: https://reader.z-library.sk/read/99b87ed2c7356648b47966096b6981446ff771ef340508390ef8ae91d0bba25f/book/qDOgKQJBOX/aspertools-the-practical-guide-for-understanding-and-embracing-aspergers-autism-spectrum-disorder.html/aspertools-the-practical-guide-for-understanding-and-embracing-aspergers-autism-spectrum-disorder.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=b768350ee0682551d5e83860177134786f5325026336d6e5c82e372126030e54&file_access_token=eyJleHAiOjE3OTMxNDg1NzMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiOTliODdlZDJjNzM1NjY0OGI0Nzk2NjA5NmI2OTgxNDQ2ZmY3NzFlZjM0MDUwODM5MGVmOGFlOTFkMGJiYTI1ZiIsImFjY2Vzc19sZXZlbCI6ImxpbWl0ZWQiLCJpc19wdWJsaWMiOnRydWV9.npkFD84vXKRS0Jfxe4UCq6m0w3HkfZej7HguTlfhDCU
+author:
+created: 2026-10-21
+tags:
+  - asperger
+  - autism
+  - neurodiversity
+---

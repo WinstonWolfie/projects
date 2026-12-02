@@ -1,0 +1,3 @@
+A combination is a selection of items from a [[set]] such that the order of selection does not matter (unlike [[permutation]]s). For example, given three fruits, say an apple, an orange and a pear, there are three combinations of two that can be drawn from this set: an apple and a pear; an apple and an orange; or a pear and an orange.
+
+If the set has *n* elements, the number of *k*-combinations ${\displaystyle C(n,k)}$ is equal to the [[binomial coefficient]] ${n \choose k}={\frac {n!}{k!(n-k)!}}.$ Note the similarity with [[k-permutations of n]], but combination divides an extra $k!;$ that is, all the extra copies of sets containing same elements must be eliminated.

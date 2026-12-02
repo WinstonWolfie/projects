@@ -1,0 +1,1 @@
+A **prime number** (or a **prime**) is a [[natural number]] greater than 1 that is not a [product](https://en.wikipedia.org/wiki/Product_(mathematics) "Product (mathematics)") of two smaller natural numbers.

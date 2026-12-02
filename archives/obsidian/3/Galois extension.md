@@ -1,0 +1,3 @@
+A **Galois extension** is an [algebraic](https://en.wikipedia.org/wiki/Algebraic_extension "Algebraic extension") [[field extension]] *E* / *F* that is [normal](https://en.wikipedia.org/wiki/Normal_extension "Normal extension") and [separable](https://en.wikipedia.org/wiki/Separable_extension "Separable extension"); or equivalently, *E* / *F* is algebraic, and the [field fixed](https://en.wikipedia.org/wiki/Fixed_field "Fixed field") by the [automorphism group](https://en.wikipedia.org/wiki/Automorphism_group "Automorphism group") Aut(*E* / *F*) is precisely the base [field](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)") *F*.
+
+A non-example: $\mathbb{C}$ is not an algebraic extension of $\mathbb{Q}$, so it is not Galois.

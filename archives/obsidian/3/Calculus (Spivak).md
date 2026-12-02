@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/c0b53c54f7f16a2235be77325784f40ce084dff773e1a40b8c4c595e77b10f1f/book/yVOwk98MO3/calculus.html/calculus.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=c28a479b40ff5794d44c9626cb82efe3df9a7f2d254c56d9ec91649284f905a9&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F8MBG3zMKBV&file_access_token=eyJleHAiOjE3OTA2Nzg3MDgsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYzBiNTNjNTRmN2YxNmEyMjM1YmU3NzMyNTc4NGY0MGNlMDg0ZGZmNzczZTFhNDBiOGM0YzU5NWU3N2IxMGYxZiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.-OU7959cxQLTYhrqOLdA-q-_DXSY54rqs84djwVm_YM
+author:
+  - "[[Michael Spivak]]"
+created: 2026-09-22
+tags:
+  - calculus
+---

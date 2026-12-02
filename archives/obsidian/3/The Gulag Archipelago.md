@@ -1,0 +1,9 @@
+---
+z-lib: https://reader.z-library.sk/read/97d41fa7f183e015d74a5222a3e47c8bdcd31328809d16c7ab86c5f7def7ab81/book/qOXAV3JKRk/the-gulag-archipelago.html/the-gulag-archipelago.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=ed10b18a1d091a5696f4ac79a747ade10bd982c5a68aa7f2818c3b447237943c&file_access_token=eyJleHAiOjE3ODgyNDgyMzYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiOTdkNDFmYTdmMTgzZTAxNWQ3NGE1MjIyYTNlNDdjOGJkY2QzMTMyODgwOWQxNmM3YWI4NmM1ZjdkZWY3YWI4MSIsImFjY2Vzc19sZXZlbCI6ImxpbWl0ZWQiLCJpc19wdWJsaWMiOnRydWV9.Dwsi92Tqt47jwQTcTJUpAccCNjEH371RufjPA9OphD8&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2FXeVXp39YZ5
+goodreads: https://www.goodreads.com/book/show/70561.The_Gulag_Archipelago_1918_1956
+created: 2026-08-25
+tags:
+  - concentration-camp
+  - history
+  - soviet-union
+---

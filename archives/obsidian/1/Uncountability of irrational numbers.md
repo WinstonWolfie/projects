@@ -1,0 +1,1 @@
+Since [[Countability of rational numbers]], and real numbers are uncountable, irrational numbers must be uncountable, since the real numbers are the union of rational and irrational numbers, which can't both be countable.

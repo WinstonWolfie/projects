@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/3b30933218d1f95e7a775338a392f2a9e7a8a55bae103f9a12c7a235ae3d9398/book/wRNapX9lO9/kinship-and-marriage-an-anthropological-perspective.html/kinship-and-marriage-an-anthropological-perspective.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=6a06279a0d6c26f79f81cadc0248ee1768f5a664b8c4ec03a9c554f572142d6d&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FYZ7mvqz9B2&file_access_token=eyJleHAiOjE3ODg3NjIyNDQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiM2IzMDkzMzIxOGQxZjk1ZTdhNzc1MzM4YTM5MmYyYTllN2E4YTU1YmFlMTAzZjlhMTJjN2EyMzVhZTNkOTM5OCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.PdDOy6XB9-L2mBoYwqCJOUNfWVX-aVLjirMbkg9b-rw
+created: 2026-08-31
+first-published: "1967"
+tags:
+  - anthropology
+---

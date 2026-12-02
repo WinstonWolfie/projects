@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/c1bb6cbf09c3d04a485d7704571294f31c58c1d7b076d87e579494159930664f/book/LyOYQ9Y6Ok/buddhism-and-violence.html/buddhism-and-violence.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=fbd796ae16f5bfb6bf371f5c064b5928fd4a001ac3f00e5d1dc566a7e0a4971d&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FNWw2Oy2mZn&file_access_token=eyJleHAiOjE3ODg1MDAyNTksInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYzFiYjZjYmYwOWMzZDA0YTQ4NWQ3NzA0NTcxMjk0ZjMxYzU4YzFkN2IwNzZkODdlNTc5NDk0MTU5OTMwNjY0ZiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.q-N-XxqcIIN_B2qFADB6xBzF4xtDcRBZQB5O0iCGl3Q
+created: 2026-08-28
+tags:
+  - buddhism
+---

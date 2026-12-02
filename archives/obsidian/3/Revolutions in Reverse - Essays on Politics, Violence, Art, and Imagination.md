@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/64d1e5d806f4a291ff347c05680b3a7beace2b5310b01c8fe35a8078261343ac/book/9ZjKkdwQj0/revolutions-in-reverse-essays-on-politics-violence-art-and-imagination.html/revolutions-in-reverse-essays-on-politics-violence-art-and-imagination.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=a0a2305e6d4ca675b3b8aa34ba8c11a1536de32ae0f7975358a4f436714f1247&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FvXBepqa1jb&file_access_token=eyJleHAiOjE3OTAzODc5NDIsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNjRkMWU1ZDgwNmY0YTI5MWZmMzQ3YzA1NjgwYjNhN2JlYWNlMmI1MzEwYjAxYzhmZTM1YTgwNzgyNjEzNDNhYyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.IkcIwQeISzoQ6eOUNyfy1JKKwX39UIGNMa1VH8koxnk
+author:
+  - "[[David Graeber]]"
+created: 2026-09-19
+---

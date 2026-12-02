@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/c818465339399edf6342a1f4afaa96962e48a407ba468536c754779f0980e964/book/0OZLVrgLjd/an-introduction-to-two-theories-of-social-anthropology-descent-groups-and-marriage-alliance.html/an-introduction-to-two-theories-of-social-anthropology-descent-groups-and-marriage-alliance.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=068d1fe1676288ac7206c4f4002604a3d32cdb3658114b7a65e96b9f073c0b2d&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FlZl419y4ZK&file_access_token=eyJleHAiOjE3ODg3NjIyMzYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYzgxODQ2NTMzOTM5OWVkZjYzNDJhMWY0YWZhYTk2OTYyZTQ4YTQwN2JhNDY4NTM2Yzc1NDc3OWYwOTgwZTk2NCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.qzbOWQJHnaPCj_3Z8BehoaWFepP9hWhRRVcPbqLreFg
+created: 2026-08-31
+first-published: "1971"
+tags:
+  - anthropology
+---

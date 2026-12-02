@@ -1,0 +1,3 @@
+![[left-cosets-of-Z2-in-Z8.svg|124]]
+
+$G$ is the [[group]] ${\displaystyle \mathbb {Z} /8\mathbb {Z} },$ the [integers mod 8](https://en.wikipedia.org/wiki/Integers_modulo_n "Integers modulo n") under addition. The subgroup $H$ contains only 0 and 4, and is isomorphic to ${\displaystyle \mathbb {Z} /2\mathbb {Z} }.$ There are four left cosets of $H:$ $H$ itself, $1+H,$ $2+H,$ and $3+H$ (written using additive notation since this is an [additive group](https://en.wikipedia.org/wiki/Abelian_group "Abelian group")). Together they partition the entire group $G$ into equal-size, non-overlapping sets. Thus the [index](https://en.wikipedia.org/wiki/Index_of_a_subgroup "Index of a subgroup") \[G : H\] is 4.

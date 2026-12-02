@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/6dcb0c8204735d3284eb83637c5a3116c44832b672d79d22c70b99f41c549c51/book/wRNaoyyZO9/the-complete-essays-of-montaigne.html/the-complete-essays-of-montaigne.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=7b6b90dd99739a7de5bfe574948303a59a92907039203dcd38f35df341581224&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FYZ7mWMM3B2&file_access_token=eyJleHAiOjE3OTE4MDE0NTUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNmRjYjBjODIwNDczNWQzMjg0ZWI4MzYzN2M1YTMxMTZjNDQ4MzJiNjcyZDc5ZDIyYzcwYjk5ZjQxYzU0OWM1MSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.QkO4PqJ0jS7wVnciIIrHw54GtypBIO3tmx6EuFznGqc
+author: "[[Michel de Montaigne]]"
+created: 2026-09-26
+tags:
+  - essay
+---

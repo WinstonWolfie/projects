@@ -1,0 +1,9 @@
+---
+z-lib: https://reader.z-library.sk/read/e80735c977a9e60aa495a1c6e386f5ed48d32e8ca11cc0f7ec711e970c065e6e/book/LvyZKoqlOW/a-radical-guide-for-women-with-adhd.html/a-radical-guide-for-women-with-adhd.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=64b9dfe819e1c1be4506506fc93dcc14c1b338ae52da43971babfc5488113d72&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaBbzkLvQB8&file_access_token=eyJleHAiOjE3OTM0NTcxMzgsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZTgwNzM1Yzk3N2E5ZTYwYWE0OTVhMWM2ZTM4NmY1ZWQ0OGQzMmU4Y2ExMWNjMGY3ZWM3MTFlOTcwYzA2NWU2ZSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.d7tadoOkawyd4PAg03JJ0XL5Jpw5BIoN-oUHJusnHo0
+author:
+created: 2026-10-21
+tags:
+  - ADHD
+  - neurodiversity
+  - women
+---

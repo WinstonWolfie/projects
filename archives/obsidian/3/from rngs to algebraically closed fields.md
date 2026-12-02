@@ -1,0 +1,1 @@
+[[rng]]s ⊃ [[ring]]s ⊃ [[commutative ring]]s ⊃ [[integral domain]]s ⊃ integrally closed domains ⊃ GCD domains ⊃ unique factorization domains ⊃ principal ideal domains ⊃ Euclidean domains ⊃ [[field]]s ⊃ algebraically closed fields

@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/f71e20f91e2cfb139d43483c412f38eefacbc36292c002e1be6d4f782c3048c0/book/0OZBrrZbOd/lessentiel-dalice-miller.html/lessentiel-dalice-miller.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=2492cbbd91cc1e2f80f08ec4fa733ff2b79afafef6bf70e5a0250cd80d16664e&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FlZlL99EpZK&file_access_token=eyJleHAiOjE3ODg5MTY3NzksInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZjcxZTIwZjkxZTJjZmIxMzlkNDM0ODNjNDEyZjM4ZWVmYWNiYzM2MjkyYzAwMmUxYmU2ZDRmNzgyYzMwNDhjMCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.phkB7IcmqL9IVS6IqP4BaWKJblzV38f9HZGgwf7N8Vo
+author:
+  - "[[Alice Miller]]"
+created: 2026-09-02
+tags:
+  - fr
+---

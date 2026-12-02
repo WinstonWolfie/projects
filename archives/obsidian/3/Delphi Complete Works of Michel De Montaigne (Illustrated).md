@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/87123ecd4c3a9d4ccc9663e808bbd72b10c6567599b8de8be2f655c441a3dcac/book/yOYDaVWxvk/delphi-complete-works-of-michel-de-montaigne-illustrated.html/delphi-complete-works-of-michel-de-montaigne-illustrated.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=91db79a56007fab1a2092a106b7d6c8f07425f2532e03901eb134b22d188f696&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FWw207pvdjn&file_access_token=eyJleHAiOjE3OTE4MDE0MzEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiODcxMjNlY2Q0YzNhOWQ0Y2NjOTY2M2U4MDhiYmQ3MmIxMGM2NTY3NTk5YjhkZThiZTJmNjU1YzQ0MWEzZGNhYyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.C1muX_3yRJq76ixlw4wonA1SOtsqr8OpAKXjvGexvtQ
+author:
+  - "[[Michel de Montaigne]]"
+created: 2026-10-05
+---

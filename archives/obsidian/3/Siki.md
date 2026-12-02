@@ -1,0 +1,1 @@
+A previous friend, we went to a lot of places together, like Suzhou and Fuzhou, also met in Shanghai a bunch of times in 2022-2023. He visited me in Hangzhou two times, in July 2023 and March or April 2024.

@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/ae1bbdd86b767c9dba0b5a05458ad348c26d562233f04867d2142feb7cc3b66c/book/Ej8dyzpMj9/living-buddha-living-christ.html/living-buddha-living-christ.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=2c065c20706af48e20bfba0127d479c4ccfdd4288a6ea91996d10048370c5403&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FABVo45dOwz&file_access_token=eyJleHAiOjE3OTIwNDcxNzUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYWUxYmJkZDg2Yjc2N2M5ZGJhMGI1YTA1NDU4YWQzNDhjMjZkNTYyMjMzZjA0ODY3ZDIxNDJmZWI3Y2MzYjY2YyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.0VLPzlz4uifwfMBli_PDsuMJC4fgZbdRGx7-gT6_SbM
+author:
+  - "[[Thich Nhat Hanh]]"
+created: 2026-10-08
+---

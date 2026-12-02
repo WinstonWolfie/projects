@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/f5913f804c646323fee79e11da06b1c478460711335e2e72a5ac199ca3582279/book/nBj43A3NR3/savor-mindful-eating-mindful-life.html/savor-mindful-eating-mindful-life.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=331eba5333d6ccc4959e07643fe83b4aba1110028ba013cf3b74fa1b19f72a39&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FAkBNlylqZL&file_access_token=eyJleHAiOjE3OTM0OTE3MDEsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZjU5MTNmODA0YzY0NjMyM2ZlZTc5ZTExZGEwNmIxYzQ3ODQ2MDcxMTMzNWUyZTcyYTVhYzE5OWNhMzU4MjI3OSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.dgvr-XR-NCAh5h5tmYPyI85dCNr6vZPbBm7J1BevbFs
+author:
+  - "[[Thich Nhat Hanh]]"
+created: 2026-10-25
+tags:
+  - mindfulness
+---

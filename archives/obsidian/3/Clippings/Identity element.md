@@ -1,0 +1,63 @@
+---
+title: "Identity element"
+source: "https://en.wikipedia.org/wiki/Identity_element"
+author:
+  - "[[Wikipedia]]"
+published: 2001-09-05
+created: 2026-08-11
+description:
+tags:
+  - "clippings"
+---
+
+In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), an **identity element** or **neutral element** of a [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") is an element that leaves unchanged every element when the operation is applied.[^1] [^2] [[identity element]] This concept is used in [algebraic structures](https://en.wikipedia.org/wiki/Algebraic_structure "Algebraic structure") such as [groups](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") and [rings](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)"). The term *identity element* is often shortened to *identity* (as in the case of *additive identity* for 0 and *multiplicative identity* for 1) [^3] when there is no possibility of confusion, but [[identity element]]
+
+## Definitions
+
+[[identity element]][^5] [^6] [^7] [^8] [^9]
+
+An identity with respect to addition is called an [additive identity](https://en.wikipedia.org/wiki/Additive_identity "Additive identity") (often denoted as 0) and an identity with respect to multiplication is called a **multiplicative identity** (often denoted as 1).[^3] These need not be ordinary addition and multiplication—as the underlying operation could be rather arbitrary. In the case of a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") for example, the identity element is sometimes simply denoted by the symbol ${\displaystyle e}$. The distinction between additive and multiplicative identity is used most often for sets that support both binary operations, such as [rings](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)"), [integral domains](https://en.wikipedia.org/wiki/Integral_domain "Integral domain"), and [fields](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)"). The multiplicative identity is often called **unity** in the latter context (a ring with unity).[^10] [^11] [^12] This should not be confused with a [unit](https://en.wikipedia.org/wiki/Unit_(ring_theory) "Unit (ring theory)") in ring theory, which is any element having a [multiplicative inverse](https://en.wikipedia.org/wiki/Multiplicative_inverse "Multiplicative inverse"). By its own definition, unity itself is necessarily a unit.[^13] [^14] The symbol e was chosen because it is the first letter in *Einheit*, the German for "unit" or "unity." [^15]
+
+## Examples
+
+<table><tbody><tr><th>Set</th><th>Operation</th><th>Identity</th></tr><tr><td><a href="https://en.wikipedia.org/wiki/Real_number">Real numbers</a>, <a href="https://en.wikipedia.org/wiki/Complex_number">complex numbers</a></td><td>+ (<a href="https://en.wikipedia.org/wiki/Addition">addition</a>)</td><td><a href="https://en.wikipedia.org/wiki/0_(number)">0</a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Real_number">Real numbers</a>, <a href="https://en.wikipedia.org/wiki/Complex_number">complex numbers</a>, excluding 0</td><td>· (<a href="https://en.wikipedia.org/wiki/Multiplication">multiplication</a>)</td><td><a href="https://en.wikipedia.org/wiki/1_(number)">1</a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Positive_integer">Positive integers</a></td><td><a href="https://en.wikipedia.org/wiki/Least_common_multiple">Least common multiple</a></td><td>1</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Non-negative_integer">Non-negative integers</a></td><td><a href="https://en.wikipedia.org/wiki/Greatest_common_divisor">Greatest common divisor</a></td><td>0 (under most definitions of GCD)</td></tr><tr><td rowspan="2"><a href="https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)">Vectors</a></td><td><a href="https://en.wikipedia.org/wiki/Vector_addition">Vector addition</a></td><td><a href="https://en.wikipedia.org/wiki/Zero_vector">Zero vector</a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Scalar_multiplication">Scalar multiplication</a></td><td><a href="https://en.wikipedia.org/wiki/1_(number)">1</a></td></tr><tr><td>m-by-n <a href="https://en.wikipedia.org/wiki/Matrix_(mathematics)">matrices</a></td><td><a href="https://en.wikipedia.org/wiki/Matrix_addition">Matrix addition</a></td><td><a href="https://en.wikipedia.org/wiki/Zero_matrix">Zero matrix</a></td></tr><tr><td>n-by-n square matrices</td><td><a href="https://en.wikipedia.org/wiki/Matrix_multiplication">Matrix multiplication</a></td><td><i>I</i> <sub><i>n</i></sub> (<a href="https://en.wikipedia.org/wiki/Identity_matrix">identity matrix</a>)</td></tr><tr><td>m-by-n matrices</td><td>○ (<a href="https://en.wikipedia.org/wiki/Hadamard_product_(matrices)">Hadamard product</a>)</td><td><i>J</i> <sub><i>m</i>, <i>n</i></sub> (<a href="https://en.wikipedia.org/wiki/Matrix_of_ones">matrix of ones</a>)</td></tr><tr><td>All <a href="https://en.wikipedia.org/wiki/Function_(mathematics)">functions</a> from a set, M, to itself</td><td>∘ (<a href="https://en.wikipedia.org/wiki/Function_composition">function composition</a>)</td><td><a href="https://en.wikipedia.org/wiki/Identity_function">Identity function</a></td></tr><tr><td>All <a href="https://en.wikipedia.org/wiki/Distribution_(mathematics)">distributions</a> on a <a href="https://en.wikipedia.org/wiki/Group_(mathematics)">group</a>, G</td><td>∗ (<a href="https://en.wikipedia.org/wiki/Convolution">convolution</a>)</td><td><i>δ</i> (<a href="https://en.wikipedia.org/wiki/Dirac_delta">Dirac delta</a>)</td></tr><tr><td rowspan="2"><a href="https://en.wikipedia.org/wiki/Extended_real_number">Extended real numbers</a></td><td><a href="https://en.wikipedia.org/wiki/Minimum">Minimum</a> /infimum</td><td>+∞</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Maximum">Maximum</a> /supremum</td><td>−∞</td></tr><tr><td rowspan="2">Subsets of a <a href="https://en.wikipedia.org/wiki/Set_(mathematics)">set</a> M</td><td>∩ (<a href="https://en.wikipedia.org/wiki/Set_intersection">intersection</a>)</td><td>M</td></tr><tr><td>∪ (<a href="https://en.wikipedia.org/wiki/Set_union">union</a>)</td><td>∅ (<a href="https://en.wikipedia.org/wiki/Empty_set">empty set</a>)</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/String_(computer_science)">Strings</a>, <a href="https://en.wikipedia.org/wiki/Tuple">lists</a></td><td><a href="https://en.wikipedia.org/wiki/Concatenation">Concatenation</a></td><td><a href="https://en.wikipedia.org/wiki/Empty_string">Empty string</a>, empty list</td></tr><tr><td rowspan="4">A <a href="https://en.wikipedia.org/wiki/Boolean_algebra_(structure)">Boolean algebra</a></td><td><math>{\textstyle \land }</math> (<a href="https://en.wikipedia.org/wiki/Logical_conjunction">conjunction</a>)</td><td><math>{\textstyle \top }</math> (<a href="https://en.wikipedia.org/wiki/Tautology_(logic)">truth</a>)</td></tr><tr><td><math>{\textstyle \leftrightarrow }</math> (<a href="https://en.wikipedia.org/wiki/Logical_biconditional">equivalence</a>)</td><td><math>{\textstyle \top }</math> (<a href="https://en.wikipedia.org/wiki/Tautology_(logic)">truth</a>)</td></tr><tr><td><math>{\textstyle \vee }</math> (<a href="https://en.wikipedia.org/wiki/Logical_disjunction">disjunction</a>)</td><td><math>{\textstyle \bot }</math> (<a href="https://en.wikipedia.org/wiki/Contradiction">falsity</a>)</td></tr><tr><td><math>{\textstyle \nleftrightarrow }</math> (<a href="https://en.wikipedia.org/wiki/Exclusive_or">nonequivalence</a>)</td><td><math>{\textstyle \bot }</math> (<a href="https://en.wikipedia.org/wiki/Contradiction">falsity</a>)</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Knot_(mathematics)">Knots</a></td><td><a href="https://en.wikipedia.org/wiki/Knot_sum">Knot sum</a></td><td><a href="https://en.wikipedia.org/wiki/Unknot">Unknot</a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Compact_surfaces">Compact surfaces</a></td><td># (<a href="https://en.wikipedia.org/wiki/Connected_sum">connected sum</a>)</td><td><a href="https://en.wikipedia.org/wiki/Sphere"><i>S</i> <sup>2</sup></a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Abstract_group">Abstract groups</a></td><td><a href="https://en.wikipedia.org/wiki/Direct_product">Direct product</a></td><td><a href="https://en.wikipedia.org/wiki/Trivial_group">Trivial group</a></td></tr><tr><td>Two elements, { <i>e</i>, <i>f</i> } </td><td>∗ defined by<br><i>e</i> ∗ <i>e</i> = <i>f</i> ∗ <i>e</i> = <i>e</i> and<br><i>f</i> ∗ <i>f</i> = <i>e</i> ∗ <i>f</i> = <i>f</i></td><td>Both e and f are left identities,<br>but there is no right identity<br>and no two-sided identity</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Homogeneous_relation">Homogeneous relations</a> on a set <i>X</i></td><td><a href="https://en.wikipedia.org/wiki/Relative_product">Relative product</a></td><td><a href="https://en.wikipedia.org/wiki/Identity_relation">Identity relation</a></td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Relational_algebra">Relational algebra</a></td><td><a href="https://en.wikipedia.org/wiki/Natural_join">Natural join</a> (⨝)</td><td>The unique relation <a href="https://en.wikipedia.org/wiki/Relation_of_degree_zero">degree zero</a> and cardinality one</td></tr><tr><td>A <a href="https://en.wikipedia.org/wiki/Unital_magma">unital magma</a></td><td>Its operation</td><td>Its identity element</td></tr></tbody></table>
+
+## Properties
+
+In the example *S* = { *e,f* } with the equalities given, *S* is a [semigroup](https://en.wikipedia.org/wiki/Semigroup "Semigroup"). It demonstrates the possibility for (*S*, ∗) to have several left identities. In fact, every element can be a left identity. In a similar manner, there can be several right identities. But if there is both a right identity and a left identity, then they must be equal, resulting in a single two-sided identity.
+
+To see this, note that if l is a left identity and r is a right identity, then *l* = *l* ∗ *r* = *r*. In particular, there can never be more than one two-sided identity: if there were two, say e and f, then *e* ∗ *f* would have to be equal to both e and f.
+
+It is also quite possible for (*S*, ∗) to have *no* identity element,[^16] such as the case of even integers under the multiplication operation.[^3] Another common example is the [cross product](https://en.wikipedia.org/wiki/Cross_product "Cross product") of [vectors](https://en.wikipedia.org/wiki/Euclidean_vector "Euclidean vector"), where the absence of an identity element is related to the fact that the [direction](https://en.wikipedia.org/wiki/Direction_(geometry) "Direction (geometry)") of any nonzero cross product is always [orthogonal](https://en.wikipedia.org/wiki/Orthogonal "Orthogonal") to any element multiplied. That is, it is not possible to obtain a non-zero vector in the same direction as the original. Yet another example of structure without identity element involves the additive [semigroup](https://en.wikipedia.org/wiki/Semigroup "Semigroup") of [positive](https://en.wikipedia.org/wiki/Positive_number "Positive number") [natural numbers](https://en.wikipedia.org/wiki/Natural_number "Natural number").
+
+[^1]: [Weisstein, Eric W.](https://en.wikipedia.org/wiki/Eric_W._Weisstein "Eric W. Weisstein") ["Identity Element"](http://mathworld.wolfram.com/IdentityElement.html). *mathworld.wolfram.com*. Retrieved 2019-12-01.
+
+[^2]: ["Definition of IDENTITY ELEMENT"](https://www.merriam-webster.com/dictionary/identity+element). *www.merriam-webster.com*. Retrieved 2019-12-01.
+
+[^3]: ["Identity Element"](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/identity-element). *www.encyclopedia.com*. Retrieved 2019-12-01.
+
+[^4]: [Fraleigh (1976](#CITEREFFraleigh1976), p. 21)
+
+[^5]: [Beauregard & Fraleigh (1973](#CITEREFBeauregardFraleigh1973), p. 96)
+
+[^6]: [Fraleigh (1976](#CITEREFFraleigh1976), p. 18)
+
+[^7]: [Herstein (1964](#CITEREFHerstein1964), p. 26)
+
+[^8]: [McCoy (1973](#CITEREFMcCoy1973), p. 17)
+
+[^9]: ["Identity Element | Brilliant Math & Science Wiki"](https://brilliant.org/wiki/identity-element/). *brilliant.org*. Retrieved 2019-12-01.
+
+[^10]: [Beauregard & Fraleigh (1973](#CITEREFBeauregardFraleigh1973), p. 135)
+
+[^11]: [Fraleigh (1976](#CITEREFFraleigh1976), p. 198)
+
+[^12]: [McCoy (1973](#CITEREFMcCoy1973), p. 22)
+
+[^13]: [Fraleigh (1976](#CITEREFFraleigh1976), pp. 198, 266)
+
+[^14]: [Herstein (1964](#CITEREFHerstein1964), p. 106)
+
+[^15]: [Meyer (1904](#CITEREFMeyer1904), p. 218)
+
+[^16]: [McCoy (1973](#CITEREFMcCoy1973), p. 22)

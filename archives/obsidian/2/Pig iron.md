@@ -1,0 +1,1 @@
+In [[2/Supersymmetry]], when you smelt [[iron]] [[ore]]s such as [[magnetite]] in a [[primitive blast furnace]], with a small pile of [[Limestone]] dust (as a [[flux]] to remove impurities) in a 2:1 ratio, you get pig iron. After [[electric resistence furnace]], the recipe is unchanged, but significantly faster.

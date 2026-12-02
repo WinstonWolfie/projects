@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/25121ff03e17133c80df0a19fe87f146ca2ae894e40493c961896598719a73f8/book/Lvy3kKzlRW/bullshit-jobs.html/bullshit-jobs.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=c1b01307974815d7e4da51634cf0e37919b7b4c3d1f402ddd21bdee5f59c6e2a&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaBb2mkYQB8&file_access_token=eyJleHAiOjE3OTIyNDUwNjYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMjUxMjFmZjAzZTE3MTMzYzgwZGYwYTE5ZmU4N2YxNDZjYTJhZTg5NGU0MDQ5M2M5NjE4OTY1OTg3MTlhNzNmOCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.9JyTDXSgSamjiPO2sAXItkVL5pDevxrDs0bbNjb32JE
+author:
+  - "[[David Graeber]]"
+created: 2026-10-10
+---

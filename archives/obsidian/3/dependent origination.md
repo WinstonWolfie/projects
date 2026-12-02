@@ -1,0 +1,4 @@
+Dependent origination states that all conditioned [[dharma]]s (phenomena) arise in dependence upon other dharmas: "if this exists, that exists; if this ceases to exist, that also ceases to exist". Most notably, in [[Buddhism]], it depicts the origin of [[suffering]]:
+
+> [!ob-epub|yellow] [[Dīgha Nikāya - The Long Discourses of Buddha.epub#cfi=/6/12!/4/810/1:0&end=/6/12!/4/810/1:473|1. The Prime Net: Brahmajāla Sutta › 5. The End of the Round]]
+> Now, when those ascetics and brahmins theorize about the past and the future on these sixty-two grounds, all of them experience this by repeated contact through the six fields of contact. Their feeling is a condition for craving. Craving is a condition for grasping. Grasping is a condition for continued existence. Continued existence is a condition for rebirth. Rebirth is a condition for old age and death, sorrow, lamentation, pain, sadness, and distress to come to be.

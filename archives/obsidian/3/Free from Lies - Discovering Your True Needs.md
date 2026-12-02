@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-lib.sk/read/4c571d79d7f680ae0b44b479f6b9e67567cf7082fd12439fdb81f4ad8aba86f0/book/dlqVlYL092/free-from-lies-discovering-your-true-needs.html/free-from-lies-discovering-your-true-needs.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=cc5eb9d9a7188c534181708e8cc214455daafe1b628bbf4289cb6a3dd5b412a8&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2FdNmrNY3xm3&file_access_token=eyJleHAiOjE3OTAwMzMzNzAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNGM1NzFkNzlkN2Y2ODBhZTBiNDRiNDc5ZjZiOWU2NzU2N2NmNzA4MmZkMTI0MzlmZGI4MWY0YWQ4YWJhODZmMCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.w7Q97293ULARK6HsfzApEA2nlyvhWrK1YSSL746DJlQ
+author:
+  - "[[Alice Miller]]"
+created: 2026-09-15
+---

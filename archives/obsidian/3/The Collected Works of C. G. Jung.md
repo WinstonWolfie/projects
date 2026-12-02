@@ -1,0 +1,7 @@
+---
+z-lib: https://reader.z-library.sk/read/1acd87f63be9d5309d3d1d187a4ffe24759d5d21eb8a1ff97d2af0516bd28986/book/B7vbw4e4OY/the-collected-works-of-c-g-jung.html/the-collected-works-of-c-g-jung.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=156eadab1c949c7ba07da47f66c07bd066aade4aa3a147248b6890352e480726&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FbxBol6o6w1&file_access_token=eyJleHAiOjE3OTM1NzUyOTQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMWFjZDg3ZjYzYmU5ZDUzMDlkM2QxZDE4N2E0ZmZlMjQ3NTlkNWQyMWViOGExZmY5N2QyYWYwNTE2YmQyODk4NiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.zftOdgNuL6Wfc6aPqFhPqUTYcsFwzW24xjRhJfNhhwA
+author: "[[Carl Jung]]"
+created: 2026-10-26
+tags:
+  - psychology
+---

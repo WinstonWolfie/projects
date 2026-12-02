@@ -1,0 +1,1 @@
+The city in which I was born. I spent a lot of time in my life here. I wouldn't consider myself a true local, considering that I pretty much spent zero time working here and did not really have a romantic relationship here. A nice city to live in though, plenty scenery and natural areas.

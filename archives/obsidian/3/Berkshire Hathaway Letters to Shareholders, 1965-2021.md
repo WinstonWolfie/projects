@@ -1,0 +1,9 @@
+---
+z-lib: https://reader.z-library.sk/read/f01900b2c908c68d0a66729873aa2b1b2744756e0a0aa158a77ac93099dfcdc7/book/yRag3dpPvQ/berkshire-hathaway-letters-to-shareholders-2021.html/berkshire-hathaway-letters-to-shareholders-2021.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=3489c199726650dcbdfa119e6b758cbb9e78a71a2c5db722b43ad1ae0651deba&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FJwmKnbDqjv&file_access_token=eyJleHAiOjE3OTI5NzEzNDQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZjAxOTAwYjJjOTA4YzY4ZDBhNjY3Mjk4NzNhYTJiMWIyNzQ0NzU2ZTBhMGFhMTU4YTc3YWM5MzA5OWRmY2RjNyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.dzoSjV7Egioal_PDA8xPRER16wC90i32HwqBUlnFMls
+author:
+  - "[[Warren Buffett]]"
+created: 2026-10-19
+tags:
+  - letter
+  - investing
+---

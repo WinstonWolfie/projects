@@ -1,0 +1,9 @@
+---
+aliases:
+  - Stoicism and Emotion
+z-lib: https://reader.z-library.sk/read/eabd0eacf0da36c039fbd5a1f7397a010d059ca1ce0e05eecb092d35e5a13635/book/0OZEd0zavd/stoicism-emotion.html/stoicism-emotion.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=28a31004b63abc18aececdbce0d7352b57bc82d4a1213f6e0330d40ad9c283b5&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FlZlkPKl2wK&file_access_token=eyJleHAiOjE3OTM4NDI0MjAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZWFiZDBlYWNmMGRhMzZjMDM5ZmJkNWExZjczOTdhMDEwZDA1OWNhMWNlMGUwNWVlY2IwOTJkMzVlNWExMzYzNSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.sv2R1X-ZcF2tqyDly8qAoLxI4jVqVwnAcR5qaASKWeg
+author: "[[Margaret Graver]]"
+created: 2026-10-29
+tags:
+  - stoicism
+---

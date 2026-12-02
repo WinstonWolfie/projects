@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/1c8b70cef3c5baea49ea427619cf070dbc47784146faa7b0ef4a1988019c2d83/book/2RABxWo2jL/modernist-cuisine-at-home-best-quality-full-toc.html/modernist-cuisine-at-home-best-quality-full-toc.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=2c617ee71efdc4509a1c72e2ff79da42bf833693ed344209c9e98f0036728beb&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaZ6XR0l9B4&file_access_token=eyJleHAiOjE3ODgxMDI4MjAsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMWM4YjcwY2VmM2M1YmFlYTQ5ZWE0Mjc2MTljZjA3MGRiYzQ3Nzg0MTQ2ZmFhN2IwZWY0YTE5ODgwMTljMmQ4MyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.VfQrCcK4IHuF1bi-yXIsD7prboFCqRgiX5B65_GgkI0
+created: 2026-08-23
+tags:
+  - cooking
+---

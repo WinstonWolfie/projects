@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/33aab0b9fc5786bf40c42467f55c75d0876303e1d3d68d1ed193945be1e318c5/book/9ZjK5GY3O0/sapiens.html/sapiens.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=bda88a98c680ee23edee4dcc72d6a1e91ab125f4e57f4cdcda3a6a638b9a5c10&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FvXBezmvLwb&file_access_token=eyJleHAiOjE3ODk4NjEwMDUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMzNhYWIwYjlmYzU3ODZiZjQwYzQyNDY3ZjU1Yzc1ZDA4NzYzMDNlMWQzZDY4ZDFlZDE5Mzk0NWJlMWUzMThjNSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.HAVSAJyHHfjU5fTAZjnlrJSf4Oakz02AWpHNxtg4dJ4
+author:
+  - "[[Yuval Noah Harari]]"
+created: 2026-09-13
+---

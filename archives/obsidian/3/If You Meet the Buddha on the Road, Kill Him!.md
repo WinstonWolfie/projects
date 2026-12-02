@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/e249de98ee3f5838abfd7bd405e985ff361a8854ed21952e7e94cbea29d8c7c8/book/V8vl8pwEve/if-you-meet-the-buddha-on-the-road-kill-him.html/if-you-meet-the-buddha-on-the-road-kill-him.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=djvu&signature=3250e3e00ba3ee7d4d432cfd36d56f4325df214358223d62259d07dcf284b456&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FOowRNO6awl&file_access_token=eyJleHAiOjE3ODgzMjk0MzIsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiZTI0OWRlOThlZTNmNTgzOGFiZmQ3YmQ0MDVlOTg1ZmYzNjFhODg1NGVkMjE5NTJlN2U5NGNiZWEyOWQ4YzdjOCIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.9i9zs4stArlTMY8U5538x_4Osx4n148N9_1mo9GFEtA
+created: 2026-08-26
+tags:
+  - buddhism
+---

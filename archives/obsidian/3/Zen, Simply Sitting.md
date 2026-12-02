@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-lib.sk/read/bd6c778972b031e9cefbab5e90865edb3d252e531ca6b7e0333cabbf150cdda9/book/Rq0ZNNEA9g/zen-simply-sitting-a-zen-monks-commentary-on-the-fukanzazengi-universal-guide-to-the-practice-o.html/zen-simply-sitting-a-zen-monks-commentary-on-the-fukanzazengi-universal-guide-to-the-practice-o.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=pdf&signature=31c2df651a4710241fffd791e2875f0180367afa0f9de8a4837b4c6a85167dfb&download_location=https%3A%2F%2Fz-lib.sk%2Fdl%2FyA9e66LgAr&file_access_token=eyJleHAiOjE3ODk3MjUyMTMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYmQ2Yzc3ODk3MmIwMzFlOWNlZmJhYjVlOTA4NjVlZGIzZDI1MmU1MzFjYTZiN2UwMzMzY2FiYmYxNTBjZGRhOSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.VtobC30127nk8LA7kGWs4TVWapvj7hE_Duw-VfEcfaA
+created: 2026-09-11
+tags:
+  - zen
+---

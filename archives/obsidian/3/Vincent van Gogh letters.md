@@ -1,0 +1,10 @@
+---
+z-lib:
+  - "[Essential Letters (Yale)](https://reader.z-library.sk/read/870b046eb3546f84b286b44177b9de1214a2c7eee1cc7053b3ec9c644ca8cc6c/book/LBjneJPzR2/vincent-van-gogh-ever-yours-the-essential-letters-2014.html/vincent-van-gogh-ever-yours-the-essential-letters-2014.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=064905a0c5028ffd07e758fdc33c15fa7da11e6c18283e5b0e727b711cef9d91&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FdABdpk79Bq&file_access_token=eyJleHAiOjE3ODgzODgxOTMsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiODcwYjA0NmViMzU0NmY4NGIyODZiNDQxNzdiOWRlMTIxNGEyYzdlZWUxY2M3MDUzYjNlYzljNjQ0Y2E4Y2M2YyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.VIWfJ0VE53kzfi7Nz9Ko4F5yWaDqUEwnLiM0YXSJYVM)"
+  - "[Penguin Classics](https://reader.z-library.sk/read/a80be3ef2d694bc6ea05a99c18db55a73224492c24f71a3eeeecf738f019283b/book/yRaq1AryRQ/the-letters-of-vincent-van-gogh.html/the-letters-of-vincent-van-gogh.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=83634673d1356eb0a364d2cf99c920d5e245486c05ce31ce068c635d4fd4d11f&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FJwmWpLPEjv&file_access_token=eyJleHAiOjE3ODgzODgxOTYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiYTgwYmUzZWYyZDY5NGJjNmVhMDVhOTljMThkYjU1YTczMjI0NDkyYzI0ZjcxYTNlZWVlY2Y3MzhmMDE5MjgzYiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.GdmYN9sgCsFGO_zihB0zcNIieM0e_QARemBwsOgJca0)"
+created: 2026-08-27
+author:
+  - "[[Vincent van Gogh]]"
+tags:
+  - letter
+---

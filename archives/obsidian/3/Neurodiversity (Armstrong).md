@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/0b8d41322aa1941676fbdbaf2977cb237e2090f82058d844fa98c0e43eb6caba/book/8Yv3JPE9jm/neurodiversity.html/neurodiversity.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=72dcd146e917e4d96febc4377814d3d80a2a220fe395d5ab1f996b72bd4db81e&file_access_token=eyJleHAiOjE3OTMxNDg1NjQsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiMGI4ZDQxMzIyYWExOTQxNjc2ZmJkYmFmMjk3N2NiMjM3ZTIwOTBmODIwNThkODQ0ZmE5OGMwZTQzZWI2Y2FiYSIsImFjY2Vzc19sZXZlbCI6ImxpbWl0ZWQiLCJpc19wdWJsaWMiOnRydWV9.tRsJxI4Sft7VJLuaSTupV6mqZN9122MWMvG0Qs3gSiI
+author:
+  - "[[Thomas Armstrong]]"
+created: 2026-10-21
+tags:
+  - neurodiversity
+---

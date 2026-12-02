@@ -1,0 +1,8 @@
+---
+z-lib: https://reader.z-library.sk/read/3b87d8512623665b7180cc8f5f2d4eb3f419238b7b7bcadafea2dec31756cd7a/book/Yv3ZWkmBjm/seneca-dialogues-and-essays-oxford-worlds-classics.html/seneca-dialogues-and-essays-oxford-worlds-classics.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=ff6f14bed7ca7243e46f27870613ab46be95a3825d15344751c87e9cad070e78&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2Fmj3aoedGwd&file_access_token=eyJleHAiOjE3ODk3MjY4MjYsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiM2I4N2Q4NTEyNjIzNjY1YjcxODBjYzhmNWYyZDRlYjNmNDE5MjM4YjdiN2JjYWRhZmVhMmRlYzMxNzU2Y2Q3YSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.CLcDUBVvlc0WmH0sOkcb0jj3s5cAWLS_PF6GE0CWn-E
+author:
+  - "[[Lucius Annaeus Seneca]]"
+created: 2026-09-11
+tags:
+  - stoicism
+---

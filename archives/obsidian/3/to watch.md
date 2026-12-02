@@ -1,0 +1,6 @@
+- [[Cien años de soledad (serie)|Cien años de soledad]] S2
+- [Bach biography series](https://www.youtube.com/@BachTheAnimatedSeries/videos)
+- [[Frieren]]
+- Le Bureau S3
+- Deutschland 86
+- The Mentalist

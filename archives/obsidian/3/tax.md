@@ -1,0 +1,1 @@
+Tax is no joke. In China, there is this Personal Income Tax app, in which messages will be sent if you miss your tax, and they can send you messages on your phone. I noticed in the app that in 2026, JPMorgan Asset Management China starts reporting and sending Shanghai money, my tax.

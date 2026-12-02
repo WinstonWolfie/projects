@@ -1,0 +1,6 @@
+---
+z-lib: https://reader.z-library.sk/read/928c226c9317f0eae1f79b510c3b00dbc1bebac0e039a5ebb059db65724fcbff/book/y8jmgGrwOZ/free-will.html/free-will.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=59dca37b97d544648d656ea63e9ee75d405568a7c0d87e430d9f18170d2781dc&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F8LwPb3Q8j4&file_access_token=eyJleHAiOjE3OTAxNDQ5OTUsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiOTI4YzIyNmM5MzE3ZjBlYWUxZjc5YjUxMGMzYjAwZGJjMWJlYmFjMGUwMzlhNWViYjA1OWRiNjU3MjRmY2JmZiIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.Q_yrBaqhvANANAd4-ypiK2Y1Rw1lC-LhuadZ4uTLHVI
+author:
+  - "[[Sam Harris]]"
+created: 2026-09-16
+---
