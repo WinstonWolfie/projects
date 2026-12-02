@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Left_cosets_of_Z_2_in_Z_8.svg/250px-Left_cosets_of_Z_2_in_Z_8.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 G is the group {\\displaystyle \\mathbb {Z} /8\\mathbb {Z} }, the integers mod 8 under addition. The subgroup H contains only 0 and 4. There are four left cosets of: itself, 1 +, 2 +, and 3 + (written using additive notation since this is the additive group ). Together they partition the entire group into equal-size, non-overlapping sets. The index \[ \] is 4.
@@ -225,3 +227,4 @@ Let *G* be a group with subgroups *H* and *K*. Several authors working with thes
 [^16]: Seitz, Gary M. (1998), "Double Cosets in Algebraic Groups", in Carter, R.W.; Saxl, J. (eds.), *Algebraic Groups and their Representation*, Springer, pp. 241–257, [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi (identifier)"):[10.1007/978-94-011-5308-9\_13](https://doi.org/10.1007%2F978-94-011-5308-9_13), [ISBN](https://en.wikipedia.org/wiki/ISBN_\(identifier\) "ISBN (identifier)") [978-0-7923-5292-1](https://en.wikipedia.org/wiki/Special:BookSources/978-0-7923-5292-1 "Special:BookSources/978-0-7923-5292-1")
 
 [^17]: Duckworth, W. Ethan (2004), "Infiniteness of double coset collections in algebraic groups", *Journal of Algebra*, **273** (2), Elsevier: 718–733, [arXiv](https://en.wikipedia.org/wiki/ArXiv_\(identifier\) "ArXiv (identifier)"):[math/0305256](https://arxiv.org/abs/math/0305256), [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi (identifier)"):[10.1016/j.jalgebra.2003.08.011](https://doi.org/10.1016%2Fj.jalgebra.2003.08.011), [S2CID](https://en.wikipedia.org/wiki/S2CID_\(identifier\) "S2CID (identifier)") [17839580](https://api.semanticscholar.org/CorpusID:17839580)
+{% endraw %}

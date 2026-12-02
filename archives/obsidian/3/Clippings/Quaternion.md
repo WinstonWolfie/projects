@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 [[quaternion]]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cayley_Q8_multiplication_graph.svg/250px-Cayley_Q8_multiplication_graph.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
@@ -751,3 +753,4 @@ CSAs – finite dimensional rings over a field, which are [simple algebras](http
 [^61]: ["Three-Dimensional Point Groups"](https://www.classe.cornell.edu/~dms79/xrd/xtallography/Three-Dimensional%20Point%20Groups.htm). *www.classe.cornell.edu*. Retrieved 2022-12-09.
 
 [^62]: ["Quaternions and Geometric Algebra"](https://web.archive.org/web/20080908073855/http://www.geometricalgebra.net/quaternions.html). *geometricalgebra.net*. Archived from [the original](http://www.geometricalgebra.net/quaternions.html) on 2008-09-08. Retrieved 2008-09-12. See also: Dorst, Leo; Fontijne, Daniel; Mann, Stephen (2007). [*Geometric Algebra for Computer Science*](https://web.archive.org/web/20080908073807/http://www.geometricalgebra.net/index.html). [Morgan Kaufmann](https://en.wikipedia.org/wiki/Morgan_Kaufmann "Morgan Kaufmann"). [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-0-12-369465-2](https://en.wikipedia.org/wiki/Special:BookSources/978-0-12-369465-2 "Special:BookSources/978-0-12-369465-2"). Archived from [the original](http://www.geometricalgebra.net/index.html) on 2008-09-08. Retrieved 2008-09-12.
+{% endraw %}

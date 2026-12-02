@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 ![The first five rows of Pascal's triangle, arranged in a triangular formation. Values: (1, (1, 1), (1, 2, 1), (1, 3, 3, 1), (1, 4, 6, 4, 1), (1, 5, 10, 10, 5, 1))](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pascal%27s_triangle_5.svg/250px-Pascal%27s_triangle_5.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 [[binomial coefficient]], in which each entry is the sum of the two immediately above.
@@ -840,3 +842,4 @@ Assuming the [Axiom of Choice](https://en.wikipedia.org/wiki/Axiom_of_Choice "Ax
 [^19]: see e.g. [Ash (1990](#CITEREFAsh1990), p. 121) or [Flum & Grohe (2006](#CITEREFFlumGrohe2006), p. 427).
 
 [^20]: Munarini, Emanuele (2011), ["Riordan matrices and sums of harmonic numbers"](http://www.doiserbia.nb.rs/img/doi/1452-8630/2011/1452-86301100014M.pdf) (PDF), *Applicable Analysis and Discrete Mathematics*, **5** (2): 176–200, [doi](https://en.wikipedia.org/wiki/Doi_(identifier) "Doi (identifier)"):[10.2298/AADM110609014M](https://doi.org/10.2298%2FAADM110609014M), [MR](https://en.wikipedia.org/wiki/MR_(identifier) "MR (identifier)") [2867317](https://mathscinet.ams.org/mathscinet-getitem?mr=2867317).
+{% endraw %}

@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 [[hypergeometric distribution]]
 
 ## Definitions
@@ -182,3 +184,4 @@ Taking the sum of products of payouts times corresponding probabilities we get a
 [^11]: ["State audit laws"](https://web.archive.org/web/20200104201852/https://www.verifiedvoting.org/state-audit-laws/). *Verified Voting*. 10 February 2017. Archived from [the original](https://www.verifiedvoting.org/state-audit-laws/) on 4 January 2020. Retrieved 2 April 2018.
 
 [^12]: ["Post-election audits"](http://www.ncsl.org/research/elections-and-campaigns/post-election-audits635926066.aspx#state). *ncsl.org*. National Conference of State Legislatures. Retrieved 2 April 2018.
+{% endraw %}

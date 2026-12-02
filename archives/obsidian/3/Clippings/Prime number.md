@@ -9,6 +9,8 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
+
 ![Groups of two to twelve dots, showing that the composite numbers of dots (4, 6, 8, 9, 10, and 12) can be arranged into rectangles but prime numbers cannot](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Primes-vs-composites.svg/250px-Primes-vs-composites.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Composite numbers can be arranged into rectangles but prime numbers cannot.
@@ -776,3 +778,4 @@ In his science fiction novel *[Contact](https://en.wikipedia.org/wiki/Contact_(n
 [^199]: Reid, Constance (1994). "Mathematicians in the Movies". *Math Horizons*. **1** (2): 18–19. [doi](https://en.wikipedia.org/wiki/Doi_(identifier) "Doi (identifier)"):[10.1080/10724117.1994.11974881](https://doi.org/10.1080%2F10724117.1994.11974881).
 
 [^200]: Siegfried, Tom (2014-04-10). ["Robert Redford film foretold Shor's quantum computing bombshell"](https://www.sciencenews.org/blog/context/robert-redford-film-foretold-shors-quantum-computing-bombshell). *[Science News](https://en.wikipedia.org/wiki/Science_News "Science News")*. Retrieved 2026-06-04.
+{% endraw %}
