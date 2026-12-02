@@ -14,7 +14,7 @@ layout: null
 
   <h2>Folders</h2>
   <ul id="project-folders">
-    <li id="folder-status">Loading folders...</li>
+    <li id="folder-status">Loading folders and files...</li>
   </ul>
   <script>
     const folderList = document.getElementById("project-folders");
@@ -34,24 +34,69 @@ layout: null
           throw new Error("GitHub API response did not contain a file tree");
         }
 
-        const folders = data.tree
-          .filter((entry) => entry.type === "tree")
-          .map((entry) => entry.path)
-          .sort((a, b) => a.localeCompare(b));
+        const root = { name: "", folders: new Map(), files: [] };
+        const ensureFolder = (parts) => {
+          let current = root;
+          for (const part of parts) {
+            if (!current.folders.has(part)) {
+              current.folders.set(part, {
+                name: part,
+                folders: new Map(),
+                files: []
+              });
+            }
+            current = current.folders.get(part);
+          }
+          return current;
+        };
+
+        for (const entry of data.tree) {
+          const parts = entry.path.split("/");
+          if (entry.type === "tree") {
+            ensureFolder(parts);
+          } else if (entry.type === "blob") {
+            const name = parts.pop();
+            ensureFolder(parts).files.push({ name, path: entry.path });
+          }
+        }
+
+        const renderFolder = (folder) => {
+          const item = document.createElement("li");
+          const details = document.createElement("details");
+          const summary = document.createElement("summary");
+          const contents = document.createElement("ul");
+
+          summary.textContent = `${folder.name}/`;
+          details.append(summary);
+
+          folder.files
+            .sort((a, b) => a.name.localeCompare(b.name))
+            .forEach((file) => {
+              const fileItem = document.createElement("li");
+              const fileLink = document.createElement("a");
+              const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
+              fileLink.href = `https://github.com/WinstonWolfie/projects/blob/main/${encodedPath}`;
+              fileLink.textContent = file.name;
+              fileItem.append(fileLink);
+              contents.append(fileItem);
+            });
+
+          Array.from(folder.folders.values())
+            .sort((a, b) => a.name.localeCompare(b.name))
+            .forEach((child) => contents.append(renderFolder(child)));
+
+          details.append(contents);
+          item.append(details);
+          return item;
+        };
 
         folderList.replaceChildren();
-        for (const folder of folders) {
-          const item = document.createElement("li");
-          const link = document.createElement("a");
-          const encodedPath = folder.split("/").map(encodeURIComponent).join("/");
-          link.href = `https://github.com/WinstonWolfie/projects/tree/main/${encodedPath}`;
-          link.textContent = `${folder}/`;
-          item.append(link);
-          folderList.append(item);
-        }
+        Array.from(root.folders.values())
+          .sort((a, b) => a.name.localeCompare(b.name))
+          .forEach((folder) => folderList.append(renderFolder(folder)));
       })
       .catch((error) => {
-        folderStatus.textContent = `Unable to load folders: ${error.message}`;
+        folderStatus.textContent = `Unable to load project files: ${error.message}`;
       });
   </script>
 </body>
