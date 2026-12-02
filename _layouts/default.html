@@ -1,5 +1,5 @@
 {% assign note_name = page.path | split: "/" | last | remove: ".md" %}
-{% assign metadata_fields = "date,status,episode,url,src,wp,doi,desc,aka" | split: "," %}
+{% assign metadata_fields = "date,status,episode,episode_url,src,wp,doi,desc,aka" | split: "," %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -76,7 +76,7 @@
                 {% when "date" %}Date
                 {% when "status" %}Status
                 {% when "episode" %}Episode
-                {% when "url" %}URL
+                {% when "episode_url" %}URL
                 {% when "src" %}Source
                 {% when "wp" %}Wikipedia
                 {% when "doi" %}DOI
@@ -87,7 +87,7 @@
             <dd>
               {% if field == "date" %}
                 {{ value | date: "%Y-%m-%d" }}
-              {% elsif field == "url" or field == "src" or field == "wp" %}
+              {% elsif field == "episode_url" or field == "src" or field == "wp" %}
                 <a href="{{ value | escape }}">{{ value | escape }}</a>
               {% elsif field == "doi" %}
                 <a href="https://doi.org/{{ value | escape }}">{{ value | escape }}</a>
