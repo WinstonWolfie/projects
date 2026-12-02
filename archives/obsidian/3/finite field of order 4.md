@@ -1,7 +1,6 @@
----
+﻿---
 mathLink: $\mathrm {GF} (4)$
 ---
-
 ${\displaystyle \mathrm {GF} (4)}$ or ${\displaystyle \mathbb {F} _{4}}$ is the [[finite field]] with four elements, which is also the smallest non-prime [[field]].
 
 $$\mathbb{F}_4=\{0, 1, \alpha, \alpha + 1\}$$

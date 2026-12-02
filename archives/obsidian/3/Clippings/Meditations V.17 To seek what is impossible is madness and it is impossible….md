@@ -1,4 +1,4 @@
----
+﻿---
 title: 'Meditations V.17: "To seek what is impossible is madness: and it is impossible…"'
 source: https://readaurelius.org/passage/5/17
 author:
@@ -9,7 +9,6 @@ description: "To seek what is impossible is madness: and it is impossible that t
 tags:
   - clippings
 ---
-
 Modern EnglishEN · Modern
 
 To chase after the impossible is madness — and it is impossible that base men should not do things of this kind.

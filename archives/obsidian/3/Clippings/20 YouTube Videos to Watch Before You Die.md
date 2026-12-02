@@ -1,4 +1,4 @@
----
+﻿---
 title: "20 YouTube Videos to Watch Before You Die"
 source: "https://thefeedfilter.substack.com/p/20-youtube-videos-to-watch-before"
 author:
@@ -9,7 +9,6 @@ description: "The ultimate list for using YouTube to learn"
 tags:
   - "clippings"
 ---
-
 *The Feed Filter helps curious people find the best content on the internet. Every day, I spend hours searching for thought-provoking articles, videos, and more to help people spend more time learning and less time scrolling. If you enjoy my recommendations, please consider becoming a paid subscriber. Every contribution helps me spend more time finding and sharing the most interesting things on the internet, so I can keep bringing you thoughtful, high‑quality recommendations every week.*
 
 ---

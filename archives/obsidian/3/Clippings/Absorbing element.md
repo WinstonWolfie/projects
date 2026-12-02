@@ -1,4 +1,4 @@
----
+﻿---
 title: "Absorbing element"
 source: "https://en.wikipedia.org/wiki/Absorbing_element"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), an **absorbing element** (or **annihilating element**) is a special type of element of a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") with respect to a [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") on that set. The result of combining an absorbing element with any element of the set is the absorbing element itself. In [semigroup](https://en.wikipedia.org/wiki/Semigroup "Semigroup") theory, the absorbing element is called a **[zero element](https://en.wikipedia.org/wiki/Semigroup#Identity_and_zero "Semigroup")** [^1] [^2] because there is no risk of confusion with [other notions of zero](https://en.wikipedia.org/wiki/Zero_element "Zero element"), with the notable exception: under additive notation *zero* may, quite naturally, denote the neutral element of a monoid. In this article "zero element" and "absorbing element" are synonymous.
 
 ## Definition

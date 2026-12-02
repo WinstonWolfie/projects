@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Cien años de soledad
 related: "[[Cien años de soledad (libro)]]"
@@ -7,7 +7,6 @@ tags:
   - es
   - tv-series
 ---
-
 S2E3
 
 ![[árbol-genealógico-cien-años-de-soledad-netflix.png]]

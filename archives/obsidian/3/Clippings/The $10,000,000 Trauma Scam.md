@@ -1,4 +1,4 @@
----
+﻿---
 title: "The $10,000,000 Trauma Scam"
 source: "https://www.youtube.com/watch?v=obv9zeKzdx4"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "trauma"
 ---
-
 ![](https://www.youtube.com/watch?v=obv9zeKzdx4)
 
 Go to https://DrinkLMNT.com/WhatIveLearned to get a sampler pack with any purchase!

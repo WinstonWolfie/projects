@@ -1,4 +1,4 @@
----
+﻿---
 title: A Greek Street Magazine Sold by Homeless People
 source: https://www.youtube.com/watch?v=z44AhSFer-g
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - el
 ---
-
 ![](https://www.youtube.com/watch?v=z44AhSFer-g)
 
 BECOME A MEMBER OF EASY GREEK: https://bit.ly/EG262\_Members

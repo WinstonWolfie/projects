@@ -1,4 +1,4 @@
----
+﻿---
 title: Wir wissen endlich mehr über die wichtigste Zivilisation
 source: https://www.youtube.com/watch?v=HPjZDlQexeY
 author:
@@ -11,7 +11,6 @@ tags:
   - de
   - anthropology
 ---
-
 ![](https://www.youtube.com/watch?v=HPjZDlQexeY)
 
 Der 12.027 Human Era Calendar ist endlich da! Hol ihn dir jetzt: https://shop.kgs.link/kalender27

@@ -1,4 +1,4 @@
----
+﻿---
 title: Stoicisms Ancient and Modern
 source: https://stoicismtoday.substack.com/p/stoicisms-ancient-and-modern
 author:
@@ -16,7 +16,6 @@ sr-due: 2026-10-19
 sr-interval: 12
 sr-ease: 270
 ---
-
 ![](https://www.youtube.com/watch?v=_xuQ4i46K_M)
 
 *Welcome to Stoicism Today! This week we are delighted to bring you an edited transcript of esteemed classicist Tony (A. A.) Long’s keynote address from Stoicon 2018. In this important talk, Long offers three “big ideas” for modern Stoics: beauty, social utility, and cosmic connectedness. If you’ve ever wondered how to adapt ancient Stoicism for modern times, you will find much to appreciate in these foundational principles.*

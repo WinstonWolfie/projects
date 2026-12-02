@@ -1,4 +1,4 @@
----
+﻿---
 title: "Matthieu Ricard presenta \"Memorias de un monje Budista\""
 source: "https://www.youtube.com/watch?v=5qJ_EbK8Zes"
 author:
@@ -11,7 +11,6 @@ tags:
   - clippings
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=5qJ_EbK8Zes)
 
 El 1 de diciembre de 2022 Matthieu Ricard presentó su último libro "Memorias de un monje budista", de ARPA EDITORES. Él desde Francia, en directo vía streaming, y en la Casa del Tíbet, el Lama Thubten Wangchen, acompañado del periodista, escritor y cineasta Jordi Llompart, charlaron con él a través de la gran pantalla instalada en la sala principal. Matthieu Ricard habló sobre qué le motivó emprender tan rica y extensa obra.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Neuter Plural"
 source: "https://www.reddit.com/r/AncientGreek/comments/z9o76x/neuter_plural/"
 author:
@@ -9,7 +9,6 @@ description: "The neuter plural often takes a singular verb. How do you think th
 tags:
   - "clippings"
 ---
-
 The neuter plural often takes a singular verb. How do you think this *rule* - so to speak - came about?
 
 ---

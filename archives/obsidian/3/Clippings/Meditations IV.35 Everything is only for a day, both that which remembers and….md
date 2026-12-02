@@ -1,4 +1,4 @@
----
+﻿---
 title: 'Meditations IV.35: "Everything is only for a day, both that which remembers and…"'
 source: https://readaurelius.org/passage/4/35
 author:
@@ -9,7 +9,6 @@ description: "Everything is only for a day, both that which remembers and that w
 tags:
   - clippings
 ---
-
 EN · Modern
 
 Everything lasts but a day — both the one who remembers and the thing remembered.

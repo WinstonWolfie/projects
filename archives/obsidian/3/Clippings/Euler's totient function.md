@@ -1,4 +1,4 @@
----
+﻿---
 title: "Euler's totient function"
 source: "https://en.wikipedia.org/wiki/Euler's_totient_function"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EulerPhi.svg/250px-EulerPhi.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 The first thousand values of φ ( n ). The points on the top line represent p when is a prime number, which is − 1. 1

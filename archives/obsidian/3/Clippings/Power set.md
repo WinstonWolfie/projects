@@ -1,4 +1,4 @@
----
+﻿---
 title: "Power set"
 source: "https://en.wikipedia.org/wiki/Power_set"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), the **power set** (or **powerset**) of a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") S is [[power set]].[^2] In [axiomatic set theory](https://en.wikipedia.org/wiki/Axiomatic_set_theory "Axiomatic set theory") (as developed, for example, in the [ZFC](https://en.wikipedia.org/wiki/ZFC "ZFC") axioms), the existence of the power set of any set is [postulated](https://en.wikipedia.org/wiki/Postulated "Postulated") by the [axiom of power set](https://en.wikipedia.org/wiki/Axiom_of_power_set "Axiom of power set").[^3] The powerset of S is variously denoted as P(*S*), 𝒫(*S*), *P* (*S*), ${\displaystyle \mathbb {P} (S)},$ or 2 <sup><i>S</i></sup>.[^1] Any subset of P(*S*) is called a *[family of sets](https://en.wikipedia.org/wiki/Family_of_sets "Family of sets")* over S.
 
 ## Example

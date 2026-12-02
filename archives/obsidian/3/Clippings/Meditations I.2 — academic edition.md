@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations I.2 — academic edition"
 source: "https://readaurelius.org/passage/1/2"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 George Long · 1862EN · Long
 
 From the reputation and remembrance of [my father](https://readaurelius.org/person/marcus-annius-verus-the-younger)<sup class="fn-mark t-trans" data-fn-key="2" data-fn-num="1">1</sup>, modesty and a manly character.

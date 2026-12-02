@@ -1,4 +1,4 @@
----
+﻿---
 title: "Almost perfect number"
 source: "https://en.wikipedia.org/wiki/Almost_perfect_number"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://en.wikipedia.org/wiki/File:Deficient_number_Cuisenaire_rods_8.png)
 
 Demonstration, with Cuisenaire rods, that the number 8 is almost perfect, and deficient.

@@ -1,4 +1,4 @@
----
+﻿---
 title: In Search Of Lost Time By Marcel Proust (Volume 1 To 7)
 source: https://www.youtube.com/watch?v=zb8Srr6HoJg
 author:
@@ -12,7 +12,6 @@ tags:
   - audio-book
 original-book: "[[À la recherche du temps perdu]]"
 ---
-
 ![](https://www.youtube.com/watch?v=zb8Srr6HoJg)
 
 In Search of Lost Time (French: À la recherche du temps perdu), first translated into English as Remembrance of Things Past, and sometimes referred to in French as La Recherche (The Search), is a novel in seven volumes by French author Marcel Proust. This early 20th-century work is his most prominent, known both for its length and its theme of involuntary memory. The most famous example of this is the "episode of the madeleine", which occurs early in the first volume.

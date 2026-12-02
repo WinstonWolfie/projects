@@ -1,4 +1,4 @@
----
+﻿---
 full-title: "The Dark Side of Dharma: Meditation, Madness and Other Maladies on the Contemplative Path"
 book-file:
   - "[[The Dark Side of Dharma.pdf]]"
@@ -13,7 +13,6 @@ tags:
 related:
   - "[[dharma]]"
 ---
-
 The author mentioned [[Daniel Ingram]] in acknowledgements, who wrote [[Mastering the Core Teachings of the Buddha - An Unusually Hardcore Dharma Book|Mastering the Core Teachings of the Buddha]].
 
 This book is overall quite academic. Cites are abundant and it's structured like a scientific paper.

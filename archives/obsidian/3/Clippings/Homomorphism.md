@@ -1,4 +1,4 @@
----
+﻿---
 title: "Homomorphism"
 source: "https://en.wikipedia.org/wiki/Homomorphism"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[homomorphism]] The word *homomorphism* comes from the [Ancient Greek language](https://en.wikipedia.org/wiki/Ancient_Greek_language "Ancient Greek language"): [ὁμός](https://en.wiktionary.org/wiki/%E1%BD%81%CE%BC%CF%8C%CF%82#Ancient_Greek "wikt:ὁμός") (*homos*) meaning "same" and [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE#Ancient_Greek "wikt:μορφή") (*morphe*) meaning "form" or "shape". However, the word was apparently introduced to mathematics due to a (mis)translation of German *[ähnlich](https://en.wiktionary.org/wiki/%C3%A4hnlich#German "wikt:ähnlich")* meaning "similar" to ὁμός meaning "same".[^4] The term "homomorphism" appeared as early as 1892, when it was attributed to the German mathematician [Felix Klein](https://en.wikipedia.org/wiki/Felix_Klein "Felix Klein") (1849–1925).[^5]
 
 Homomorphisms of vector spaces are also called [linear maps](https://en.wikipedia.org/wiki/Linear_map "Linear map"), and their study is the subject of [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra "Linear algebra").

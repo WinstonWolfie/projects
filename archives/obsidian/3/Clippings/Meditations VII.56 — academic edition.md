@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations VII.56 — academic edition"
 source: "https://readaurelius.org/passage/7/56"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[think of yourself as already dead]]
 
 Related

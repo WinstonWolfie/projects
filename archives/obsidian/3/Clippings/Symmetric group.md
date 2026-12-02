@@ -1,4 +1,4 @@
----
+﻿---
 title: "Symmetric group"
 source: "https://en.wikipedia.org/wiki/Symmetric_group"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[symmetric group]]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Symmetric_group_3%3B_Cayley_table%3B_matrices.svg/330px-Symmetric_group_3%3B_Cayley_table%3B_matrices.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)

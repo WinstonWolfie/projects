@@ -1,4 +1,4 @@
----
+﻿---
 title: "Lagrange's theorem (group theory)"
 source: "https://en.wikipedia.org/wiki/Lagrange's_theorem_(group_theory)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[cosets and index]]
 
 In the [mathematical](https://en.wikipedia.org/wiki/Mathematics "Mathematics") field of [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), **Lagrange's theorem** states that if H is a subgroup of any [finite group](https://en.wikipedia.org/wiki/Finite_group "Finite group") G, then ${\displaystyle |H|}$ is a divisor of ${\displaystyle |G|}$. That is, the [order](https://en.wikipedia.org/wiki/Order_of_a_group "Order of a group") (number of elements) of every [subgroup](https://en.wikipedia.org/wiki/Subgroup "Subgroup") divides the order of the whole group.

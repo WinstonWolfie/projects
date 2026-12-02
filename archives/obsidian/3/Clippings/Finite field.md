@@ -1,4 +1,4 @@
----
+﻿---
 title: "Finite field"
 source: "https://en.wikipedia.org/wiki/Finite_field"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[finite field]] As with any field, a finite field is a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") on which the operations of multiplication, addition, subtraction and division are defined and satisfy certain basic rules. [[finite field]]
 
 The *order* of a finite field is its number of elements, which is either a prime number or a [prime power](https://en.wikipedia.org/wiki/Prime_power "Prime power"). For every prime number ${\displaystyle p}$ and every positive integer ${\displaystyle k}$ there are fields of order ${\displaystyle p^{k}}.$ [[finite field]]

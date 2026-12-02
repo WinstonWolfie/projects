@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations VII.13 — academic edition
 source: https://readaurelius.org/passage/7/13
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[member or part]]
 
 Related

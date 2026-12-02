@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 90 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_90
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 XC. ON THE PART PLAYED BY PHILOSOPHY IN THE PROGRESS OF MAN
 
 <sup><b>1.</b></sup> Who can doubt, my dear Lucilius, that life is the gift of the immortal gods, but that living well [^1] is the gift of philosophy? Hence the idea that our debt to philosophy is greater than our debt to the gods, in proportion as a good life is more of a benefit than mere life, would be regarded as correct, were not philosophy itself a boon which the gods have bestowed upon us. They have given the knowledge thereof to none, but the faculty of acquiring it they have given to all. <sup><b>2.</b></sup> For if they had made philosophy also a general good, and if we were gifted with understanding at our birth, wisdom would have lost her best attribute—that she is not one of the gifts of fortune. For as it is, the precious and noble characteristic of wisdom is that she does not advance to meet us, that each man is indebted to himself for her, and that we do not seek her at the hands of others.

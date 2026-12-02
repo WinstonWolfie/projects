@@ -1,4 +1,4 @@
----
+﻿---
 title: Phones Ruined Everything
 source: https://www.youtube.com/watch?v=aZfPzKfiSOQ
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - addiction
 ---
-
 ![](https://www.youtube.com/watch?v=aZfPzKfiSOQ)
 
 Go to https://ground.news/horses to to break out of echo chambers, understand different perspectives, and combat polarization with Ground News. Save 40% on their unlimited access Vantage plan with my link.

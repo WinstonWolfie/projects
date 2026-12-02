@@ -1,4 +1,4 @@
----
+﻿---
 title: The Evil Design of Soviet Gulags
 source: https://www.youtube.com/watch?v=j1D_MedyJ0s
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - concentration-camp
 ---
-
 ![](https://www.youtube.com/watch?v=j1D_MedyJ0s)
 
 Try out Odoo's website builder for free here: https://www.odoo.com/r/KyTd

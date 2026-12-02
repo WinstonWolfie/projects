@@ -1,4 +1,4 @@
----
+﻿---
 title: "Muslim NYPD chaplain: saluted in uniform, harassed as a civilian"
 source: https://www.youtube.com/watch?v=GaYhcgwsfgg&list=PLoNZzFaplPoCNWxFmvwtSV59e6DgAdRQ5&index=2
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - islam
 ---
-
 ![](https://www.youtube.com/watch?v=GaYhcgwsfgg)
 
 Khalid Latif's reality in a post-9/11 world.

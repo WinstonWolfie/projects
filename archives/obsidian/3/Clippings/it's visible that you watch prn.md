@@ -1,4 +1,4 @@
----
+﻿---
 title: it's visible that you watch p*rn
 source: https://www.youtube.com/watch?v=HYrRYCSRxdE
 author:
@@ -11,7 +11,6 @@ tags:
   - porn
   - addiction
 ---
-
 ![](https://www.youtube.com/watch?v=HYrRYCSRxdE)
 
 What is the price are you willing to pay for your addiction?

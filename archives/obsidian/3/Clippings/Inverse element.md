@@ -1,4 +1,4 @@
----
+﻿---
 title: "Inverse element"
 source: "https://en.wikipedia.org/wiki/Inverse_element"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), the concept of an **inverse element** generalises the concepts of [opposite](https://en.wikipedia.org/wiki/Additive_inverse "Additive inverse") (− *x*) and [reciprocal](https://en.wikipedia.org/wiki/Multiplicative_inverse "Multiplicative inverse") (1/ *x*) of numbers.
 
 [[inverse element]] (An identity element is an element such that *x* ∗ *e* = *x* and *e* ∗ *y* = *y* for all x and y for which the left-hand sides are defined.[^1])

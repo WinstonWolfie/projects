@@ -1,4 +1,4 @@
----
+﻿---
 title: video games are literature now (and they have been for ages)
 source: https://www.youtube.com/watch?v=Q_wVDpTyHIs
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - video-game
 ---
-
 ![](https://www.youtube.com/watch?v=Q_wVDpTyHIs)
 
 Just a little edit a few days later: Thank you for the Outer Wilds recommendations - I adore it. Banjos and cosmic catastrophe, just my jam.

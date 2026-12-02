@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations VI.6 — academic edition"
 source: "https://readaurelius.org/passage/6/6"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[best way to avenge yourself]]
 
 Commentary

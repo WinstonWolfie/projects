@@ -1,4 +1,4 @@
----
+﻿---
 title: Unlearn Negative Thoughts & Behaviors Patterns | Dr. Alok Kanojia (Healthy Gamer)
 source: https://www.youtube.com/watch?v=9G2MRFs4vac&t=325s
 author:
@@ -10,7 +10,6 @@ description: See Andrew Huberman live in New York, Los Angeles & San Francisco:h
 tags:
   - clippings
 ---
-
 ![](https://www.youtube.com/watch?v=9G2MRFs4vac)
 
 See Andrew Huberman live in New York, Los Angeles & San Francisco:

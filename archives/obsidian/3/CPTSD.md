@@ -1,8 +1,7 @@
----
+﻿---
 aliases:
   - complex post-traumatic stress disorder
 ---
-
 First aid: [[rCPTSD Wiki Flashback First Aid]].
 
 Emergency:

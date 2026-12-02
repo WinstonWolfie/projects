@@ -1,4 +1,4 @@
----
+﻿---
 title: "Polynomial ring"
 source: "https://en.wikipedia.org/wiki/Polynomial_ring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), especially in the field of [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[polynomial ring]]
 
 Often, the term "polynomial ring" refers implicitly to the special case of a polynomial ring in one indeterminate over a field. The importance of such polynomial rings relies on the high number of properties that they have in common with the ring of the [integers](https://en.wikipedia.org/wiki/Integer#Algebraic_properties "Integer").

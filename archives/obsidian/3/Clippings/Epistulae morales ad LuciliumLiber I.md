@@ -1,4 +1,4 @@
----
+﻿---
 title: Epistulae morales ad Lucilium/Liber I
 source: https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 [Liber II](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_II "Epistulae morales ad Lucilium/Liber II")
 
 ## I. SENECA LUCILIO SUO SALUTEM

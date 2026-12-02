@@ -1,4 +1,4 @@
----
+﻿---
 title: "Postpartum psychosis"
 source: "https://en.wikipedia.org/wiki/Postpartum_psychosis"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 **Postpartum psychosis** (**PPP**), also known as **puerperal psychosis** or **peripartum psychosis**, involves the abrupt onset of [psychotic symptoms](https://en.wikipedia.org/wiki/Psychosis "Psychosis") shortly following [childbirth](https://en.wikipedia.org/wiki/Childbirth "Childbirth"), typically within two weeks of delivery.[^2] However, women are at risk for developing symptoms for several months after birth.[^3]
 
 Symptoms may include [delusions](https://en.wikipedia.org/wiki/Delusion "Delusion"), hallucinations, disorganized speech (e.g., incoherent speech), or abnormal motor behavior (e.g., [catatonia](https://en.wikipedia.org/wiki/Catatonia "Catatonia")).[^4] Other symptoms frequently associated with PPP include confusion, disorganized thought, severe difficulty sleeping, variations of mood disorders (including depression, agitation, [mania](https://en.wikipedia.org/wiki/Mania "Mania"), or a combination of the above), as well as cognitive features such as consciousness that comes and goes (waxing and waning) or disorientation.[^2] [^5] Given the variety of symptoms associated with PPP, a thorough consideration of other psychiatric and non-psychiatric (or organic) causes must be ruled out through a combination of diagnostic labwork and imaging, as well as clinical presentation.[^6]

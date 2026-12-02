@@ -1,4 +1,4 @@
----
+﻿---
 title: προαίρεσις — TERM
 source: https://readaurelius.org/term/prohairesis
 author:
@@ -9,7 +9,6 @@ description: prohairesis, moral choice, the faculty of choice
 tags:
   - clippings
 ---
-
 RU
 
 свободный выбор, моральная воля, способность выбирать

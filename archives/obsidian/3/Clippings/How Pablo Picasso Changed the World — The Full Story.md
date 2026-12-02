@@ -1,4 +1,4 @@
----
+﻿---
 title: How Pablo Picasso Changed the World — The Full Story
 source: https://www.youtube.com/watch?v=FflMbxmGqQI
 author:
@@ -13,7 +13,6 @@ tags:
 related:
   - "[[Picasso]]"
 ---
-
 ![](https://www.youtube.com/watch?v=FflMbxmGqQI)
 
 Pablo Picasso was a genius. He changed art forever. The famous Spanish painter, was the most creative and influential artist ever to live. He helped pioneer the Cubist art movement. And constantly evolved as an artist, exploring different styles, techniques, and mediums. Picasso spent most of his life in France, where he was a painter, sculptor, printmaker, ceramicist, theatre designer and poet. Picasso created several ground-breaking pieces of art that changed the world.

@@ -1,4 +1,4 @@
----
+﻿---
 title: The Dark Side of Mindfulness
 source: https://www.theatlantic.com/ideas/2026/09/meditation-willoughby-britton-downsides/688474/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - meditation
 ---
-
 ![a figure sits on a hill under a dark-green tree](https://cdn.theatlantic.com/thumbor/eahRXKtY79YGFxi9WsdMeIPmU5o=/1011x328:2604x1921/80x80/media/img/mt/2026/08/2026_07_09_what_if_meditation_was_bad_h/original.jpg)
 
 *This article was featured in the One Story to Read Today newsletter.* [*Sign up for it here.*](https://archive.ph/o/Ubl9c/https://www.theatlantic.com/newsletters/sign-up/one-story-to-read-today/)

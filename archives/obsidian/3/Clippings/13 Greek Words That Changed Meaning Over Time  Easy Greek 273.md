@@ -1,4 +1,4 @@
----
+﻿---
 title: 13 Greek Words That Changed Meaning Over Time | Easy Greek 273
 source: https://www.youtube.com/watch?v=ovGpK4dvrXI
 author:
@@ -12,7 +12,6 @@ tags:
   - review
   - grc
 ---
-
 ![](https://www.youtube.com/watch?v=ovGpK4dvrXI)
 
 BECOME A MEMBER OF EASY GREEK: https://bit.ly/EG273\_Members

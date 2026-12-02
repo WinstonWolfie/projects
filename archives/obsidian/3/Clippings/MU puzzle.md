@@ -1,4 +1,4 @@
----
+﻿---
 title: MU puzzle
 source: https://en.wikipedia.org/wiki/MU_puzzle
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 The **MU puzzle** is a puzzle stated by [[Douglas Hofstadter]] and found in *[[Gödel, Escher, Bach]]* involving a simple formal system called "MIU". Hofstadter's motivation is to contrast reasoning within a formal system (i.e., deriving theorems) against reasoning about the formal system itself. MIU is an example of a [Post canonical system](https://en.wikipedia.org/wiki/Post_canonical_system "Post canonical system") and can be reformulated as a [string rewriting system](https://en.wikipedia.org/wiki/String_rewriting_system "String rewriting system").
 
 ## The puzzle

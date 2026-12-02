@@ -1,4 +1,4 @@
----
+﻿---
 title: "Cayley table"
 source: "https://planetmath.org/cayleytable"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 A *[Cayley table](http://planetmath.org/cayleytable)* for a group is essentially the “multiplication table” of the group.<sup>1</sup> The columns and rows of the table (or matrix) are labeled with the elements of the group, and the cells represent the result of applying the group operation to the row-th and column-th elements.
 
 Formally, let G $G$ be our group, with operation ∘ $∘$ the group operation. Let C $C$ be the Cayley table for the group, with C(i,j) $C⁢(i,j)$ denoting the element at row i $i$ and column j $j$. Then

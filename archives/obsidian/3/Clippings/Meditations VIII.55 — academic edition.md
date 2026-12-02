@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations VIII.55 — academic edition"
 source: "https://readaurelius.org/passage/8/55"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[vice only hurts the wrongdoer]]
 
 Related

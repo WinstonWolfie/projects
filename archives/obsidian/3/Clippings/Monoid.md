@@ -1,4 +1,4 @@
----
+﻿---
 title: "Monoid"
 source: "https://en.wikipedia.org/wiki/Monoid"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Magma_to_group2.svg/250px-Magma_to_group2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Algebraic structures between magmas and groups. For example, monoids are semigroups with identity.

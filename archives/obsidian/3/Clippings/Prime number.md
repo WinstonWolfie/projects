@@ -1,4 +1,4 @@
----
+﻿---
 title: "Prime number"
 source: "https://en.wikipedia.org/wiki/Prime_number"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![Groups of two to twelve dots, showing that the composite numbers of dots (4, 6, 8, 9, 10, and 12) can be arranged into rectangles but prime numbers cannot](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Primes-vs-composites.svg/250px-Primes-vs-composites.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Composite numbers can be arranged into rectangles but prime numbers cannot.

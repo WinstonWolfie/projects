@@ -1,4 +1,4 @@
----
+﻿---
 title: "Integral domain"
 source: "https://en.wikipedia.org/wiki/Integral_domain"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[integral domain]] Integral domains are generalizations of the [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") of [integers](https://en.wikipedia.org/wiki/Integer "Integer") and provide a setting that is useful for studying [divisibility](https://en.wikipedia.org/wiki/Divisibility_(ring_theory) "Divisibility (ring theory)").
 
 "Integral domain" is defined almost universally as above, but there is some variation. This article follows the convention that rings have a [multiplicative identity](https://en.wikipedia.org/wiki/Multiplicative_identity "Multiplicative identity"), generally denoted 1, but some authors do not follow this, by not requiring integral domains to have a multiplicative identity.[^4] [^5] Noncommutative integral domains are sometimes admitted.[^6] This article, however, follows the much more usual convention of reserving the term "integral domain" for the commutative case and using " [domain](https://en.wikipedia.org/wiki/Domain_(ring_theory) "Domain (ring theory)") " for the general case including noncommutative rings.

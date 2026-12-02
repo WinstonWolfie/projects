@@ -1,4 +1,4 @@
----
+﻿---
 title: "What is your favorite quote from Marcus Aurelius or Seneca and why?"
 source: "https://www.reddit.com/r/Stoicism/comments/17xpg07/what_is_your_favorite_quote_from_marcus_aurelius/"
 author:
@@ -9,7 +9,6 @@ description: "What teachings/ quotes do you love most from Marcus Aurelius or Se
 tags:
   - "clippings"
 ---
-
 What teachings/ quotes do you love most from Marcus Aurelius or Seneca & how has it gotten you through everyday life or hardships?
 
 What has it taught you?

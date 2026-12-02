@@ -1,4 +1,4 @@
----
+﻿---
 title: 28 Popular & Effective Grounding Techniques
 source: https://www.joondalupcounselling.com.au/joondalup-counselling-blog/2016/2/11/28-popular-effective-grounding-techniques
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - CPTSD
 ---
-
 A grounding technique is simply a type of tool within the cognitive behavioural therapy framework used to help an individual learn to ‘ground’ him or herself and in doing so to be better able to keep themselves in the present.
 
 There are a variety of conditions which may result in a person feeling such [extreme levels of anxiety](https://www.joondalupcounselling.com.au/anxiety-counselling) that causes the person to feel numb, as if the individual is in a dream, or feeling that they have lost touch with the present environment.

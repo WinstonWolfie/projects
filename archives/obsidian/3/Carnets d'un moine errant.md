@@ -1,4 +1,4 @@
----
+﻿---
 aliases: Notebooks of a Wandering Monk
 translated-book-file: "[[Notebooks of a Wandering Monk.epub]]"
 author:
@@ -14,7 +14,6 @@ tags:
   - memoir
   - review
 ---
-
 This book may not be a page-turner like [[Cave in the Snow - A Western Woman's Quest For Enlightenment|Cave in the Snow]], since there are too many spersed details and not that many long stories; but they are quite similar, both westerners turned to [[Tibetan Buddhism]] and learnt under Tibetan gurus to become advanced meditators. Both never married nor had kids.
 
 A similar, easier-to-read book is [[Le Moine et le Philosophe]], which has more coherent stories.

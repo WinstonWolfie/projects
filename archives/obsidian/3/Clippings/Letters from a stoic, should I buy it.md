@@ -1,4 +1,4 @@
----
+﻿---
 title: "Letters from a stoic, should I buy it?"
 source: "https://www.reddit.com/r/Stoicism/comments/56ooxi/letters_from_a_stoic_should_i_buy_it/"
 author:
@@ -9,7 +9,6 @@ description: "I have found meditations by Marcus Aurelius to be very helpful and
 tags:
   - "clippings"
 ---
-
 I have found meditations by Marcus Aurelius to be very helpful and eye opening but outside that I haven't read much of the classics. How have you found this book and what has it helped you with?
 
 ---

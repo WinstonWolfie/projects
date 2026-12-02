@@ -1,4 +1,4 @@
----
+﻿---
 title: Gen Z’s retreat from dating and sex | The Gray Area
 source: https://www.youtube.com/watch?v=jxRQKQEdWX0&t=2357s
 author:
@@ -10,7 +10,6 @@ description: Sean talks with writer Christine Emba about the strange and increas
 tags:
   - clippings
 ---
-
 ![](https://www.youtube.com/watch?v=jxRQKQEdWX0)
 
 Sean talks with writer Christine Emba about the strange and increasingly anti-social world young people are inheriting online. They discuss the rise of “looksmaxxing,” the manosphere, Gen Z’s retreat from dating and sex, and how the internet has transformed what might have been normal insecurities into a permanent state of anxiety and self-optimization. Along the way, they explore loneliness, intimacy, masculinity, social media, and what happens to a society when human connection starts to feel unbearable.

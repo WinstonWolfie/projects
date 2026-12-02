@@ -1,4 +1,4 @@
----
+﻿---
 gutenberg: "[Long translation](https://www.gutenberg.org/cache/epub/6920/pg6920-images.html)"
 book-file:
   - "[[Meditations - The Annotated Edition (Waterfield).epub]]"
@@ -16,7 +16,6 @@ created: 2026-08-11
 tags:
   - stoicism
 ---
-
 One of the most life-changing books for me. Known as *Τὰ εἰς ἑαυτόν* in Koine Greek. Written by Marcus Aurelius as his journal, in the last ten years of his life, during a military campaign. It's unlikely Marcus ever intended the writings to be published, yet millennia later, it continues to inspire. Throughout history, it's a principal source for studying [[Stoicism]].
 
 An excellent learning source: https://readaurelius.org/ see clipped notes in [[Stoicism.base#readaurelius.org]].

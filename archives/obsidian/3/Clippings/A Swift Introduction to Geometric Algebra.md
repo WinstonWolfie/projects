@@ -1,4 +1,4 @@
----
+﻿---
 title: A Swift Introduction to Geometric Algebra
 source: https://www.youtube.com/watch?v=60z_hpEAtD8
 author:
@@ -11,7 +11,6 @@ tags:
   - geometric-algebra
   - linear-algebra
 ---
-
 ![](https://www.youtube.com/watch?v=60z_hpEAtD8)
 
 This video is an introduction to geometric algebra, a severely underrated mathematical language that can be used to describe almost all of physics. This video was made as a presentation for my lab that I work in. While I had the people there foremost in my mind when making this, I realized that this might be useful to the general public, so I also tried to make this useful to others as well.

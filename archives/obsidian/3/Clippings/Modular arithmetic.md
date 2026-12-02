@@ -1,4 +1,4 @@
----
+﻿---
 title: Modular arithmetic
 source: https://en.wikipedia.org/wiki/Modular_arithmetic
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - modular-arithmetic
 ---
-
 ![Left: Analog clock reading 9 o'clock. Right: After four hours have passed, the clock now reads 1 o'clock.](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Clock_group.svg/330px-Clock_group.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Time-keeping on this clock uses arithmetic modulo 12. Adding 4 hours to 9 o'clock gives 1 o'clock, since 13 is congruent to 1 modulo 12.

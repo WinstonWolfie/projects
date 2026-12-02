@@ -1,8 +1,7 @@
----
+﻿---
 wikipedia: https://en.wikipedia.org/wiki/Roy_Meadow
 created: 2026-09-18
 ---
-
 known for wrongful convictions of mothers for murdering their babies
 
 In 1977, in The Lancet medical journal, Meadow proposed the existence of a disorder that he called [[Munchausen syndrome by proxy]] or MSbP.

@@ -1,4 +1,4 @@
----
+﻿---
 title: πρόνοια — TERM
 source: https://readaurelius.org/term/pronoia
 author:
@@ -9,7 +9,6 @@ description: providence, forethought
 tags:
   - clippings
 ---
-
 RU
 
 промысел, провидение, предусмотрение

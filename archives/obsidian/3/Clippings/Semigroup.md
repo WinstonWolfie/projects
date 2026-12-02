@@ -1,4 +1,4 @@
----
+﻿---
 title: "Semigroup"
 source: "https://en.wikipedia.org/wiki/Semigroup"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In mathematics, a **semigroup** is an [algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure "Algebraic structure") consisting of a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") together with an [associative](https://en.wikipedia.org/wiki/Associative "Associative") internal [binary operation](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") on it. In [mathematical analysis](https://en.wikipedia.org/wiki/Mathematical_analysis "Mathematical analysis"), the term also appears in the theory of one-parameter operator semigroups: see [C0-semigroup](https://en.wikipedia.org/wiki/C0-semigroup "C0-semigroup").
 
 The binary operation of a semigroup is most often denoted multiplicatively: ${\displaystyle x\cdot y}$, or simply ${\displaystyle xy}$, denotes the result of applying the semigroup operation to the [ordered pair](https://en.wikipedia.org/wiki/Ordered_pair "Ordered pair") ${\displaystyle (x,y)}$. Associativity is formally expressed as that [[semigroup]]

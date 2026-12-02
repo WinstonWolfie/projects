@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations IV.3 — academic edition"
 source: "https://readaurelius.org/passage/4/3"
 author:
@@ -9,7 +9,6 @@ description: "Greek text, English translation, philological commentary and links
 tags:
   - "clippings"
 ---
-
 [[retreat into yourself; universe is change, life is opinion]]
 
 Related

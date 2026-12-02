@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 95 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_95
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 XCV. ON THE USEFULNESS OF BASIC PRINCIPLES
 
 <sup><b>1.</b></sup> You keep asking me to explain without postponement [^1] a topic which I once remarked should be put off until the proper time, and to inform you by letter whether this department of philosophy which the Greeks call *paraenetic*,[^2] and we Romans call the “preceptorial,” is enough to give us perfect wisdom. Now I know that you will take it in good part if I refuse to do so. But I accept your request all the more willingly, and refuse to let the common saying lose its point:

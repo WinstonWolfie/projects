@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - phantasia
   - φαντασία
@@ -12,7 +12,6 @@ description: impression, presentation
 tags:
   - clippings
 ---
-
 RU
 
 представление, впечатление

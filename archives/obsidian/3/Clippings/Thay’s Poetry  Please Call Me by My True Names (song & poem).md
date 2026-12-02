@@ -1,4 +1,4 @@
----
+﻿---
 title: Thay’s Poetry / Please Call Me by My True Names (song & poem)
 source: https://plumvillage.org/articles/please-call-me-by-my-true-names-song-poem
 author:
@@ -9,7 +9,6 @@ tags:
   - clippings
   - buddhism
 ---
-
 We invite you to listen to Thich Nhat Hanh (Thay) read one of his most famous poems. It reflects a deep insight into how we cannot separate ourselves from the world around us, even those who do harm. We also offer a recording of the song based on the poem.
 
 ##### (Poem) Please Call Me by My True Names 3:28

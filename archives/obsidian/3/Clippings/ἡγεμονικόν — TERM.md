@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - ruling part
 title: ἡγεμονικόν — TERM
@@ -11,7 +11,6 @@ description: ruling part, the soul's governing principle
 tags:
   - clippings
 ---
-
 RU
 
 правящее начало, руководящее начало души

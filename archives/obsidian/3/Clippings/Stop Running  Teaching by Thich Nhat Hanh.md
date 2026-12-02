@@ -1,4 +1,4 @@
----
+﻿---
 title: Stop Running | Teaching by Thich Nhat Hanh
 source: https://www.youtube.com/watch?v=Qch5ISD9Bxo
 author:
@@ -12,7 +12,6 @@ tags:
   - meditation
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=Qch5ISD9Bxo)
 
 This short film available on the FREE Plum Village App ➛ https://link.plumvillage.app/Pt4c is part of a new series of videos - Wake Up films - inspired by the spiritual teachings of Plum Village.

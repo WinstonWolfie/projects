@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chapter 5 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-5"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[men are disturbed not by things]]
 
 notes

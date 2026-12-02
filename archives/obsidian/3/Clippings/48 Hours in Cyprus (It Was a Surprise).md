@@ -1,4 +1,4 @@
----
+﻿---
 title: 48 Hours in Cyprus (It Was a Surprise)
 source: https://www.youtube.com/watch?v=QRNP5wWVba0
 author:
@@ -11,7 +11,6 @@ tags:
   - street-interview
   - el
 ---
-
 ![](https://www.youtube.com/watch?v=QRNP5wWVba0)
 
 Easy Greek 250: Dimitris and Marilena visited Cyprus for three days and two nights. This vlog is their experience with Nicosia, a moving meeting between Greek and Turkish Cypriots, and much more.

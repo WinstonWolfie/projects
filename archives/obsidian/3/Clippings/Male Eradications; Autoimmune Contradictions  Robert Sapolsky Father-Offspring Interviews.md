@@ -1,4 +1,4 @@
----
+﻿---
 title: "Male Eradications; Autoimmune Contradictions | Robert Sapolsky Father-Offspring Interviews"
 source: "https://www.youtube.com/watch?v=soNVChmW2QI&t=946s"
 author:
@@ -9,7 +9,6 @@ description: "Episode 123 of Father-Offspring Interviews. Topics in this episode
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=soNVChmW2QI)
 
 Episode 123 of Father-Offspring Interviews. Topics in this episode include the relationship between the immune system, stress, and glucocorticoids, and why men keep coming close to being wiped out.

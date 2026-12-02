@@ -1,4 +1,4 @@
----
+﻿---
 title: "Solitary Refinement: How 12 Years in a Cave Can Change the World | Jetsunma Tenzin Palmo Q&A"
 source: https://www.youtube.com/watch?v=tvHIZJ7psdE&t=1s
 author:
@@ -11,7 +11,6 @@ tags:
   - clippings
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=tvHIZJ7psdE)
 
 In this session, Ajahn Kovilo and Ajahn Nisabho interview Jetsunma Tenzin Palmo on the topics of Rigpa, training in seclusion and society, debate, female ordination, and much more.

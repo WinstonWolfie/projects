@@ -1,4 +1,4 @@
----
+﻿---
 title: "Zero ring"
 source: "https://en.wikipedia.org/wiki/Zero_ring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [ring theory](https://en.wikipedia.org/wiki/Ring_theory "Ring theory"), a branch of [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), the **zero ring** [^1] [^2] or **trivial ring** is the unique [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") (up to [isomorphism](https://en.wikipedia.org/wiki/Isomorphism "Isomorphism")) consisting of one element. (Less commonly, the term "zero ring" is used to refer to any [rng of square zero](https://en.wikipedia.org/wiki/Rng_(algebra)#Rng_of_square_zero "Rng (algebra)"), i.e., a [rng](https://en.wikipedia.org/wiki/Rng_(algebra) "Rng (algebra)") in which *xy* = 0 for all x and y. This article refers to the one-element ring.)
 
 In the [category of rings](https://en.wikipedia.org/wiki/Category_of_rings "Category of rings"), the zero ring is the [terminal object](https://en.wikipedia.org/wiki/Terminal_object "Terminal object"), whereas the ring of integers **Z** is the [initial object](https://en.wikipedia.org/wiki/Initial_object "Initial object").

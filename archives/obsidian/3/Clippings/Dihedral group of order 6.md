@@ -1,4 +1,4 @@
----
+﻿---
 title: "Dihedral group of order 6"
 source: "https://en.wikipedia.org/wiki/Dihedral_group_of_order_6"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), **D <sub>3</sub>** (sometimes alternatively denoted by **D <sub>6</sub>**) is the [dihedral group](https://en.wikipedia.org/wiki/Dihedral_group "Dihedral group") of [degree](https://en.wikipedia.org/wiki/Degree_\(permutation_group\) "Degree (permutation group)") 3 and [order](https://en.wikipedia.org/wiki/Order_of_a_group "Order of a group") 6. [[dihedral group of order 6]][^1]
 
 This page illustrates many group concepts using this group as example.

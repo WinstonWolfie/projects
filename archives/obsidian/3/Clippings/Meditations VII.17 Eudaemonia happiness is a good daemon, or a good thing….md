@@ -1,4 +1,4 @@
----
+﻿---
 title: 'Meditations VII.17: "Eudaemonia [happiness] is a good daemon, or a good thing…"'
 source: https://readaurelius.org/passage/7/17
 author:
@@ -9,7 +9,6 @@ description: Eudaemonia [happiness] is a good daemon, or a good thing. What then
 tags:
   - clippings
 ---
-
 Related
 
 TERM

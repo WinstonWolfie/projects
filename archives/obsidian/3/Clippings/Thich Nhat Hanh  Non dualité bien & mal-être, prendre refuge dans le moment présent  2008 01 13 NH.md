@@ -1,4 +1,4 @@
----
+﻿---
 title: "Thich Nhat Hanh : Non dualité bien & mal-être, prendre refuge dans le moment présent | 2008 01 13 NH"
 source: https://www.youtube.com/watch?v=bDf12ikDq40
 author:
@@ -16,7 +16,6 @@ sr-due: 2026-11-02
 sr-interval: 23
 sr-ease: 250
 ---
-
 ![](https://www.youtube.com/watch?v=bDf12ikDq40)
 
 Enseignement de Thay en français pendant la Retraite d'hiver 2008 :

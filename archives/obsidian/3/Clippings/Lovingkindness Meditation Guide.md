@@ -1,4 +1,4 @@
----
+﻿---
 title: Lovingkindness Meditation Guide
 source: https://jackkornfield.com/loving-kindness-meditation-2/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - meditation
 ---
-
 ![woman in teal dress sitting on rock](https://jackkornfield.com/wp-content/uploads/2026/03/fruymbdu9dw.jpg)
 
 ## What Is Loving Kindness Meditation?

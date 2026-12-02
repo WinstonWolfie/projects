@@ -1,8 +1,7 @@
----
+﻿---
 tags:
   - translator
 ---
-
 Notable works:
 
 - [[Meditations - The Annotated Edition (Waterfield).epub]]

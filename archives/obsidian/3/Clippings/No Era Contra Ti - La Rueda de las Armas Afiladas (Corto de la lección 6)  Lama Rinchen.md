@@ -1,4 +1,4 @@
----
+﻿---
 title: No Era Contra Ti - La Rueda de las Armas Afiladas (Corto de la lección 6) | Lama Rinchen
 source: https://www.youtube.com/watch?v=nPiATkn6mmg
 author:
@@ -11,7 +11,6 @@ tags:
   - es
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=nPiATkn6mmg)
 
 🧘‍♂️ ¿Y si gran parte de tu sufrimiento no fuera causado por los demás, sino por la forma en que interpretas lo que ocurre?

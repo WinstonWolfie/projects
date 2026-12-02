@@ -1,4 +1,4 @@
----
+﻿---
 title: "How to Prove: Bezout's Identity"
 source: "https://www.youtube.com/watch?v=CTfWgSREY_c"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "number-theory"
 ---
-
 ![](https://www.youtube.com/watch?v=CTfWgSREY_c)
 
 This video shows how to prove Bezout's Identity.

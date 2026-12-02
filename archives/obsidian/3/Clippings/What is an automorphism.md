@@ -1,4 +1,4 @@
----
+﻿---
 title: "What is an automorphism?"
 source: "https://www.reddit.com/r/learnmath/comments/1c1f6dx/what_is_an_automorphism/"
 author:
@@ -9,7 +9,6 @@ description: "I know it's a function from a group to itself, but that's confusin
 tags:
   - "clippings"
 ---
-
 I know it's a function from a group to itself, but that's confusing me. If you map N to -N by swapping the generators 1 and - 1 (is an automorphism always made by swapping generators around?), you still just have N no? Does an automorphism have to be a homomorphism or is it just from a group to its set?
 
 ---

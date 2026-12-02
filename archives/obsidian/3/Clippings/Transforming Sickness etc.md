@@ -1,4 +1,4 @@
----
+﻿---
 title: Transforming Sickness etc.
 source: https://www.lotsawahouse.org/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness
 author:
@@ -11,7 +11,6 @@ tags:
   - buddhism
   - meditation
 ---
-
 [English](https://www.lotsawahouse.org/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [Deutsch](https://www.lotsawahouse.org/de/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [Español](https://www.lotsawahouse.org/es/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [Français](https://www.lotsawahouse.org/fr/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [Português](https://www.lotsawahouse.org/pt/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [中文](https://www.lotsawahouse.org/zh/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness) | [བོད་ཡིག](https://www.lotsawahouse.org/bo/tibetan-masters/gyalse-thogme-zangpo/how-transform-sickness)
 
 ## How to Transform Sickness and Other Circumstances

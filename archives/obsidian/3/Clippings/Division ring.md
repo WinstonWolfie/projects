@@ -1,4 +1,4 @@
----
+﻿---
 title: "Division ring"
 source: "https://en.wikipedia.org/wiki/Division_ring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[division ring]]
 
 [Wedderburn's little theorem](https://en.wikipedia.org/wiki/Wedderburn's_little_theorem "Wedderburn's little theorem") asserts that all finite division rings are commutative and therefore [finite fields](https://en.wikipedia.org/wiki/Finite_field "Finite field").

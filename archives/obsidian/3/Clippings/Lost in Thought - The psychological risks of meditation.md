@@ -1,4 +1,4 @@
----
+﻿---
 title: "Lost in Thought: The psychological risks of meditation"
 source: https://harpers.org/archive/2021/04/lost-in-thought-psychological-risks-of-meditation/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - meditation
 ---
-
 On a cloudless afternoon in March 2017, Megan Vogt drove her truck toward a Delaware town between the coastal plain and the foothills of the Appalachians. She was on her way to a silent retreat at Dhamma Pubbananda, a meditation center specializing in a practice called vipassana, which its website describes as a “universal remedy for universal ills” that provides “total liberation from all defilements, all impurities, all suffering.” Those who attend Dhamma Pubbananda’s retreats pledge to observe strict rules (no reading, no dancing, no praying) and to stay for the whole ten days, as it is “both disadvantageous and inadvisable to leave... upon finding the discipline too difficult.” Megan knew that she’d have to forfeit her cell phone and observe a mandatory “noble silence,” so she called her mother one last time. “I love you, I love you, I love you,” she said. “I’ll talk to you in ten days.”
 
 On the first day of the retreat, Megan, a cheerful twenty-five-year-old with blue eyes and shoulder-length hair dyed a cardinal red, woke at four o’clock in the morning to the chiming of a bell. For a cumulative ten hours and forty-five minutes, she sat cross-legged on a rug, her spine erect, and tried to focus on her breath. During breaks, she walked among the beech trees and orange lilies on the center’s thirteen acres. That evening, everyone gathered in the meditation hall and an instructor inserted a videotape into an old VCR. On the screen was an elderly man with soft, hooded eyes, sitting cross-legged on the floor. Satya Narayan Goenka, a Burmese businessman turned guru, had taken up meditation in the Fifties, hoping to alleviate his chronic migraines, and was so happy with the results that he went on to establish a global network of more than one hundred vipassana centers. Goenka died in 2013, but students on his retreats still receive much of their instruction from grainy recordings of the master himself.

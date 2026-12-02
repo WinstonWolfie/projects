@@ -1,4 +1,4 @@
----
+﻿---
 title: "2020-05-04 Note-writing livestream"
 source: "https://www.youtube.com/watch?v=DGcs4tyey18&t=396s"
 author:
@@ -9,7 +9,6 @@ description: "As an experiment, I live-streamed a morning note-writing session o
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=DGcs4tyey18)
 
 As an experiment, I live-streamed a morning note-writing session on Twitch.

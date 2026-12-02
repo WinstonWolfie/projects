@@ -1,4 +1,4 @@
----
+﻿---
 title: "Binomial coefficient"
 source: "https://en.wikipedia.org/wiki/Binomial_coefficient"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![The first five rows of Pascal's triangle, arranged in a triangular formation. Values: (1, (1, 1), (1, 2, 1), (1, 3, 3, 1), (1, 4, 6, 4, 1), (1, 5, 10, 10, 5, 1))](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pascal%27s_triangle_5.svg/250px-Pascal%27s_triangle_5.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 [[binomial coefficient]], in which each entry is the sum of the two immediately above.

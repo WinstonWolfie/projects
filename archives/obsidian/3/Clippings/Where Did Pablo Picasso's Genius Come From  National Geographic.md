@@ -1,4 +1,4 @@
----
+﻿---
 title: Where Did Pablo Picasso's Genius Come From? | National Geographic
 source: https://www.youtube.com/watch?v=57lrZZt4Cc0
 author:
@@ -12,7 +12,6 @@ tags:
 related:
   - "[[Picasso]]"
 ---
-
 ![](https://www.youtube.com/watch?v=57lrZZt4Cc0)
 
 Pablo Picasso is considered one of the most influential artists of the 20th century, and his work continues to be studied for its meaning and celebrated for its creativity. Follow the path of Picasso’s life in this brief animated video.

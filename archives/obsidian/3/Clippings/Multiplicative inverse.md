@@ -1,4 +1,4 @@
----
+﻿---
 title: "Multiplicative inverse"
 source: "https://en.wikipedia.org/wiki/Multiplicative_inverse"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![Graph showing the diagrammatic representation of limits approaching infinity](https://en.wikipedia.org/wiki/File:Reciprocal_function.png)
 
 The reciprocal function, {\\displaystyle y={\\tfrac {1}{x}}.} For every non-zero x coordinate, the corresponding y coordinate on the graph represents its multiplicative inverse. The graph forms a rectangular hyperbola.

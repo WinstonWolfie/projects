@@ -1,4 +1,4 @@
----
+﻿---
 title: Inside Hong Kong’s cage homes
 source: https://www.youtube.com/watch?v=hLrFyjGZ9NU
 author:
@@ -12,7 +12,6 @@ tags:
   - urban-design
   - housing-crisis
 ---
-
 ![](https://www.youtube.com/watch?v=hLrFyjGZ9NU)
 
 When houses are the size of parking spaces.

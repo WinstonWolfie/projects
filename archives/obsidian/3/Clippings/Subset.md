@@ -1,4 +1,4 @@
----
+﻿---
 title: "Subset"
 source: "https://en.wikipedia.org/wiki/Subset"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![Set A is entirely within the larger set B.](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Venn_A_subset_B.svg/250px-Venn_A_subset_B.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Euler diagram showing A is a subset of B (denoted {\\displaystyle A\\subseteq B} ) and, conversely, is a superset of {\\displaystyle B\\supseteq A} )

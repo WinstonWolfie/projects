@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 113 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_113
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 CXIII. ON THE VITALITY OF THE SOUL AND ITS ATTRIBUTES
 
 <sup><b>1.</b></sup> You wish me to write to you my opinion concerning this question, which has been mooted by our school—whether justice, courage, foresight, and the other virtues, are living things.[^1] By such niceties as this, my beloved Lucilius, we have made people think that we sharpen our wits on useless objects, and waste our leisure time in discussions that will be unprofitable. I shall, however, do as you ask, and shall set forth the subject as viewed by our school. For myself, I confess to another belief: I hold that there are certain things which befit a wearer of white shoes and a Greek mantle.[^2] But what the beliefs are that have stirred the ancients, or those which the ancients have stirred up for discussion, I shall explain to you.

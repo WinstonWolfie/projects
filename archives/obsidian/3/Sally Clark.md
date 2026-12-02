@@ -1,9 +1,8 @@
----
+﻿---
 wikipedia: https://en.wikipedia.org/wiki/Sally_Clark
 created: 2026-09-18
 clipping: "[[Clippings/Sally Clark]]"
 ---
-
 The woman who was wrongly convicted of murdering her two sons. Key points:
 
 - Her first son died in Dec 1996 and the second died in Jan 1998; she was arrested a month later. The defence argued that the children had died of [[SIDS|sudden infant death syndrome]].

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Fermat's little theorem"
 source: "https://en.wikipedia.org/wiki/Fermat's_little_theorem"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[Fermat's little theorem]]
 
 Fermat's little theorem is the basis for the [Fermat primality test](https://en.wikipedia.org/wiki/Fermat_primality_test "Fermat primality test") and is one of the fundamental results of [elementary number theory](https://en.wikipedia.org/wiki/Elementary_number_theory "Elementary number theory"). The theorem is named after [Pierre de Fermat](https://en.wikipedia.org/wiki/Pierre_de_Fermat "Pierre de Fermat"), who stated it in 1640. It is called the "little theorem" to distinguish it from [Fermat's Last Theorem](https://en.wikipedia.org/wiki/Fermat's_Last_Theorem "Fermat's Last Theorem").[^3]

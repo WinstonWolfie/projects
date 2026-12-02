@@ -1,4 +1,4 @@
----
+﻿---
 title: Praemeditatio malorum — the anticipation of future ills
 source: https://readaurelius.org/exercise/praemeditatio
 author:
@@ -9,7 +9,6 @@ description: Praemeditatio malorum — the anticipation of future ills
 tags:
   - clippings
 ---
-
 Appears in **8**
 
 Related **0**

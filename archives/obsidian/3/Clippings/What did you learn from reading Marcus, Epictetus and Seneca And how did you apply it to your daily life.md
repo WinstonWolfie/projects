@@ -1,4 +1,4 @@
----
+﻿---
 title: What did you learn from reading Marcus, Epictetus and Seneca? And how did you apply it to your daily life?
 source: https://www.reddit.com/r/Stoicism/comments/1ffsdwh/what_did_you_learn_from_reading_marcus_epictetus/
 author:
@@ -9,7 +9,6 @@ tags:
   - clippings
   - stoicism
 ---
-
 I often feel like I miss important ideas when I read. Staying focused can be difficult and sometimes I realize I’ve gone through a paragraph reading every word without actually taking anything from it. I’m really interested to see what others have learned.
 
 From Marcus I find myself putting into practice “the best revenge is to not be like that.”

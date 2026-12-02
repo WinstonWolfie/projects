@@ -1,4 +1,4 @@
----
+﻿---
 title: "1 Week in Cambodia - the perfect itinerary"
 source: "https://www.emmasdaydream.com/blog/1-week-in-cambodia-itinerary"
 author:
@@ -10,7 +10,6 @@ tags:
   - "travel"
   - "southeast-asia"
 ---
-
 ![1 week in Cambodia](https://images.squarespace-cdn.com/content/v1/63815c61c135605dd766f8d2/c79855d2-9a60-48d8-a244-b0b4b0d506f0/IMG_7656.JPG?format=2500w)
 
 1 week in Cambodia

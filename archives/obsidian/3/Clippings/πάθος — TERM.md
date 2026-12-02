@@ -1,4 +1,4 @@
----
+﻿---
 title: "πάθος — TERM"
 source: "https://readaurelius.org/term/pathos"
 author:
@@ -9,7 +9,6 @@ description: "passion, the soul's pathological state"
 tags:
   - "clippings"
 ---
-
 RU
 
 страсть, болезненное состояние души

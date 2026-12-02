@@ -1,7 +1,6 @@
----
+﻿---
 backlink: "[[metta meditation]]"
 ---
-
 [[Thich Nhat Hanh|Thay]] in [[The Mindfulness Survival Kit - Five Essential Practices|The Mindfulness Survival Kit]] gives a detailed metta meditation practice description:
 
 > [!ob-epub|yellow] [[The Mindfulness Survival Kit - Five Essential Practices.epub#cfi=/6/30!/4/60/4[page_71]/2/1:5&end=/6/30!/4/70[page_73]/18/2/2/1:69|Part 1: A MINDFULNESS SURVIVAL KIT › 5. The Third Mindfulness Training: True Love]]

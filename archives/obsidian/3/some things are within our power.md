@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Ench. 1
 source: "[[Enchiridion of Epictetus]]"
@@ -11,7 +11,6 @@ sr-due: 2026-11-19
 sr-interval: 2
 sr-ease: 170
 ---
-
 Also see:
 
 - [[some things are up to us (Waterfield translation)]]

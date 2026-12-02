@@ -1,4 +1,4 @@
----
+﻿---
 title: Normal Subgroups and Quotient Groups (aka Factor Groups) - Abstract Algebra
 source: https://www.youtube.com/watch?v=vYKdh5oQ4Zw
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - abstract-algebra
 ---
-
 ![](https://www.youtube.com/watch?v=vYKdh5oQ4Zw)
 
 [[Normal subgroup]]s are a powerful tool for creating factor groups (also called [[quotient group]]s). In this video we introduce the concept of a [[coset]], talk about...

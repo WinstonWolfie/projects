@@ -1,4 +1,4 @@
----
+﻿---
 title: Tenzin Palmo
 source: https://en.wikipedia.org/wiki/Tenzin_Palmo
 author:
@@ -11,7 +11,6 @@ tags:
   - buddhist
   - nun
 ---
-
 **Jetsunma Tenzin Palmo** (born 1943) is a [bhikṣuṇī](https://en.wikipedia.org/wiki/Bhikkhuni "Bhikkhuni") in the [Drukpa Kagyu lineage](https://en.wikipedia.org/wiki/Drukpa_lineage "Drukpa lineage") of the [Kagyu](https://en.wikipedia.org/wiki/Kagyu "Kagyu") school of [Tibetan Buddhism](https://en.wikipedia.org/wiki/Tibetan_Buddhism "Tibetan Buddhism"). She is an author, teacher and founder of [Dongyu Gatsal Ling Nunnery](https://en.wikipedia.org/wiki/Dongyu_Gatsal_Ling_Nunnery "Dongyu Gatsal Ling Nunnery") in [Himachal Pradesh](https://en.wikipedia.org/wiki/Himachal_Pradesh "Himachal Pradesh"), [India](https://en.wikipedia.org/wiki/India "India"). She is best known for being one of the few Western [yoginis](https://en.wikipedia.org/wiki/Yogini "Yogini") trained in the East, having spent twelve years living in a remote cave in the Himalayas, three of those years in strict [meditation](https://en.wikipedia.org/wiki/Meditation "Meditation") [retreat](https://en.wikipedia.org/wiki/Retreat_(spiritual) "Retreat (spiritual)").
 
 [Vicki Mackenzie](https://en.wikipedia.org/wiki/Vicki_Mackenzie "Vicki Mackenzie"), who wrote *Cave in the Snow* about her, relates that what inspired the writing of the book was reading Tenzin Palmo's statement to a [Buddhist](https://en.wikipedia.org/wiki/Buddhist "Buddhist") magazine that "I have made a [vow](https://en.wikipedia.org/wiki/Vow "Vow") to attain [Enlightenment](https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism "Enlightenment in Buddhism") in the female form - no matter how many lifetimes it takes".[^1]

@@ -1,4 +1,4 @@
----
+﻿---
 title: "The 1950s Were Not Good"
 source: "https://www.youtube.com/watch?v=cYJYzzT02MA"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "nostalgia"
 ---
-
 ![](https://www.youtube.com/watch?v=cYJYzzT02MA)
 
 The past ain't what it used to be.

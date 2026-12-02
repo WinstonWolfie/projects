@@ -1,4 +1,4 @@
----
+﻿---
 title: Would You Live in This Toxic, Closed-Off City?
 source: https://www.youtube.com/watch?v=ks9E9XQp_2k
 author:
@@ -11,7 +11,6 @@ tags:
   - documentary
   - pollution
 ---
-
 ![](https://www.youtube.com/watch?v=ks9E9XQp_2k)
 
 Norilsk, Russia. Population 177,000. It's the northernmost city in the world — and the most toxic. Filmmaker Victoria Fiore spent two years trying to gain access to this closed-off city. After a dozen failed attempts at a visa, she was finally allowed to enter.

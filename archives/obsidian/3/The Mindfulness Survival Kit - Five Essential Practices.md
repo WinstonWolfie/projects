@@ -1,4 +1,4 @@
----
+﻿---
 book-file:
   - "[[The Mindfulness Survival Kit - Five Essential Practices.epub]]"
 z-lib: https://reader.z-library.sk/read/5054a4b84c7b389af9651d26e895005bac10f7768430a5e97dbaea04e41db017/book/yVOwJZqJv3/the-mindfulness-survival-kit-five-essential-practices.html/the-mindfulness-survival-kit-five-essential-practices.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=4bb5ff20776283d1e89967c7cc9249040208f42657fa77448794c8a626e04a59&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2F8MBG84V8wV&file_access_token=eyJleHAiOjE3ODg2NTQyNDIsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiNTA1NGE0Yjg0YzdiMzg5YWY5NjUxZDI2ZTg5NTAwNWJhYzEwZjc3Njg0MzBhNWU5N2RiYWVhMDRlNDFkYjAxNyIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.gDKZp72voN_TXaeDr94YgCK9tnQq3Tv8GQraiHpNfHc
@@ -10,7 +10,6 @@ tags:
   - mindfulness
   - ethics
 ---
-
 A rather short book containing two parts, first about [[mindfulness]], second about [[ethics]]. Like all Thay's book, it's very easy to read, not enigmatic at all; one can quickly scan it to find the practice they need.
 
 A summary of the five essential practices:

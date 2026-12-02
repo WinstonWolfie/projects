@@ -1,4 +1,4 @@
----
+﻿---
 title: Spaced Repetition for Efficient Learning
 source: https://gwern.net/spaced-repetition
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - spaced-repetition
 ---
-
 ![Conceptual graph comparing massed review and spaced repetition review effects on the probability of remembering a fact: massed works better initially, but the memory steadily decays away, while spaced repetition restores it regularly, locking it in place.](https://gwern.net/doc/psychology/spaced-repetition/2013-memotrainerrr.png)
 
 Conceptual graph comparing massed review and spaced repetition review effects on the probability of remembering a fact: massed works better initially, but the memory steadily decays away, while spaced repetition restores it regularly, locking it in place.

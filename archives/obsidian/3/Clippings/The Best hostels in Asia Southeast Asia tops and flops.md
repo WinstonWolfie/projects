@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Best hostels in Asia: Southeast Asia tops and flops"
 source: https://www.emmasdaydream.com/blog/the-best-hostels-in-asia
 author:
@@ -11,7 +11,6 @@ tags:
   - travel
   - southeast-asia
 ---
-
 ![Best Hostels in Asia](https://images.squarespace-cdn.com/content/v1/63815c61c135605dd766f8d2/37af1b70-0a6f-4976-8d33-067ab522944a/D77EB742-D8E3-4A9E-9242-C0F8E32BE40A.jpeg?format=2500w)
 
 Best Hostels in Asia

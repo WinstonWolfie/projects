@@ -1,4 +1,4 @@
----
+﻿---
 title: "Moral letters to Lucilius/Letter 7 - Wikisource, the free online library"
 source: "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 VII. ON CROWDS
 
 <sup><b>1.</b></sup> Do you ask me what you should regard as especially to be avoided? I say, crowds; for as yet you cannot trust yourself to them with safety. I shall admit my own weakness, at any rate; for I never bring back home the same character that I took abroad with me. Something of that which I have forced to be calm within me is disturbed; some of the foes that I have routed return again. Just as the sick man, who has been weak for a long time, is in such a condition that he cannot be taken out of the house without suffering a relapse, so we ourselves are affected when our souls are recovering from a lingering disease. <sup><b>2.</b></sup> To consort with the crowd is harmful; there is no person who does not make some vice attractive to us, or stamp it upon us, or taint us unconsciously therewith. Certainly, the greater the mob with which we mingle, the greater the danger.

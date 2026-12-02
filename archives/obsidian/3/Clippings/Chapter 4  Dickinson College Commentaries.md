@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chapter 4 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-4"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 4.1 [[if you are going to bathe]]
 
 notes

@@ -1,4 +1,4 @@
----
+﻿---
 title: Plaidoyer pour l'altruisme | Matthieu Ricard | TEDxParis
 source: https://www.youtube.com/watch?v=-BnSRVqKZ6g
 author:
@@ -11,7 +11,6 @@ tags:
   - clippings
   - fr
 ---
-
 ![](https://www.youtube.com/watch?v=-BnSRVqKZ6g)
 
 Filmé à TEDxParis le 28 novembre 2013 à la Gaîté Lyrique. Plus d'interventions sur http://tedxparis.com/

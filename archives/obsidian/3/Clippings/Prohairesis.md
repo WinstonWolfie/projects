@@ -1,4 +1,4 @@
----
+﻿---
 title: "Prohairesis"
 source: "https://en.wikipedia.org/wiki/Prohairesis"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 **Prohairesis** or **proairesis** ([Ancient Greek](https://en.wikipedia.org/wiki/Ancient_Greek_language "Ancient Greek language"): [προαίρεσις](https://en.wiktionary.org/wiki/προαίρεσις#Ancient_Greek "wikt:προαίρεσις"); variously translated as "moral character", "will", "volition", "choice", "intention", or "moral choice" [^1]) is a fundamental concept in the [Stoic](https://en.wikipedia.org/wiki/Stoicism "Stoicism") philosophy of [Epictetus](https://en.wikipedia.org/wiki/Epictetus "Epictetus"). It represents the choice involved in giving or withholding assent to impressions (*[phantasiai](https://en.wikipedia.org/wiki/Phantasiai "Phantasiai")*). The use of this Greek word was first introduced into philosophy by [Aristotle](https://en.wikipedia.org/wiki/Aristotle "Aristotle") in the *[Nicomachean Ethics](https://en.wikipedia.org/wiki/Nicomachean_Ethics "Nicomachean Ethics")*.[^2] To Epictetus, it is the faculty that distinguishes human beings from all other creatures. The concept of prohairesis plays a cardinal role in the *[Discourses](https://en.wikipedia.org/wiki/Discourses_of_Epictetus "Discourses of Epictetus")* and in the *[Manual](https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus "Enchiridion of Epictetus")*: the terms "prohairesis", "prohairetic", and "aprohairetic" appear some 168 times.[^3] [^4]
 
 ## Explanation by Epictetus

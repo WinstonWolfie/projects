@@ -1,4 +1,4 @@
----
+﻿---
 title: "r/CPTSD Wiki: Flashback First Aid"
 source: https://www.reddit.com/r/CPTSD/wiki/firstaidkit/
 author: "[[thewayofxen]]"
@@ -9,7 +9,6 @@ tags:
   - clippings
   - CPTSD
 ---
-
 You are safe. You are not in danger right now. You are fine. You are having a flashback and that is also fine. Take some deep breaths and start trying to come back to the present moment where you are safe. When you breathe, breathe out very slowly then pause before breathing in. Take however long you need. Everything will be all right. Come back to this moment. Use these guides:
 
 - [[28 Popular & Effective Grounding Techniques|Grounding techniques.]]

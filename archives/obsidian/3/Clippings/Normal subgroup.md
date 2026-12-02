@@ -1,4 +1,4 @@
----
+﻿---
 title: "Normal subgroup"
 source: "https://en.wikipedia.org/wiki/Normal_subgroup"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [abstract algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra"), [[normal subgroup]]
 
 Normal subgroups are important because they (and only they) can be used to construct [quotient groups](https://en.wikipedia.org/wiki/Quotient_group "Quotient group") of the given group. Furthermore, the normal subgroups of ${\displaystyle G}$ are precisely the [kernels](https://en.wikipedia.org/wiki/Kernel_of_a_homomorphism "Kernel of a homomorphism") of [group homomorphisms](https://en.wikipedia.org/wiki/Group_homomorphism "Group homomorphism") with [domain](https://en.wikipedia.org/wiki/Domain_of_a_function "Domain of a function") ${\displaystyle G,}$ which means that they can be used to internally classify those homomorphisms.

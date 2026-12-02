@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chapter 1 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-1"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[some things are within our power]]
 
 notes

@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations II.4 — academic edition
 source: https://readaurelius.org/passage/2/4
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[remember how long you have been putting off things]]
 
 Related

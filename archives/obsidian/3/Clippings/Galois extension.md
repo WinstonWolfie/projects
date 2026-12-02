@@ -1,4 +1,4 @@
----
+﻿---
 title: Galois extension
 source: https://en.wikipedia.org/wiki/Galois_extension
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - galois-theory
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[Galois extension]] The significance of being a Galois extension is that the extension has a [Galois group](https://en.wikipedia.org/wiki/Galois_group "Galois group") and obeys the [fundamental theorem of Galois theory](https://en.wikipedia.org/wiki/Fundamental_theorem_of_Galois_theory "Fundamental theorem of Galois theory").[^1]
 
 A result of [Emil Artin](https://en.wikipedia.org/wiki/Emil_Artin "Emil Artin") allows one to construct Galois extensions as follows: If *E* is a given field, and *G* is a finite group of automorphisms of *E* with fixed field *F*, then *E* / *F* is a Galois extension.[^3]

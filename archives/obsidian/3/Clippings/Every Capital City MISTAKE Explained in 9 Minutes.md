@@ -1,4 +1,4 @@
----
+﻿---
 title: Every Capital City MISTAKE Explained in 9 Minutes
 source: https://www.youtube.com/watch?v=ufQCdCLXVcI&t=154s
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - urban-design
 ---
-
 ![](https://www.youtube.com/watch?v=ufQCdCLXVcI)
 
 Have you ever wondered why some capital cities feel like they were built for statues rather than humans? In this video, as a real urban planner, I'm examining the disastrous planning mistakes behind major capital cities. These aren't just minor inconveniences; they are fundamental design failures - from Washington D.C.'s height limits causing a housing crisis to Beijing's ring roads creating endless gridlock - proving that even the world's most powerful cities can get urban planning terribly wrong..

@@ -1,4 +1,4 @@
----
+﻿---
 title: Three Russian Musicologists Debate Schubert and Bach.
 source: https://www.youtube.com/watch?v=UPeLLqcNyD4
 author:
@@ -12,7 +12,6 @@ tags:
 original-video:
   - https://www.youtube.com/watch?v=nUaUpFhmFM8
 ---
-
 ![](https://www.youtube.com/watch?v=UPeLLqcNyD4)
 
 Not my video. Go follow @muzikoded for more videos.

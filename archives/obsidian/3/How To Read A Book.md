@@ -1,10 +1,9 @@
----
+﻿---
 book-file: "[[How to Read a Book.epub]]"
 created: 2026-07-08
 tags:
   - humanist
 ---
-
 One of the first books I've read in college. The list at the end might be helpful if you wanna be a well-read humanist.
 
 In chapter 6, Adler analysed many great books:

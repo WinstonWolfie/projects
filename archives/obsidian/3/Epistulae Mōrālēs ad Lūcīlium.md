@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Epistulae Morales
   - Moral Letters
@@ -26,5 +26,4 @@ tags:
   - letter
   - stoicism
 ---
-
 *Epistulae* were written in the last two or three years of Seneca's life. Nero forced him to kill himself in 65 AD.

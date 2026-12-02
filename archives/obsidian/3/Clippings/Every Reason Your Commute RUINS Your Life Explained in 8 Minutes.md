@@ -1,4 +1,4 @@
----
+﻿---
 title: Every Reason Your Commute RUINS Your Life Explained in 8 Minutes
 source: https://www.youtube.com/watch?v=o7BktmYMWLw
 author:
@@ -11,7 +11,6 @@ tags:
   - urban-design
   - commuting
 ---
-
 ![](https://www.youtube.com/watch?v=o7BktmYMWLw)
 
 Have you ever sat in gridlock and felt like you were wasting your life? It’s not just a feeling—it’s a mathematical certainty. In this video, as a real urban planner, I’m explaining every scientific reason why your daily commute is systematically ruining your life. From the hidden financial drain that costs you millions in retirement to the physical damage of sitting in a "metal box" for hours, these are the brutal realities of car-dependent urban design. We’ll uncover how city planning decisions made decades ago are stealing your time, your health, and your happiness today.

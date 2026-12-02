@@ -1,4 +1,4 @@
----
+﻿---
 title: "Solvable group"
 source: "https://en.wikipedia.org/wiki/Solvable_group"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), more specifically in the field of [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a **solvable group** or **soluble group** is a [group](https://en.wikipedia.org/wiki/Group_(mathematics) "Group (mathematics)") that can be constructed from [abelian groups](https://en.wikipedia.org/wiki/Abelian_group "Abelian group") using [extensions](https://en.wikipedia.org/wiki/Group_extension "Group extension"). Equivalently, a solvable group is a group whose [derived series](https://en.wikipedia.org/wiki/Derived_series "Derived series") terminates in the [trivial subgroup](https://en.wikipedia.org/wiki/Trivial_subgroup "Trivial subgroup").
 
 ## Motivation

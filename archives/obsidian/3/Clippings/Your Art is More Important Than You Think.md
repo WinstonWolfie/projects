@@ -1,4 +1,4 @@
----
+﻿---
 title: "Your Art is More Important Than You Think"
 source: "https://www.youtube.com/watch?v=GLvx0EkiapA&t=242s"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "art"
 ---
-
 ![](https://www.youtube.com/watch?v=GLvx0EkiapA)
 
 An experimental essay/documentary investigating the relationship between artist and audience. To the 600 people that see this video, please enjoy.

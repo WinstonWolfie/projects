@@ -1,4 +1,4 @@
----
+﻿---
 title: "Degree of a field extension"
 source: "https://en.wikipedia.org/wiki/Degree_of_a_field_extension"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), more specifically [field theory](https://en.wikipedia.org/wiki/Field_theory_(mathematics) "Field theory (mathematics)"), the **degree of a field extension** is a rough measure of the "size" of the [field extension](https://en.wikipedia.org/wiki/Field_extension "Field extension"). The concept plays an important role in many parts of mathematics, including [algebra](https://en.wikipedia.org/wiki/Abstract_algebra "Abstract algebra") and [number theory](https://en.wikipedia.org/wiki/Number_theory "Number theory") —indeed in any area where [fields](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)") appear prominently.
 
 ## Definition and notation

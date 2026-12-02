@@ -1,4 +1,4 @@
----
+﻿---
 title: The Last True Hermit Was Alone for 27 Years
 source: https://www.theatlantic.com/video/index/610459/north-pond-hermit/
 author:
@@ -11,7 +11,6 @@ tags:
 related:
   - "[[The Last True Hermit Survived Alone for 27 Years]]"
 ---
-
 For decades, the residents of Maine’s Kennebec Valley believed that [the North Pond hermit](https://www.theatlantic.com/magazine/archive/2017/04/lessons-of-the-hermit/517770/) was a myth. According to local lore, a hermit had been living undetected in the woods since the 1980s; every so often, he would break into seasonal cabins to steal food and other resources. But no one could prove the hermit’s existence—if he was out there, he had taken great pains to guarantee his isolation.
 
 Then, in April 2013, a man was arrested in the deep woods of Maine. His name was Christopher Thomas Knight. According to societal records, he didn’t exist. For 27 years, he had camped out in the forest, surviving on meager supplies that he’d burglarized from houses in the area. He endured winter temperatures of 20 degrees below zero. Every morning, he watched the sun rise over the foggy valley that he called home. He hadn’t had a single conversation with another person for nearly three decades.

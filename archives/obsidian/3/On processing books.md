@@ -1,8 +1,7 @@
----
+﻿---
 published-url: https://opengarage.substack.com/p/on-processing-books
 created: 2026-08-12
 ---
-
 This is somewhat inspired by the classic reading guide [[How To Read A Book]].
 
 A book has two important factors, an author and a timeframe. Case in point, Adam Smith and *The Wealth of Nations*. But this applies to technical books as well, *Analysis* by Terence Tao reflects his personal taste in teaching analysis and the timeframe reflects early 21th century math textbooks. Going a hundred years back and books are bound to be different. So they both matters.

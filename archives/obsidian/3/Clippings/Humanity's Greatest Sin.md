@@ -1,4 +1,4 @@
----
+﻿---
 title: Humanity's Greatest Sin
 source: https://www.youtube.com/watch?v=DA9nVP479pw&t=842s
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - animal-cruelty
 ---
-
 ![](https://www.youtube.com/watch?v=DA9nVP479pw)
 
 Go to http://groundnews.com/solar for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.

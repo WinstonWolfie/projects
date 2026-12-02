@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Enchiridion
 gutenberg:
@@ -23,7 +23,6 @@ created: 2026-08-26
 tags:
   - stoicism
 ---
-
 A rather short book, but an excellent source for learning [[Stoicism]]. Unlike *[[Meditations]]*, which is a collection of personal notes not intended for publishing, this book is a collection of teachings by Epictetus, taken by his student [[Arrian]], so it's much more "public" than *Meditations*. Epictetus himself, like [[Socrates]], never wrote anything down, which may have made this book more readable.
 
 I personally find many aphorisms in this book mentally stimulating. They are potentially decent material worth [[meditation|meditating]] upon.

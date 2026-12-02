@@ -1,4 +1,4 @@
----
+﻿---
 title: "Cave in the Snow: A Western Woman's Quest for Enlightenment: The story of Tenzin Palmo | Documentary"
 source: https://www.youtube.com/watch?v=A-oOc_xQxgA
 author:
@@ -12,7 +12,6 @@ tags:
   - buddhism
   - review
 ---
-
 ![](https://www.youtube.com/watch?v=A-oOc_xQxgA)
 
 The story of Tenzin Palmo, an Englishwoman, the daughter of a fishmonger from London's East End, who spent 12 years alone in a cave 13,000 feet up in the Himalayas and became a world-renowned spiritual leader and champion of the right of women to achieve spiritual enlightenment.

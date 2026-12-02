@@ -1,4 +1,4 @@
----
+﻿---
 title: "Root of unity"
 source: "https://en.wikipedia.org/wiki/Root_of_unity"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/One5Root.svg/250px-One5Root.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 The 5th roots of unity (blue points) in the complex plane

@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditation Through Masturbation? Osho Destroys the Biggest Taboo
 source: https://www.youtube.com/watch?v=hO8coD5Zzkc
 author:
@@ -11,7 +11,6 @@ tags:
   - meditation
   - masturbation
 ---
-
 ![](https://www.youtube.com/watch?v=hO8coD5Zzkc)
 
 "If superconsciousness is possible through sex, then why is meditation not possible through masturbation? And certainly it is possible. People just have to look at things with new eyes."

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Field extension"
 source: "https://en.wikipedia.org/wiki/Field_extension"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), particularly in [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[field extension]][^1] [^2] [^3] For example, under the usual notions of [addition](https://en.wikipedia.org/wiki/Addition "Addition") and [multiplication](https://en.wikipedia.org/wiki/Multiplication "Multiplication"), the [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number") are an extension field of the [real numbers](https://en.wikipedia.org/wiki/Real_number "Real number"); the real numbers are a subfield of the complex numbers.
 
 Field extensions are fundamental in [algebraic number theory](https://en.wikipedia.org/wiki/Algebraic_number_theory "Algebraic number theory"), and in the study of [polynomial roots](https://en.wikipedia.org/wiki/Polynomial_roots "Polynomial roots") through [Galois theory](https://en.wikipedia.org/wiki/Galois_theory "Galois theory"), and are widely used in [algebraic geometry](https://en.wikipedia.org/wiki/Algebraic_geometry "Algebraic geometry").

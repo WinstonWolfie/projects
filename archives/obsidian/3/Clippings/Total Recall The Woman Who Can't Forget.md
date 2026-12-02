@@ -1,4 +1,4 @@
----
+﻿---
 title: "Total Recall: The Woman Who Can't Forget"
 source: https://www.wired.com/2009/03/ff-perfectmemory/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - memory
 ---
-
 [![](https://web.archive.org/web/20131208072327im_/https://www.wired.com/images/article/magazine/1704/ff_perfectmemory_f.jpg)](#)
 
 Researchers had never found a subject with a perfect memory — then along came Jill Price.*

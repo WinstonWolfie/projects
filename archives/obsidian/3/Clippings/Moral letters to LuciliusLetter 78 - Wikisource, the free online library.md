@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 78 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_78
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 LXXVIII. ON THE HEALING POWER OF THE MIND
 
 <sup><b>1.</b></sup> That you are frequently troubled by the snuffling of catarrh and by short attacks of fever which follow after long and chronic catarrhal seizures, I am sorry to hear; particularly because I have experienced this sort of illness myself, and scorned it in its early stages. For when I was still young, I could put up with hardships and show a bold front to illness. But I finally succumbed, and arrived at such a state that I could do nothing but snuffle, reduced as I was to the extremity of thinness.[^1] <sup><b>2.</b></sup> I often entertained the impulse of ending my life then and there; but the thought of my kind old father kept me back. For I reflected, not how bravely I had the power to die, but how little power he had to bear bravely the loss of me. And so I commanded myself to live. For sometimes it is an act of bravery even to live.

@@ -1,10 +1,9 @@
----
+﻿---
 wiktionary: https://en.wiktionary.org/wiki/congenital
 created: 2026-09-28
 tags:
   - en
 ---
-
 of a trait or a disease, present since birth
 
 - antonym: [acquired](https://en.wiktionary.org/wiki/acquired#English "acquired")

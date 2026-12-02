@@ -1,4 +1,4 @@
----
+﻿---
 title: Prosochē — attention to the present action
 source: https://readaurelius.org/exercise/prosokhe
 author:
@@ -9,7 +9,6 @@ description: Prosochē — attention to the present action
 tags:
   - clippings
 ---
-
 Appears in **44**
 
 Related **0**

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Looksmaxxers are accidentally solving this health epidemic"
 source: "https://www.youtube.com/watch?v=lz6FLIgzFps"
 author:
@@ -9,7 +9,6 @@ description: "Go to https://DrinkLMNT.com/WhatIveLearned to get a sampler pack w
 tags:
   - "clippings"
 ---
-
 ![](https://www.youtube.com/watch?v=lz6FLIgzFps)
 
 Go to https://DrinkLMNT.com/WhatIveLearned to get a sampler pack with any purchase!

@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations VII.26 — academic edition
 source: https://readaurelius.org/passage/7/26
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[when someone mistreats you, consider at once...]]
 
 Related

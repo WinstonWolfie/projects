@@ -1,4 +1,4 @@
----
+﻿---
 title: "Power of two"
 source: "https://en.wikipedia.org/wiki/Power_of_two"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Powers_of_two_cuboids.svg/250px-Powers_of_two_cuboids.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 [[power of two]]

@@ -1,4 +1,4 @@
----
+﻿---
 title: East Meets West Meets Clinical Psychology
 source: https://stoicismforhumans.substack.com/p/east-meets-west-meets-clinical-psychology
 author:
@@ -11,7 +11,6 @@ tags:
   - stoicism
   - buddhism
 ---
-
 ![](https://substackcdn.com/image/fetch/$s_!dTKu!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8403696f-b4fe-4756-b65a-6d828e99a9dd_2832x4240.jpeg)
 
 “Many religions, philosophies, and theories of clinical psychology share common elements. This comes as no surprise, since they seek to alleviate suffering, provide principles for everyday living, and guide people toward lives with less anguish.”

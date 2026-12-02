@@ -1,4 +1,4 @@
----
+﻿---
 title: Meditations XII.4 — academic edition
 source: https://readaurelius.org/passage/12/4
 author:
@@ -9,7 +9,6 @@ description: Greek text, English translation, philological commentary and links 
 tags:
   - clippings
 ---
-
 [[men love themselves most, yet care most about other's opinions]]
 
 Related

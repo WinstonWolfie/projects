@@ -1,4 +1,4 @@
----
+﻿---
 title: 'Meditations II.13: "Nothing is more wretched than a man who traverses…"'
 source: https://readaurelius.org/passage/2/13
 author:
@@ -9,7 +9,6 @@ description: Nothing is more wretched than a man who traverses everything in a r
 tags:
   - clippings
 ---
-
 [[serve the daimon within]]
 
 Related

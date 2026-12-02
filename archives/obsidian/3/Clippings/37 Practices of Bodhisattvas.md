@@ -1,4 +1,4 @@
----
+﻿---
 title: 37 Practices of Bodhisattvas
 source: https://www.lotsawahouse.org/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas
 author:
@@ -12,7 +12,6 @@ tags:
   - buddhism
   - meditation
 ---
-
 [English](https://www.lotsawahouse.org/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas) | [Español](https://www.lotsawahouse.org/es/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas) | [Français](https://www.lotsawahouse.org/fr/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas) | [Português](https://www.lotsawahouse.org/pt/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas) | [中文](https://www.lotsawahouse.org/zh/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas) | [བོད་ཡིག](https://www.lotsawahouse.org/bo/tibetan-masters/gyalse-thogme-zangpo/37-practices-all-bodhisattvas)
 
 ## The Thirty-Seven Practices of All the Bodhisattvas

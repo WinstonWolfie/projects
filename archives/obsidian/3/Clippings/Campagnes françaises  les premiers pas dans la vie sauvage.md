@@ -1,4 +1,4 @@
----
+﻿---
 title: "Campagnes françaises : les premiers pas dans la vie sauvage"
 source: https://www.youtube.com/watch?v=c7KTdTh7sLI
 author:
@@ -13,7 +13,6 @@ tags:
   - wild-animal
   - review
 ---
-
 ![](https://www.youtube.com/watch?v=c7KTdTh7sLI)
 
 La fin de l'hiver arrive. Dans les campagnes sauvages françaises, de nombreux bébés vont voir le jour. Pour protéger leurs portées, les différentes espèces animales ont recours à des moyens surprenants.

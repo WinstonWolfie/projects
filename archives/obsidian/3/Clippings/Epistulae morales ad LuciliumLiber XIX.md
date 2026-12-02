@@ -1,4 +1,4 @@
----
+﻿---
 title: "Epistulae morales ad Lucilium/Liber XIX"
 source: "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIX#CXV._SENECA_LUCILIO_SUO_SALUTEM"
 author:
@@ -8,7 +8,6 @@ description:
 tags:
   - "clippings"
 ---
-
 | [Liber XVII - XVIII](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XVII_-_XVIII "Epistulae morales ad Lucilium/Liber XVII - XVIII") | [Liber XX](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XX "Epistulae morales ad Lucilium/Liber XX") |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 |                                                                                                                                                          |                                                                                                                            |

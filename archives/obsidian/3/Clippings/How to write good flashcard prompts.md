@@ -1,4 +1,4 @@
----
+﻿---
 title: How to write good prompts
 source: https://andymatuschak.org/prompts/
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - spaced-repetition
 ---
-
 ![](https://andymatuschak.org/prompts/metamorphosis.jpg)
 
 Excerpt from M. C. Escher, *Metamorphosis III* (1968)

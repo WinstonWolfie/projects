@@ -1,7 +1,6 @@
----
+﻿---
 created: 2026-09-15
 ---
-
 This note is inspired by: [[No Era Contra Ti - La Rueda de las Armas Afiladas (Corto de la lección 6)  Lama Rinchen]].
 
 This idea of bad people being bad out of ignorance is central in [[Stoicism]] as well. For example, in [[the wrongdoer has done you no harm|Med. 7.22]], Marcus reminds us that when they err, you should think that [[all men and women are brothers and sisters|they are your kin]], they hurt you out of ignorance, it's not their goal to hurt you, soon both of you will be dead, and most importantly: they did not damage your rationality.

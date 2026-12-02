@@ -1,4 +1,4 @@
----
+﻿---
 title: Einsamkeit
 source: https://www.youtube.com/watch?v=DwqwRYe6fKA
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - loneliness
 ---
-
 ![](https://www.youtube.com/watch?v=DwqwRYe6fKA)
 
 Wir alle fühlen uns mal einsam – aber in den letzten Jahrzehnten ist dieses Gefühl für Millionen von Menschen zur Normalität geworden. Heute erklären wir was Einsamkeit ist, woher sie kommt und wie man damit umgehen kann.

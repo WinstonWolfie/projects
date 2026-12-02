@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Evolution of Absolutely Everything"
 source: "https://www.youtube.com/watch?v=xWfHyEyRXcU"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "evolution"
 ---
-
 ![](https://www.youtube.com/watch?v=xWfHyEyRXcU)
 
 Reality is chaos… | Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/curiousarchive

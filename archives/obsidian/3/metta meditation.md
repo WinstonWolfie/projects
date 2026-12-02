@@ -1,8 +1,7 @@
----
+﻿---
 aliases:
   - loving-kindness meditation
 ---
-
 Metta ([[loving-kindness]]) meditation is concisely summarised in [[Stoicism & Western Buddhism (Ussher)]]:
 
 > [!ob-epub|yellow] [[Stoicism & Western Buddhism - A Reflection on Two Philosophical Ways of Life.epub#cfi=/6/20!/4/92/1:111&end=/6/20!/4/96/1:155|Chapter Three: Cultivating Compassion]]

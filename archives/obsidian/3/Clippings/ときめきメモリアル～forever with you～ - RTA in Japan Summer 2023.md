@@ -1,4 +1,4 @@
----
+﻿---
 title: ときめきメモリアル～forever with you～ - RTA in Japan Summer 2023
 source: https://www.youtube.com/watch?v=Mcx4mynLSbc
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - ja
 ---
-
 ![](https://www.youtube.com/watch?v=Mcx4mynLSbc)
 
 2023/8/10～2023/8/15の間で行われた『RTA in Japan Summer 2023』のときめきメモリアル～forever with you～のRTAです。

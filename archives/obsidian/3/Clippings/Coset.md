@@ -1,4 +1,4 @@
----
+﻿---
 title: "Coset"
 source: "https://en.wikipedia.org/wiki/Coset"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Left_cosets_of_Z_2_in_Z_8.svg/250px-Left_cosets_of_Z_2_in_Z_8.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 G is the group {\\displaystyle \\mathbb {Z} /8\\mathbb {Z} }, the integers mod 8 under addition. The subgroup H contains only 0 and 4. There are four left cosets of: itself, 1 +, 2 +, and 3 + (written using additive notation since this is the additive group ). Together they partition the entire group into equal-size, non-overlapping sets. The index \[ \] is 4.

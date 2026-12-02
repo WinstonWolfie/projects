@@ -1,4 +1,4 @@
----
+﻿---
 title: "Subring"
 source: "https://en.wikipedia.org/wiki/Subring"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), a **subring** of a [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") R is a [subset](https://en.wikipedia.org/wiki/Subset "Subset") of R that is itself a ring when [binary operations](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") of addition and multiplication on *R* are restricted to the subset, and that shares the same [multiplicative identity](https://en.wikipedia.org/wiki/Multiplicative_identity "Multiplicative identity") as R.[^1]
 
 ## Definition

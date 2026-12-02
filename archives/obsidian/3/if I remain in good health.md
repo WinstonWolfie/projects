@@ -1,9 +1,8 @@
----
+﻿---
 created: 2026-09-03
 tags:
   - meditation
 ---
-
 It's not like one has to be healthy to practice [[meditation]]. Around July of 2026 I often fell sick, mainly with stomach issues. Being mindful helped me go through that calmly. It also reminded me I am simply mortal. However, the following practice is better for fostering [[compassion]]:
 
 > [!ob-epub|yellow] [[Notebooks of a Wandering Monk.epub#cfi=/6/140!/4/2/20/1:0&end=/6/140!/4/2/26/1:84|Epilogue]]

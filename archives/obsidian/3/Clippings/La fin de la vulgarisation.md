@@ -1,4 +1,4 @@
----
+﻿---
 title: La fin de la vulgarisation.
 source: https://www.youtube.com/watch?v=jYRU7BYKpaw&t=921s
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - artificial-intelligence
 ---
-
 ![](https://www.youtube.com/watch?v=jYRU7BYKpaw)
 
 Cette vidéo est 100% financée par vous ! Soutenez l'existence de ces vidéos sur Tipeee: https://fr.tipeee.com/dirtybiology

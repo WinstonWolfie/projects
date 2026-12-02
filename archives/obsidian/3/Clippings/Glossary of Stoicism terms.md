@@ -1,4 +1,4 @@
----
+﻿---
 title: Glossary of Stoicism terms
 source: https://en.wikipedia.org/wiki/Glossary_of_Stoicism_terms
 author:
@@ -10,7 +10,6 @@ tags:
   - clippings
   - stoicism
 ---
-
 Glossary of terms commonly found in [Stoic](https://en.wikipedia.org/wiki/Stoicism "Stoicism") philosophy.
 
 ## A

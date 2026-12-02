@@ -1,4 +1,4 @@
----
+﻿---
 title: "Meditations II.14: \"Though thou shouldst be going to live three thousand years…\""
 source: "https://readaurelius.org/passage/2/14"
 author:
@@ -9,7 +9,6 @@ description: "Though thou shouldst be going to live three thousand years, and as
 tags:
   - "clippings"
 ---
-
 Related
 
 TERM

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Zermelo–Fraenkel set theory"
 source: "https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory#Axioms"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![Ernst Zermelo (1871-1953)](https://en.wikipedia.org/wiki/File:Ernst_Zermelo.jpeg)
 
 Ernst Zermelo (1871–1953)

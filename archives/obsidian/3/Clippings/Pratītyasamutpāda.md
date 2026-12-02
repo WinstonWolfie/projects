@@ -1,4 +1,4 @@
----
+﻿---
 title: "Pratītyasamutpāda"
 source: "https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://en.wikipedia.org/wiki/File:Brick_inscribed_with_the_Sutra_on_Dependent_Origination_EAX.404.jpg)
 
 Brick inscribed with the Sutra on Dependent Origination. Found in Gopalpur, Gorakhpur District, Uttar Pradesh. Dated c. 500 CE, Gupta period. Ashmolean Museum

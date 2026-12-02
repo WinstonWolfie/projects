@@ -1,10 +1,9 @@
----
+﻿---
 created: 2026-09-08
 tags:
   - gender-inequality
   - tibetan-buddhism
 ---
-
 From [[Tenzin Palmo]]'s book [[Into the Heart of Life]], published in 2011:
 
 > [!ob-epub|yellow] [[Into the Heart of Life.epub#cfi=/6/30!/4/14/2/1:128&end=/6/30!/4/16/2/1:586|Questions]]

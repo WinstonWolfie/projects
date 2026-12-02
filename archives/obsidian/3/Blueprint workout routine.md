@@ -1,8 +1,7 @@
----
+﻿---
 source: https://app.routines.club/blogs/workouts/bryan-johnson-workout-routine
 created: 2026-09-06
 ---
-
 Strip the programme back and there are four components that carry nearly all the value:
 
 - **The [[Norwegian 4x4]], once a week.** 30 minutes. Best evidence-to-time ratio in the entire protocol.

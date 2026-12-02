@@ -1,4 +1,4 @@
----
+﻿---
 title: A 97-Year-Old Philosopher Faces His Own Death
 source: https://www.youtube.com/watch?v=qX6NztnPU-4&t=25s
 author:
@@ -13,7 +13,6 @@ related:
   - "[[A 97-Year-Old Philosopher Ponders Life and Death 'What Is the Point']]"
   - "[[Herbert Fingarette]]"
 ---
-
 ![](https://www.youtube.com/watch?v=qX6NztnPU-4)
 
 Herbert Fingarette once argued that there was no reason to fear death. At 97, his own mortality began to haunt him, and he had to rethink everything. Read more: https://www.theatlantic.com/video/index/604840/being-97/

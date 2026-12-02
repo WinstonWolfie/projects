@@ -1,4 +1,4 @@
----
+﻿---
 title: "Opinions on selected discourses by George Long?"
 source: "https://www.reddit.com/r/Stoicism/comments/nfc4cq/opinions_on_selected_discourses_by_george_long/"
 author:
@@ -9,7 +9,6 @@ description: "Just got a copy of discourses and selected writings translated by 
 tags:
   - "clippings"
 ---
-
 Just got a copy of discourses and selected writings translated by George Long and wondering what your opinions are on the translation? Does the translation have any advantages over others? I.e more accurate to the original text? I'm thinking of just buying a copy by Robin Hard for ease of understanding, but wondering if the effort is worth it reading through George Long's version.
 
 ---

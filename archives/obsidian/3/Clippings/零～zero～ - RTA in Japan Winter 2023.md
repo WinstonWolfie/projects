@@ -1,4 +1,4 @@
----
+﻿---
 title: "零～zero～ - RTA in Japan Winter 2023"
 source: "https://www.youtube.com/watch?v=HztCOcjKOug&t=851s"
 author:
@@ -10,7 +10,6 @@ tags:
   - "clippings"
   - "ja"
 ---
-
 ![](https://www.youtube.com/watch?v=HztCOcjKOug)
 
 2023/12/26～2023/12/31の間で行われた『RTA in Japan Winter 2023』の零～zero～のRTAです。

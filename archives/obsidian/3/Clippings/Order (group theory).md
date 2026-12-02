@@ -1,4 +1,4 @@
----
+﻿---
 title: "Order (group theory)"
 source: "https://en.wikipedia.org/wiki/Order_(group_theory)"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Powers_of_rotation%2C_shear%2C_and_their_compositions.svg/330px-Powers_of_rotation%2C_shear%2C_and_their_compositions.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Examples of transformations with different orders: 90° rotation with order 4, shearing with infinite order, and their compositions with order 3.

@@ -1,4 +1,4 @@
----
+﻿---
 title: Moral letters to Lucilius/Letter 70 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_70
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-
 LXX. ON THE PROPER TLME TO SLIP THE CABLE
 
 <sup><b>1.</b></sup> After a long space of time I have seen your beloved Pompeii.[^1] I was thus brought again face to face with the days of my youth. And it seemed to me that I could still do, nay, had only done a short time ago, all the things which I did there when a young man. <sup><b>2.</b></sup> We have sailed past life, Lucilius, as if we were on a voyage, and just as when at sea, to quote from our poet Vergil,

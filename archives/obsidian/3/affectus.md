@@ -1,6 +1,5 @@
----
+﻿---
 aliases:
   - adfectus
 ---
-
 emotion

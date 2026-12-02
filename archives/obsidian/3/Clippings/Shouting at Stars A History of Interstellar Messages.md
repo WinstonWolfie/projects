@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Shouting at Stars
 title: "Shouting at Stars: A History of Interstellar Messages"
@@ -17,7 +17,6 @@ sr-due: 2026-10-17
 sr-interval: 10
 sr-ease: 250
 ---
-
 ![](https://www.youtube.com/watch?v=uFI5WpK2sgg)
 
 Since the early 1970s, humanity has sent messages beyond the Solar System in the hopes of contacting another civilization. Some were physically attached to interstellar spacecraft, while others were beamed into space in the form of radio signals. This video provides a detailed chronology of almost all of these messages with a focus on their meaning and improbability of reception.

@@ -1,10 +1,9 @@
----
+﻿---
 published-url: https://opengarage.substack.com/p/a-productive-society-is-a-boring
 created: 2026-09-26
 tags:
   - essay
 ---
-
 Recently I read some passages from the book *[[Le Moine et le Philosophe|The Monk and the Philosopher]]*. [[Matthieu Ricard]] is the biology-PhD-turned-monk, his father is the philosopher. His father is analytical, his son tells stories. They are respectful to each other, but intellectually, it's not unfair to say they are at conflict. Something I can relate to.
 
 But perhaps it's unfair to say [[Buddhism]] is somehow at conflict with modern science. Buddhist philosophy is vast, but something strikes out is "the middle way". Don't be an ascetic, don't maximise your dopamine, just try to find the middle way, and stick to it. Practice in your entire life. The Dalai Lama apparently has no problem accepting modern cosmology.[^1]

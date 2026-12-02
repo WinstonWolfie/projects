@@ -1,4 +1,4 @@
----
+﻿---
 title: "σκοπός — TERM"
 source: "https://readaurelius.org/term/skopos"
 author:
@@ -9,7 +9,6 @@ description: "target, aim, mark"
 tags:
   - "clippings"
 ---
-
 RU
 
 цель, мишень, прицел

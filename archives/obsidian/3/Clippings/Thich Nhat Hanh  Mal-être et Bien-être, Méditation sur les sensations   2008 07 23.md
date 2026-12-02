@@ -1,4 +1,4 @@
----
+﻿---
 title: "Thich Nhat Hanh : Mal-être et Bien-être, Méditation sur les sensations  | 2008 07 23"
 source: https://www.youtube.com/watch?v=vxU-ti4LiQw
 author:
@@ -12,7 +12,6 @@ tags:
   - fr
   - buddhism
 ---
-
 ![](https://www.youtube.com/watch?v=vxU-ti4LiQw)
 
 Enseignement offert par Thay pendant la Retraite d'été 2008 du Village des Pruniers.

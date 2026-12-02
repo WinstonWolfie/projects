@@ -1,4 +1,4 @@
----
+﻿---
 title: "ἀγαθόν — TERM"
 source: "https://readaurelius.org/term/agathon"
 author:
@@ -9,7 +9,6 @@ description: "the good"
 tags:
   - "clippings"
 ---
-
 RU
 
 благо, добро

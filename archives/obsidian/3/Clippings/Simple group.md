@@ -1,4 +1,4 @@
----
+﻿---
 title: "Simple group"
 source: "https://en.wikipedia.org/wiki/Simple_group"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[simple group]] A group that is not simple can be broken into two smaller groups, namely a nontrivial normal subgroup and the corresponding [quotient group](https://en.wikipedia.org/wiki/Quotient_group "Quotient group"). This process can be repeated, and for [finite groups](https://en.wikipedia.org/wiki/Finite_group "Finite group") one eventually arrives at uniquely determined simple groups, by the [Jordan–Hölder theorem](https://en.wikipedia.org/wiki/Jordan%E2%80%93H%C3%B6lder_theorem "Jordan–Hölder theorem").
 
 The complete [classification of finite simple groups](https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups "Classification of finite simple groups"), completed in 2004, is a major milestone in the history of mathematics.

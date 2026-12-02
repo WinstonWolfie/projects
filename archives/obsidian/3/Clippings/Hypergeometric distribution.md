@@ -1,4 +1,4 @@
----
+﻿---
 title: "Hypergeometric distribution"
 source: "https://en.wikipedia.org/wiki/Hypergeometric_distribution"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[hypergeometric distribution]]
 
 ## Definitions

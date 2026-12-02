@@ -1,7 +1,6 @@
----
+﻿---
 mathLink: $\mathrm {GF} (2)$
 ---
-
 $\mathrm {GF} (2)$ (also denoted ${\displaystyle \mathbb {F} _{2}}$ or ${\displaystyle \mathbb {Z} /2\mathbb {Z} }$) is the [[finite field]] with two elements.
 
 $\mathrm {GF} (2)$ is the [[field]] with the smallest possible number of elements, and is unique if the [additive identity](https://en.wikipedia.org/wiki/Additive_identity "Additive identity") and the [multiplicative identity](https://en.wikipedia.org/wiki/Multiplicative_identity "Multiplicative identity") are denoted respectively 0 and 1, as usual.

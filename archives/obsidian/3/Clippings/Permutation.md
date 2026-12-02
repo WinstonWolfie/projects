@@ -1,4 +1,4 @@
----
+﻿---
 title: "Permutation"
 source: "https://en.wikipedia.org/wiki/Permutation"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[permutation]]
 
 ## History

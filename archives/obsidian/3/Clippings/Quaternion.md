@@ -1,4 +1,4 @@
----
+﻿---
 title: "Quaternion"
 source: "https://en.wikipedia.org/wiki/Quaternion"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 [[quaternion]]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cayley_Q8_multiplication_graph.svg/250px-Cayley_Q8_multiplication_graph.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)

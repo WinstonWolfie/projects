@@ -1,9 +1,8 @@
----
+﻿---
 created: 2026-09-09
 tags:
   - meditation
 ---
-
 A *gatha*, according to [[Thich Nhat Hanh]], is a simple quick [[meditation]] consists of four breaths and four verses. For example:
 
 > [!ob-epub|yellow] [[Happiness - Essential Mindfulness Practices.epub#cfi=/6/26!/4/8[h1]/10/1:0&end=/6/26!/4/8[h1]/10/2/2/14/1:32|DAILY PRACTICES › GATHAS › Practice]]

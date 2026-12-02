@@ -1,4 +1,4 @@
----
+﻿---
 aliases:
   - Med. 2.1
 source: "[[Meditations]]"
@@ -11,7 +11,6 @@ sr-due: 2026-12-08
 sr-interval: 39
 sr-ease: 230
 ---
-
 Also see:
 
 - [[Stoic morning meditation (Long translation)|Long translation]]

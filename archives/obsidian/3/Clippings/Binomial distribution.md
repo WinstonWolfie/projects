@@ -1,4 +1,4 @@
----
+﻿---
 title: "Binomial distribution"
 source: "https://en.wikipedia.org/wiki/Binomial_distribution"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Pascal%27s_triangle%3B_binomial_distribution.svg/330px-Pascal%27s_triangle%3B_binomial_distribution.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 Binomial distribution for p = 0.5 with n and k as in Pascal's triangle The probability that a ball in a Galton box with 8 layers ( = 8 ) ends up in the central bin ( = 4 ) is 70/256.

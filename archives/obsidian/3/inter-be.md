@@ -1,9 +1,8 @@
----
+﻿---
 created: 2026-09-09
 tags:
   - meditation
 ---
-
 The idea of *inter-be* comes from [[Thich Nhat Hanh]]. It's quite similar to ideas found in [[Stoicism]], namely everyone is brothers and sisters in the [[cosmopolis]].
 
 > [!ob-epub|yellow] [[Happiness - Essential Mindfulness Practices.epub#cfi=/6/54!/4/4[c19]/12/1:0&end=/6/54!/4/4[c19]/14/1:0|RELATIONSHIP & COMMUNITY PRACTICES › CREATING AND MAINTAINING A SANGHA › Practice]]

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Richter: The Enigma (Bruno Monsaingeon, 1998)"
 source: https://www.youtube.com/watch?v=ZNmb7It0G7c
 author:
@@ -13,7 +13,6 @@ tags:
   - music
   - review
 ---
-
 ![](https://www.youtube.com/watch?v=ZNmb7It0G7c)
 
 Richter: The Enigma

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Automorphism"
 source: "https://en.wikipedia.org/wiki/Automorphism"
 author:
@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Klein-automorphism.svg/500px-Klein-automorphism.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 An automorphism of the Klein four-group shown as a mapping between two Cayley graphs, a permutation in cycle notation, and a mapping between two Cayley tables.
