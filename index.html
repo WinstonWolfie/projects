@@ -74,8 +74,16 @@ layout: null
             .forEach((file) => {
               const fileItem = document.createElement("li");
               const fileLink = document.createElement("a");
-              const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
-              fileLink.href = `https://github.com/WinstonWolfie/projects/blob/main/${encodedPath}`;
+              if (file.name.toLowerCase().endsWith(".md")) {
+                const readerUrl = new URL("view.html", window.location.href);
+                readerUrl.searchParams.set("path", file.path);
+                fileLink.href = readerUrl.toString();
+                fileLink.target = "_blank";
+                fileLink.rel = "noopener noreferrer";
+              } else {
+                const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
+                fileLink.href = `https://github.com/WinstonWolfie/projects/blob/main/${encodedPath}`;
+              }
               fileLink.textContent = file.name;
               fileItem.append(fileLink);
               contents.append(fileItem);
