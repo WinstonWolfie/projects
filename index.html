@@ -9,6 +9,29 @@ layout: null
   <title>Projects</title>
 </head>
 <body>
+  {% assign project_files = site.pages | concat: site.static_files %}
+  {% assign folder_entries = "" %}
+  {% for file in project_files %}
+    {% assign path_parts = file.dir | split: "/" %}
+    {% assign current_folder = "" %}
+    {% for part in path_parts %}
+      {% if part != "" %}
+        {% assign current_folder = current_folder | append: part | append: "/" %}
+        {% assign folder_entries = folder_entries | append: current_folder | append: "|" %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% assign folders = folder_entries | split: "|" | uniq | sort %}
+
+  <h2>Folders</h2>
+  <ul>
+    {% for folder in folders %}
+      {% if folder != "" %}
+        {% assign encoded_folder = folder | uri_escape | replace: "%2F", "/" %}
+        <li><a href="https://github.com/WinstonWolfie/projects/tree/main/{{ encoded_folder }}">{{ folder }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
   {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
   {{ readme_content | markdownify }}
 </body>
