@@ -88,6 +88,16 @@
 
     const encodePath = (path) => path.split("/").map(encodeURIComponent).join("/");
 
+    const normalizeAnchor = (anchor) => {
+      if (!anchor || !anchor.startsWith("#")) return anchor;
+      const text = anchor.slice(1);
+      return "#" + text
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, "-")
+        .replace(/[^\w-]/g, "");
+    };
+
     const resolveWikiTarget = (target) => {
       const cleanedTarget = target.trim().replace(/\\/g, "/").replace(/^\/+/, "");
       if (!cleanedTarget) {
@@ -96,7 +106,7 @@
 
       // Extract anchor if present
       const anchorMatch = cleanedTarget.match(/#(.*)$/);
-      const anchor = anchorMatch ? anchorMatch[0] : "";
+      const anchor = anchorMatch ? normalizeAnchor("#" + anchorMatch[1]) : "";
       const targetWithoutAnchor = anchorMatch ? cleanedTarget.slice(0, anchorMatch.index) : cleanedTarget;
 
       const hasExtension = /\.md$/i.test(targetWithoutAnchor);
@@ -126,7 +136,7 @@
 
     const noteUrl = (path) => {
       const anchorMatch = path.match(/#(.*)$/);
-      const anchor = anchorMatch ? anchorMatch[0] : "";
+      const anchor = anchorMatch ? normalizeAnchor("#" + anchorMatch[1]) : "";
       const pathWithoutAnchor = anchorMatch ? path.slice(0, anchorMatch.index) : path;
       return `${projectBase}/${encodePath(pathWithoutAnchor.replace(/\.md$/i, ".html"))}${anchor}`;
     };
