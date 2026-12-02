@@ -15,7 +15,11 @@ layout: null
   {% assign project_files = site.pages | concat: site.static_files %}
   {% assign project_paths = "" %}
   {% for file in project_files %}
-    {% assign file_path = file.path | remove_first: "/" %}
+    {% assign file_path = file.path %}
+    {% assign first_character = file_path | slice: 0 %}
+    {% if first_character == "/" %}
+      {% assign file_path = file_path | remove_first: "/" %}
+    {% endif %}
     {% unless file_path contains "assets/css/" %}
       {% assign project_paths = project_paths | append: file_path | append: "|" %}
     {% endunless %}
