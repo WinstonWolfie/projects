@@ -99,6 +99,7 @@ layout: null
         throw new Error(`Could not load Markdown file (${fileResponse.status})`);
       }
       const markdown = await fileResponse.text();
+      const markdownBody = markdown.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, "");
       const directory = filePath.includes("/") ? filePath.slice(0, filePath.lastIndexOf("/")) : "";
       const unresolvedLinks = new Set();
 
@@ -150,7 +151,7 @@ layout: null
         return `[${label || target}](${linkUrl})`;
       });
 
-      const convertedMarkdown = markdown
+      const convertedMarkdown = markdownBody
         .split(/(```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`\n]*`)/g)
         .map((segment, index) => index % 2 === 0 ? convertWikiLinks(segment) : segment)
         .join("");
