@@ -9,7 +9,7 @@ layout: null
   <title>Projects</title>
 </head>
 <body>
-  {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
+  {% capture readme_content %}{% include_relative README.md %}{% endcapture %}
   {{ readme_content | markdownify }}
 
   {% assign project_files = site.pages | concat: site.static_files %}
