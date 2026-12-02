@@ -2,7 +2,7 @@
 date: 2026-11-22
 status: published
 episode: 1
-episode_url: https://youtu.be/PLzEvbJAlxI
+url: https://youtu.be/PLzEvbJAlxI
 ---
 Stories/talk points:
 

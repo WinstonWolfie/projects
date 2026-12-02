@@ -1,5 +1,5 @@
 {% assign note_name = page.path | split: "/" | last | remove: ".md" %}
-{% assign metadata_fields = "date,status,episode,episode_url,src,wp,doi,desc,aka" | split: "," %}
+{% assign metadata_fields = "date,status,episode,url,src,wp,doi,desc,aka" | split: "," %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -68,34 +68,29 @@
     </header>
     <dl class="metadata">
       {% for field in metadata_fields %}
-        {% assign value = page[field] %}
-        {% if value %}
-          <div>
-            <dt>
-              {% case field %}
-                {% when "date" %}Date
-                {% when "status" %}Status
-                {% when "episode" %}Episode
-                {% when "episode_url" %}URL
-                {% when "src" %}Source
-                {% when "wp" %}Wikipedia
-                {% when "doi" %}DOI
-                {% when "desc" %}Description
-                {% when "aka" %}Also known as
-              {% endcase %}
-            </dt>
-            <dd>
-              {% if field == "date" %}
-                {{ value | date: "%Y-%m-%d" }}
-              {% elsif field == "episode_url" or field == "src" or field == "wp" %}
-                <a href="{{ value | escape }}">{{ value | escape }}</a>
-              {% elsif field == "doi" %}
-                <a href="https://doi.org/{{ value | escape }}">{{ value | escape }}</a>
-              {% else %}
-                {{ value | escape }}
-              {% endif %}
-            </dd>
+        {% if field == "url" %}
+          <div id="frontmatter-url" hidden>
+            <dt>url</dt>
+            <dd id="frontmatter-url-value"></dd>
           </div>
+        {% else %}
+          {% assign value = page[field] %}
+          {% if value %}
+            <div>
+              <dt>{{ field | escape }}</dt>
+              <dd>
+                {% if field == "date" %}
+                  {{ value | date: "%Y-%m-%d" }}
+                {% elsif field == "src" or field == "wp" %}
+                  <a href="{{ value | escape }}">{{ value | escape }}</a>
+                {% elsif field == "doi" %}
+                  <a href="https://doi.org/{{ value | escape }}">{{ value | escape }}</a>
+                {% else %}
+                  {{ value | escape }}
+                {% endif %}
+              </dd>
+            </div>
+          {% endif %}
         {% endif %}
       {% endfor %}
     </dl>
@@ -158,6 +153,34 @@
     const noteUrl = (path) => `${projectBase}/${encodePath(path.replace(/\.md$/i, ".html"))}`;
     const rawUrl = (path) =>
       `https://raw.githubusercontent.com/WinstonWolfie/projects/main/${encodePath(path)}`;
+    const urlMetadataRow = document.getElementById("frontmatter-url");
+    const urlMetadataValue = document.getElementById("frontmatter-url-value");
+    fetch(rawUrl(currentPath))
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Could not load Markdown source: ${response.status}`);
+        }
+        return response.text();
+      })
+      .then((markdown) => {
+        const frontmatter = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
+        const urlField = frontmatter && frontmatter[1].match(/^url:\s*(.*?)\s*$/m);
+        if (!urlField || !urlField[1]) {
+          return;
+        }
+
+        const value = urlField[1].trim().replace(/^(['"])(.*)\1$/, "$2");
+        const link = document.createElement("a");
+        link.href = value;
+        link.textContent = value;
+        urlMetadataValue.append(link);
+        urlMetadataRow.hidden = false;
+      })
+      .catch((error) => {
+        urlMetadataValue.textContent = "Unable to load url metadata.";
+        urlMetadataRow.hidden = false;
+        console.error(error);
+      });
     const wikiLinkPattern = /(!?)\[\[([^\]]+)\]\]/g;
     for (const table of noteContent.querySelectorAll("table")) {
       const rows = Array.from(table.rows);
