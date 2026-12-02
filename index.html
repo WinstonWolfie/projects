@@ -23,6 +23,9 @@ layout: null
   {% endfor %}
   {% assign folders = folder_entries | split: "|" | uniq | sort %}
 
+  {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
+  {{ readme_content | markdownify }}
+
   <h2>Folders</h2>
   <ul>
     {% for folder in folders %}
@@ -32,7 +35,5 @@ layout: null
       {% endif %}
     {% endfor %}
   </ul>
-  {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
-  {{ readme_content | markdownify }}
 </body>
 </html>
