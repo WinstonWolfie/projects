@@ -9,6 +9,7 @@ description: "Exercise statement Prove Proposition 2.2.5. Proposition 2.2.5 (Add
 tags:
   - "clippings"
 ---
+{% raw %}
 ## Exercise statement
 
 Prove Proposition 2.2.5.
@@ -28,3 +29,4 @@ This is a simple induction exercise; it just tests your ability to write an indu
 We shall fix $b,c$ and induct on $a.$ For the base case, we want to show $(0+b)+c = 0 + (b+c).$ By definition of addition, $0+b = b,$ so $(0+b)+c = b+c.$ Again by definition of addition, $0 + (b+c) = b+c.$ Thus, $(0+b)+c = 0 + (b+c)$ as required.
 
 Now suppose inductively that $(a+b)+c = a + (b+c).$ We wish to show that $((a{{+}\!{+}})+b)+c = (a{{+}\!{+}}) + (b+c).$ By definition of addition, $((a{{+}\!{+}}) + b) + c = ((a + b){{+}\!{+}}) + c = ((a+b) + c){{+}\!{+}}.$ Similarly, $(a{{+}\!{+}}) + (b+c) = (a + (b+c)){{+}\!{+}};$ by the inductive hypothesis, this is $((a+b)+c){{+}\!{+}}.$ In other words, both $((a{{+}\!{+}}) + b)+c$ and $(a{{+}\!{+}}) + (b+c)$ are equal to $((a+b)+c){{+}\!{+}}.$ This closes the induction.
+{% endraw %}
