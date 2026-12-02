@@ -9,31 +9,50 @@ layout: null
   <title>Projects</title>
 </head>
 <body>
-  {% assign project_files = site.pages %}
-  {% assign folder_entries = "" %}
-  {% for file in project_files %}
-    {% assign path_parts = file.dir | split: "/" %}
-    {% assign current_folder = "" %}
-    {% for part in path_parts %}
-      {% if part != "" %}
-        {% assign current_folder = current_folder | append: part | append: "/" %}
-        {% assign folder_entries = folder_entries | append: current_folder | append: "|" %}
-      {% endif %}
-    {% endfor %}
-  {% endfor %}
-  {% assign folders = folder_entries | split: "|" | uniq | sort %}
-
   {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
   {{ readme_content | markdownify }}
 
   <h2>Folders</h2>
-  <ul>
-    {% for folder in folders %}
-      {% if folder != "" %}
-        {% assign encoded_folder = folder | uri_escape | replace: "%2F", "/" %}
-        <li><a href="https://github.com/WinstonWolfie/projects/tree/main/{{ encoded_folder }}">{{ folder }}</a></li>
-      {% endif %}
-    {% endfor %}
+  <ul id="project-folders">
+    <li id="folder-status">Loading folders...</li>
   </ul>
+  <script>
+    const folderList = document.getElementById("project-folders");
+    const folderStatus = document.getElementById("folder-status");
+
+    fetch("https://api.github.com/repos/WinstonWolfie/projects/git/trees/main?recursive=1", {
+      headers: { Accept: "application/vnd.github+json" }
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`GitHub API returned ${response.status}`);
+        }
+        return response.json();
+      })
+      .then((data) => {
+        if (!Array.isArray(data.tree)) {
+          throw new Error("GitHub API response did not contain a file tree");
+        }
+
+        const folders = data.tree
+          .filter((entry) => entry.type === "tree")
+          .map((entry) => entry.path)
+          .sort((a, b) => a.localeCompare(b));
+
+        folderList.replaceChildren();
+        for (const folder of folders) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          const encodedPath = folder.split("/").map(encodeURIComponent).join("/");
+          link.href = `https://github.com/WinstonWolfie/projects/tree/main/${encodedPath}`;
+          link.textContent = `${folder}/`;
+          item.append(link);
+          folderList.append(item);
+        }
+      })
+      .catch((error) => {
+        folderStatus.textContent = `Unable to load folders: ${error.message}`;
+      });
+  </script>
 </body>
 </html>
