@@ -12,100 +12,87 @@ layout: null
   {% capture readme_content %}{% include_relative readme.md %}{% endcapture %}
   {{ readme_content | markdownify }}
 
+  {% assign project_files = site.pages | concat: site.static_files %}
+  {% assign project_paths = "" %}
+  {% for file in project_files %}
+    {% assign file_path = file.path | remove_first: "/" %}
+    {% unless file_path contains "assets/css/" %}
+      {% assign project_paths = project_paths | append: file_path | append: "|" %}
+    {% endunless %}
+  {% endfor %}
+  {% assign project_paths = project_paths | split: "|" | uniq %}
+
   <h2>Folders</h2>
-  <ul id="project-folders">
-    <li id="folder-status">Loading folders and files...</li>
-  </ul>
+  <ul id="project-folders"></ul>
+  <script id="project-files" type="application/json">{{ project_paths | jsonify }}</script>
   <script>
     const folderList = document.getElementById("project-folders");
-    const folderStatus = document.getElementById("folder-status");
-
-    fetch("https://api.github.com/repos/WinstonWolfie/projects/git/trees/main?recursive=1", {
-      headers: { Accept: "application/vnd.github+json" }
-    })
-      .then((response) => {
-        if (!response.ok) {
-          throw new Error(`GitHub API returned ${response.status}`);
+    const projectFilePaths = JSON.parse(document.getElementById("project-files").textContent);
+    const root = { name: "", folders: new Map(), files: [] };
+    const ensureFolder = (parts) => {
+      let current = root;
+      for (const part of parts) {
+        if (!current.folders.has(part)) {
+          current.folders.set(part, {
+            name: part,
+            folders: new Map(),
+            files: []
+          });
         }
-        return response.json();
-      })
-      .then((data) => {
-        if (!Array.isArray(data.tree)) {
-          throw new Error("GitHub API response did not contain a file tree");
-        }
+        current = current.folders.get(part);
+      }
+      return current;
+    };
 
-        const root = { name: "", folders: new Map(), files: [] };
-        const ensureFolder = (parts) => {
-          let current = root;
-          for (const part of parts) {
-            if (!current.folders.has(part)) {
-              current.folders.set(part, {
-                name: part,
-                folders: new Map(),
-                files: []
-              });
-            }
-            current = current.folders.get(part);
+    for (const path of projectFilePaths) {
+      if (!path) {
+        continue;
+      }
+      const parts = path.split("/");
+      const name = parts.pop();
+      ensureFolder(parts).files.push({ name, path });
+    }
+
+    const renderFolder = (folder) => {
+      const item = document.createElement("li");
+      const details = document.createElement("details");
+      const summary = document.createElement("summary");
+      const contents = document.createElement("ul");
+
+      summary.textContent = `${folder.name}/`;
+      details.append(summary);
+
+      folder.files
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .forEach((file) => {
+          const fileItem = document.createElement("li");
+          const fileLink = document.createElement("a");
+          if (file.name.toLowerCase().endsWith(".md")) {
+            const htmlPath = file.path.replace(/\.md$/i, ".html");
+            fileLink.href = htmlPath.split("/").map(encodeURIComponent).join("/");
+            fileLink.target = "_blank";
+            fileLink.rel = "noopener noreferrer";
+          } else {
+            const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
+            fileLink.href = `https://github.com/WinstonWolfie/projects/blob/main/${encodedPath}`;
           }
-          return current;
-        };
+          fileLink.textContent = file.name;
+          fileItem.append(fileLink);
+          contents.append(fileItem);
+        });
 
-        for (const entry of data.tree) {
-          const parts = entry.path.split("/");
-          if (entry.type === "tree") {
-            ensureFolder(parts);
-          } else if (entry.type === "blob") {
-            const name = parts.pop();
-            ensureFolder(parts).files.push({ name, path: entry.path });
-          }
-        }
+      Array.from(folder.folders.values())
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .forEach((child) => contents.append(renderFolder(child)));
 
-        const renderFolder = (folder) => {
-          const item = document.createElement("li");
-          const details = document.createElement("details");
-          const summary = document.createElement("summary");
-          const contents = document.createElement("ul");
+      details.append(contents);
+      item.append(details);
+      return item;
+    };
 
-          summary.textContent = `${folder.name}/`;
-          details.append(summary);
-
-          folder.files
-            .sort((a, b) => a.name.localeCompare(b.name))
-            .forEach((file) => {
-              const fileItem = document.createElement("li");
-              const fileLink = document.createElement("a");
-              if (file.name.toLowerCase().endsWith(".md")) {
-                const readerUrl = new URL("view.html", window.location.href);
-                readerUrl.searchParams.set("path", file.path);
-                fileLink.href = readerUrl.toString();
-                fileLink.target = "_blank";
-                fileLink.rel = "noopener noreferrer";
-              } else {
-                const encodedPath = file.path.split("/").map(encodeURIComponent).join("/");
-                fileLink.href = `https://github.com/WinstonWolfie/projects/blob/main/${encodedPath}`;
-              }
-              fileLink.textContent = file.name;
-              fileItem.append(fileLink);
-              contents.append(fileItem);
-            });
-
-          Array.from(folder.folders.values())
-            .sort((a, b) => a.name.localeCompare(b.name))
-            .forEach((child) => contents.append(renderFolder(child)));
-
-          details.append(contents);
-          item.append(details);
-          return item;
-        };
-
-        folderList.replaceChildren();
-        Array.from(root.folders.values())
-          .sort((a, b) => a.name.localeCompare(b.name))
-          .forEach((folder) => folderList.append(renderFolder(folder)));
-      })
-      .catch((error) => {
-        folderStatus.textContent = `Unable to load project files: ${error.message}`;
-      });
+    Array.from(root.folders.values())
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .forEach((folder) => folderList.append(renderFolder(folder)));
   </script>
 </body>
 </html>
