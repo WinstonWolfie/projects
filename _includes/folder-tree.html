@@ -1,0 +1,72 @@
+{% assign all_files = site.pages | concat: site.static_files %}
+{% assign paths = "" %}
+{% for file in all_files %}
+  {% assign path = file.path | remove_first: "/" %}
+  {% unless path contains "assets/css/" %}
+    {% assign paths = paths | append: path | append: "|" %}
+  {% endunless %}
+{% endfor %}
+
+<h2 id="tree-title">Folders</h2>
+<ul id="tree"></ul>
+<script>
+  const siteBase = {{ site.baseurl | default: "" | jsonify }};
+  const filePaths = {{ paths | split: "|" | uniq | jsonify }}.filter(Boolean);
+  const encode = (path) => path.split("/").map(encodeURIComponent).join("/");
+  const root = { folders: new Map(), files: [] };
+
+  for (const path of filePaths) {
+    const parts = path.split("/");
+    let folder = root;
+    for (const part of parts.slice(0, -1)) {
+      if (!folder.folders.has(part)) {
+        folder.folders.set(part, { name: part, folders: new Map(), files: [] });
+      }
+      folder = folder.folders.get(part);
+    }
+    folder.files.push(path);
+  }
+
+  const byName = (a, b) => a.localeCompare(b);
+
+  const renderFolder = (folder, withFiles = true) => {
+    const list = document.createElement("ul");
+    for (const path of withFiles ? folder.files.sort(byName) : []) {
+      const link = document.createElement("a");
+      link.textContent = path.split("/").pop();
+      if (/\.md$/i.test(path)) {
+        link.href = `${siteBase}/${encode(path).replace(/\.md$/i, ".html")}`;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      } else {
+        link.href = `https://github.com/WinstonWolfie/projects/blob/main/${encode(path)}`;
+      }
+      list.appendChild(document.createElement("li")).append(link);
+    }
+    for (const child of [...folder.folders.values()].sort((a, b) => byName(a.name, b.name))) {
+      const details = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.textContent = `${child.name}/`;
+      details.append(summary, renderFolder(child));
+      list.appendChild(document.createElement("li")).append(details);
+    }
+    return list;
+  };
+
+  // The tree shows the folder named by the URL, so new folders need no extra files.
+  const parts = decodeURIComponent(location.pathname).slice(siteBase.length).split("/").filter(Boolean);
+  let current = root;
+  for (const part of parts) {
+    current = current && current.folders.get(part);
+  }
+
+  const title = document.getElementById("tree-title");
+  const tree = document.getElementById("tree");
+  if (!current) {
+    title.textContent = "Page not found";
+    tree.remove();
+  } else {
+    if (parts.length) title.textContent = parts.join("/");
+    tree.replaceWith(renderFolder(current, parts.length > 0));
+  }
+</script>

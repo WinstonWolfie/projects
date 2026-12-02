@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /404.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects</title>
+  <script>
+    // Markdown files are published as .html pages, so send raw .md URLs there.
+    if (/\.md$/i.test(location.pathname)) {
+      location.replace(location.pathname.replace(/\.md$/i, ".html") + location.search + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <a href="{{ site.baseurl }}/">Projects</a>
+  {% include folder-tree.html %}
+</body>
+</html>
