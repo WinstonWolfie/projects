@@ -62,7 +62,8 @@
     const noteContent = document.getElementById("note-content");
     const wikiWarning = document.getElementById("wiki-warning");
     const markdownPaths = JSON.parse(document.getElementById("markdown-paths").textContent).filter(Boolean);
-    const pathsByLowercase = new Map(markdownPaths.map((path) => [path.toLowerCase(), path]));
+    const normalizeTarget = (path) => path.toLowerCase().replace(/[‘’]/g, "'");
+    const pathsByLowercase = new Map(markdownPaths.map((path) => [normalizeTarget(path), path]));
     const currentPath = document.body.dataset.markdownPath;
     const currentDirectory = currentPath.includes("/")
       ? currentPath.slice(0, currentPath.lastIndexOf("/"))
@@ -82,16 +83,16 @@
       const candidates = hasExtension ? [cleanedTarget] : [`${cleanedTarget}.md`];
       for (const candidate of candidates) {
         const relativePath = currentDirectory ? `${currentDirectory}/${candidate}` : candidate;
-        const resolved = pathsByLowercase.get(relativePath.toLowerCase()) ||
-          pathsByLowercase.get(candidate.toLowerCase());
+        const resolved = pathsByLowercase.get(normalizeTarget(relativePath)) ||
+          pathsByLowercase.get(normalizeTarget(candidate));
         if (resolved) {
           return resolved;
         }
       }
 
-      const basename = cleanedTarget.split("/").pop().replace(/\.md$/i, "").toLowerCase();
+      const basename = normalizeTarget(cleanedTarget.split("/").pop().replace(/\.md$/i, ""));
       return markdownPaths.find((path) =>
-        path.split("/").pop().replace(/\.md$/i, "").toLowerCase() === basename
+        normalizeTarget(path.split("/").pop().replace(/\.md$/i, "")) === basename
       ) || null;
     };
 
