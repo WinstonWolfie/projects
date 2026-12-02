@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - BWV 1079
 composer: "[[Johann Sebastian Bach]]"

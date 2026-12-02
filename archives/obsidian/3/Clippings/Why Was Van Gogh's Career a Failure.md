@@ -1,4 +1,4 @@
-﻿---
+---
 title: Why Was Van Gogh's Career a Failure?
 source: https://www.youtube.com/watch?v=hHDwU_h5IyE
 author:
@@ -33,7 +33,6 @@ JK, Leloo Wolf, Oskari Liukku, pmck, Aradhya Khandelwal, dancingvulture, Ciaran 
 Further Reading:
 
 “The Letters of a Post-Impressionist” by Vincent Van Gogh - http://www.gutenberg.org/files/40393/40393-h/40393-h.htm
-
 “Van Gogh: A Self-Portrait” by W. H. Auden - https://www.forgottenbooks.com/download\_pdf/Van\_Gogh\_1000111933.pdf
 
 ## Transcript

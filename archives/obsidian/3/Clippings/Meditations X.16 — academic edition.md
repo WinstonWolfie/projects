@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations X.16 — academic edition"
 source: "https://readaurelius.org/passage/10/16"
 author:

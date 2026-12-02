@@ -1,4 +1,4 @@
-﻿---
+---
 title: An American-Muslim comedian on being typecast as a terrorist
 source: https://www.youtube.com/watch?v=QeBuWVkUL4A&list=PLoNZzFaplPoCNWxFmvwtSV59e6DgAdRQ5
 author:
@@ -23,9 +23,7 @@ Subscribe to our channel! http://goo.gl/0bsAjO
 Vox.com is a news website that helps you cut through the noise and understand what's really driving the events in the headlines. Check out http://www.vox.com to get up to speed on everything from Kurdistan to the Kim Kardashian app.
 
 Check out our full video catalog: http://goo.gl/IZONyE
-
 Follow Vox on Twitter: http://goo.gl/XFrZ5H
-
 Or on Facebook: http://goo.gl/U2g06o
 
 ## Transcript

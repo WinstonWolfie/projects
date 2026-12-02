@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations IX.38 — academic edition"
 source: "https://readaurelius.org/passage/9/38"
 author:

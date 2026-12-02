@@ -1,4 +1,4 @@
-﻿---
+---
 title: Gyalsé Tokmé Zangpo
 source: https://www.rigpawiki.org/index.php?title=Gyals%C3%A9_Tokm%C3%A9_Zangpo
 author:

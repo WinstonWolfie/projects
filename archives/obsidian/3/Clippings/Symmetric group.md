@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Symmetric group"
 source: "https://en.wikipedia.org/wiki/Symmetric_group"
 author:
@@ -44,7 +44,6 @@ The elements of the symmetric group on a set *X* are the [permutations](https://
 ### Multiplication
 
 The group operation in a symmetric group is function composition, denoted by the symbol ∘ or by simple juxtaposition. The composition *f* ∘ *g* of permutations f and g, pronounced "f of g", maps any element x of X to *f* (*g* (*x*)). Concretely, let (see [permutation](https://en.wikipedia.org/wiki/Permutation "Permutation") for an explanation of notation):
-
 $$
 {\displaystyle f=(1~3)(2)(4~5)={\begin{pmatrix}1&2&3&4&5\\3&2&1&5&4\end{pmatrix}},}
 $$
@@ -52,15 +51,12 @@ $$
 $$
 {\displaystyle g=(1~2~5)(3~4)={\begin{pmatrix}1&2&3&4&5\\2&5&4&3&1\end{pmatrix}}.}
 $$
-
  Applying f after g maps 1 first to 2 and then 2 to itself; 2 to 5 and then to 4; 3 to 4 and then to 5, and so on. So, composing f and g gives
-
 $$
 {\displaystyle fg=f\circ g=(1\ 2\ 4)(3\ 5)={\begin{pmatrix}1&2&3&4&5\\2&4&5&1&3\end{pmatrix}}.}
 $$
 
 A [cycle](https://en.wikipedia.org/wiki/Cyclic_permutation "Cyclic permutation") of length *L* = *k* · *m*, taken to the kth power, will decompose into k cycles of length m: For example, (*k* = 2, *m* = 3),
-
 $$
 {\displaystyle (1~2~3~4~5~6)^{2}=(1~3~5)(2~4~6).}
 $$
@@ -133,17 +129,13 @@ Note that the reverse on *n* elements and perfect shuffle on 2 *n* elements have
 ## Conjugacy classes
 
 The [conjugacy classes](https://en.wikipedia.org/wiki/Conjugacy_class "Conjugacy class") of S <sub><i>n</i></sub> correspond to the [cycle types](https://en.wikipedia.org/wiki/Permutation#Cycle_type "Permutation") of permutations; that is, two elements of S <sub><i>n</i></sub> are conjugate in S <sub><i>n</i></sub> [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") they consist of the same number of disjoint cycles of the same lengths. For instance, in S <sub>5</sub>, (1 2 3)(4 5) and (1 4 3)(2 5) are conjugate; (1 2 3)(4 5) and (1 2)(4 5) are not. A conjugating element of S <sub><i>n</i></sub> can be constructed in "two line notation" by placing the "cycle notations" of the two conjugate permutations on top of one another. Continuing the previous example,
-
 $$
 {\displaystyle k={\begin{pmatrix}1&2&3&4&5\\1&4&3&2&5\end{pmatrix}},}
 $$
-
  which can be written as the product of cycles as (2 4). This permutation then relates (1 2 3)(4 5) and (1 4 3)(2 5) via conjugation, that is,
-
 $$
 {\displaystyle (2~4)\circ (1~2~3)(4~5)\circ (2~4)=(1~4~3)(2~5).}
 $$
-
  It is clear that such a permutation is not unique.
 
 Conjugacy classes of S <sub><i>n</i></sub> correspond to [integer partitions](https://en.wikipedia.org/wiki/Integer_partition "Integer partition") of *n*: to the partition *μ* = (*μ* <sub>1</sub>, *μ* <sub>2</sub>,..., *μ* <sub><i>k</i></sub>) with ${\textstyle n=\sum _{i=1}^{k}\mu _{i}}$ and *μ* <sub>1</sub> ≥ *μ* <sub>2</sub> ≥... ≥ *μ* <sub><i>k</i></sub>, is associated the set *C* <sub><i>μ</i></sub> of permutations with cycles of lengths *μ* <sub>1</sub>, *μ* <sub>2</sub>,..., *μ* <sub><i>k</i></sub>. Then *C* <sub><i>μ</i></sub> is a conjugacy class of S <sub><i>n</i></sub>, whose elements are said to be of cycle-type ${\displaystyle \mu }.$

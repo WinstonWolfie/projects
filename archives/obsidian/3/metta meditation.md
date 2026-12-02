@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - loving-kindness meditation
 ---

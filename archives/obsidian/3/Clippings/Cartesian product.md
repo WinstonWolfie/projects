@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Cartesian product"
 source: "https://en.wikipedia.org/wiki/Cartesian_product"
 author:
@@ -14,11 +14,9 @@ tags:
 [[Cartesian product]]
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), specifically [set theory](https://en.wikipedia.org/wiki/Set_theory "Set theory"), the **Cartesian product** of two [sets](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") A and B, denoted *A* × *B*, is the set of all [ordered pairs](https://en.wikipedia.org/wiki/Ordered_pair "Ordered pair") (*a*, *b*) where a is an element of A and b is an element of B.[^1] In terms of [set-builder notation](https://en.wikipedia.org/wiki/Set-builder_notation "Set-builder notation"), that is
-
 $$
 {\displaystyle A\times B=\{(a,b)\mid a\in A\ {\mbox{ and }}\ b\in B\}.}
 $$
-
  [^2] [^3]
 
 A table can be created by taking the Cartesian product of a set of rows and a set of columns. If the Cartesian product *rows* × *columns* is taken, the cells of the table contain ordered pairs of the form (row value, column value).[^4]
@@ -30,7 +28,6 @@ The Cartesian product is named after [René Descartes](https://en.wikipedia.org/
 ## Set-theoretic definition
 
 A rigorous definition of the Cartesian product requires a domain to be specified in the [set-builder notation](https://en.wikipedia.org/wiki/Set-builder_notation "Set-builder notation"). In this case the domain would have to contain the Cartesian product itself. For defining the Cartesian product of the sets ${\displaystyle A}$ and ${\displaystyle B},$ with the typical [Kuratowski's definition](https://en.wikipedia.org/wiki/Ordered_pair#Kuratowski's_definition "Ordered pair") of a pair ${\displaystyle (a,b)}$ as ${\displaystyle \{\{a\},\{a,b\}\}},$ an appropriate domain is the set ${\displaystyle {\mathcal {P}}({\mathcal {P}}(A\cup B))}$ where ${\displaystyle {\mathcal {P}}}$ denotes the [power set](https://en.wikipedia.org/wiki/Power_set "Power set"). Then the Cartesian product of the sets ${\displaystyle A}$ and ${\displaystyle B}$ would be defined as [^6]
-
 $$
 {\displaystyle A\times B=\{x\in {\mathcal {P}}({\mathcal {P}}(A\cup B))\mid \exists a\in A\ \exists b\in B:x=(a,b)\}.}
 $$
@@ -68,11 +65,9 @@ A formal definition of the Cartesian product from [set-theoretical](https://en.w
 Let A, B, and C be sets.
 
 The Cartesian product *A* × *B* is not [commutative](https://en.wikipedia.org/wiki/Commutative "Commutative"),
-
 $$
 {\displaystyle A\times B\neq B\times A,}
 $$
-
  [^4] because the [ordered pairs](https://en.wikipedia.org/wiki/Ordered_pair "Ordered pair") are reversed unless at least one of the following conditions is satisfied:[^8]
 
 - A is equal to B, or
@@ -97,11 +92,9 @@ For example:
 *B* × *A* = ∅ × {1,2} = ∅
 
 Strictly speaking, the Cartesian product is not [associative](https://en.wikipedia.org/wiki/Associative "Associative") (unless one of the involved sets is empty).
-
 $$
 {\displaystyle (A\times B)\times C\neq A\times (B\times C)}
 $$
-
  If for example *A* = {1}, then (*A* × *A*) × *A* = {((1, 1), 1)} ≠ {(1, (1, 1))} = *A* × (*A* × *A*).
 
 ### Intersections, unions, and subsets
@@ -111,11 +104,8 @@ $$
 Example sets
 
 *A* = \[1,4\], *B* = \[2,5\], and
-
 *C* = \[4,7\], demonstrating
-
 ==*A* × (*B* ∩ *C*)== = (==*A* × *B*==) ∩ (==*A* × *C*==),
-
 *A* × (*B* ∪ *C*) = (==*A* × *B*==) ∪ (==*A* × *C*==), and
 
 *A* × (*B*  \\  *C*) = (==*A* × *B*==) \\ (==*A* × *C*==)
@@ -125,7 +115,6 @@ Example sets
 Example sets
 
 *A* = \[2,5\], *B* = \[3,7\], *C* = \[1,3\],
-
 *D* = \[2,4\], demonstrating
 
 ==(*A* ∩ *B*) × (*C* ∩ *D*)== = (==*A* × *C*==) ∩ (==*B* × *D*==).
@@ -135,31 +124,26 @@ Example sets
 ==(*A* ∪ *B*) × (*C* ∪ *D*)== ≠ (==*A* × *C*==) ∪ (==*B* × *D*==) can be seen from the same example.
 
 The Cartesian product satisfies the following property with respect to [intersections](https://en.wikipedia.org/wiki/Intersection_(set_theory) "Intersection (set theory)") (see middle picture).
-
 $$
 {\displaystyle (A\cap B)\times (C\cap D)=(A\times C)\cap (B\times D)}
 $$
 
 In most cases, the above statement is not true if we replace intersection with [union](https://en.wikipedia.org/wiki/Union_(set_theory) "Union (set theory)") (see rightmost picture).
-
 $$
 {\displaystyle (A\cup B)\times (C\cup D)\neq (A\times C)\cup (B\times D)}
 $$
 
 In fact, we have that:
-
 $$
 {\displaystyle (A\times C)\cup (B\times D)=[(A\smallsetminus B)\times C]\cup [(A\cap B)\times (C\cup D)]\cup [(B\smallsetminus A)\times D]}
 $$
 
 For the set difference, we also have the following identity:
-
 $$
 {\displaystyle (A\times C)\smallsetminus (B\times D)=[A\times (C\smallsetminus D)]\cup [(A\smallsetminus B)\times C]}
 $$
 
 Here are some rules demonstrating distributivity with other operators (see leftmost picture):[^8]
-
 $$
 {\displaystyle {\begin{aligned}A\times (B\cap C)&=(A\times B)\cap (A\times C),\\A\times (B\cup C)&=(A\times B)\cup (A\times C),\\A\times (B\smallsetminus C)&=(A\times B)\smallsetminus (A\times C),\end{aligned}}}
 $$
@@ -167,7 +151,6 @@ $$
 $$
 {\displaystyle (A\times B)^{\complement }=\left(A^{\complement }\times B^{\complement }\right)\cup \left(A^{\complement }\times B\right)\cup \left(A\times B^{\complement }\right)\!,}
 $$
-
  where ${\displaystyle A^{\complement }}$ denotes the [absolute complement](https://en.wikipedia.org/wiki/Complement_(set_theory)#Absolute_complement "Complement (set theory)") of A.
 
 Other properties related with [subsets](https://en.wikipedia.org/wiki/Subset "Subset") are:
@@ -179,7 +162,6 @@ $$
 $$
 {\displaystyle {\text{if both }}A,B\neq \emptyset {\text{, then }}A\times B\subseteq C\times D\!\iff \!A\subseteq C{\text{ and }}B\subseteq D.}
 $$
-
  [^9]
 
 ### Cardinality
@@ -207,13 +189,11 @@ The set *A* × *B* is [infinite](https://en.wikipedia.org/wiki/Infinite_set "Inf
 ### n-ary Cartesian product
 
 The Cartesian product can be generalized to the n **\-ary Cartesian product** over n sets *X* <sub>1</sub>,..., *X* <sub><i>n</i></sub> as the set
-
 $$
 {\displaystyle X_{1}\times \cdots \times X_{n}=\{(x_{1},\ldots ,x_{n})\mid x_{i}\in X_{i}{\text{ for every }}i\in \{1,\ldots ,n\}\}}
 $$
 
 of [n-tuples](https://en.wikipedia.org/wiki/Tuple "Tuple"). If tuples are defined as [nested ordered pairs](https://en.wikipedia.org/wiki/Tuple#Tuples_as_nested_ordered_pairs "Tuple"), it can be identified with (*X* <sub>1</sub> ×... × *X* <sub><i>n</i> −1</sub>) × *X <sub>n</sub>*. If a tuple is defined as a function on {1, 2,..., *n* } that takes its value at i to be the i-th element of the tuple, then the Cartesian product *X* <sub>1</sub> ×... × *X* <sub><i>n</i></sub> is the set of functions
-
 $$
 {\displaystyle \{x:\{1,\ldots ,n\}\to X_{1}\cup \cdots \cup X_{n}\mid x(i)\in X_{i}{\text{ for every }}i\in \{1,\ldots ,n\}\}.}
 $$
@@ -223,7 +203,6 @@ $$
 The **Cartesian square** of a set X is the Cartesian product *X* <sup>2</sup> = *X* × *X*. An example is the 2-dimensional [plane](https://en.wikipedia.org/wiki/Plane_(mathematics) "Plane (mathematics)") **R** <sup>2</sup> = **R** × **R** where **R** is the set of [real numbers](https://en.wikipedia.org/wiki/Real_number "Real number"):[^1] **R** <sup>2</sup> is the set of all points (*x*,*y*) where x and y are real numbers (see the [Cartesian coordinate system](https://en.wikipedia.org/wiki/Cartesian_coordinate_system "Cartesian coordinate system")).
 
 The **Cartesian nth power** of a set X, denoted ${\displaystyle X^{n}},$ can be defined as
-
 $$
 {\displaystyle X^{n}=\underbrace {X\times X\times \cdots \times X} _{n}=\{(x_{1},\ldots ,x_{n})\mid x_{i}\in X{\text{ for every }}i\in \{1,\ldots ,n\}\}.}
 $$
@@ -246,13 +225,11 @@ Let Cartesian products be given ${\displaystyle A=A_{1}\times \dots \times A_{n}
 $$
 {\displaystyle A=A_{1}\times A_{2}\times \dots \times A_{n}=[A_{1}\quad A_{2}\quad \dots \quad A_{n}]}
 $$
-
 .
 
 In *n-tuple algebra* (NTA),[^12] such a matrix-like representation of Cartesian products is called a *C-n-tuple*.
 
 With this in mind, the union of some Cartesian products given in the same universe can be expressed as a matrix bounded by square brackets, in which the rows represent the Cartesian products involved in the union:
-
 $$
 {\displaystyle A\cup B=(A_{1}\times A_{2}\times \dots \times A_{n})\cup (B_{1}\times B_{2}\times \dots \times B_{n})=\left[{\begin{array}{cccc}A_{1}&A_{2}&\dots &A_{n}\\B_{1}&B_{2}&\dots &B_{n}\end{array}}\right].}
 $$
@@ -260,7 +237,6 @@ $$
 Such a structure is called a *C-system* in NTA.
 
 Then the complement of the Cartesian product ${\displaystyle A}$ will look like the following *C* -system expressed as a matrix of the dimension ${\displaystyle n\times n}:$
-
 $$
 {\displaystyle A^{\complement }=\left[{\begin{array}{ccccc}A_{1}^{\complement }&X_{2}&\cdots &X_{n-1}&X_{n}\\X_{1}&A_{2}^{\complement }&\cdots &X_{n-1}&X_{n}\\\vdots &\vdots &&\vdots &\vdots \\X_{1}&X_{2}&\cdots &A_{n-1}^{\complement }&X_{n}\\X_{1}&X_{2}&\cdots &X_{n-1}&A_{n}^{\complement }\end{array}}\right].}
 $$
@@ -268,13 +244,11 @@ $$
 The diagonal components of this matrix ${\displaystyle A_{i}^{\complement }}$ are equal correspondingly to ${\displaystyle X_{i}\smallsetminus A_{i}}.$
 
 In NTA, a diagonal *C* -system ${\displaystyle A^{\complement }},$ that represents the complement of a *C-n* -tuple ${\displaystyle A},$ can be written concisely as a tuple of diagonal components bounded by inverted square brackets:
-
 $$
 {\displaystyle A^{\complement }=\left]A_{1}^{\complement }\quad A_{2}^{\complement }\quad \dots \quad A_{n}^{\complement }\right[.}
 $$
 
 This structure is called a *D-n-tuple*. Then the complement of the *C* -system ${\displaystyle R}$ is a structure ${\displaystyle R^{\complement }},$ represented by a matrix of the same dimension and bounded by inverted square brackets, in which all components are equal to the complements of the components of the initial matrix ${\displaystyle R}.$ Such a structure is called a *D* -system and is calculated, if necessary, as the intersection of the *D-n* -tuples contained in it. For instance, if the following *C* -system is given:
-
 $$
 {\displaystyle R_{1}=\left[{\begin{array}{cccc}A_{1}&A_{2}&\dots &A_{n}\\B_{1}&B_{2}&\dots &B_{n}\end{array}}\right],}
 $$
@@ -294,33 +268,25 @@ Let us consider some new relations for structures with Cartesian products obtain
 ### Infinite Cartesian products
 
 It is possible to define the Cartesian product of an arbitrary (possibly [infinite](https://en.wikipedia.org/wiki/Infinity "Infinity")) [indexed family](https://en.wikipedia.org/wiki/Indexed_family "Indexed family") of sets. If I is any [index set](https://en.wikipedia.org/wiki/Index_set "Index set"), and ${\displaystyle \{X_{i}\}_{i\in I}}$ is a family of sets indexed by I, then the Cartesian product of the sets in ${\displaystyle \{X_{i}\}_{i\in I}}$ is defined to be
-
 $$
 {\displaystyle \prod _{i\in I}X_{i}=\left\{\left.f:I\to \bigcup _{i\in I}X_{i}\ \right|\ \forall i\in I.\ f(i)\in X_{i}\right\},}
 $$
-
  that is, the set of all functions defined on the [index set](https://en.wikipedia.org/wiki/Index_set "Index set") I such that the value of the function at a particular index i is an element of *X <sub>i</sub>*. Even if each of the *X <sub>i</sub>* is nonempty, the Cartesian product may be empty if the [axiom of choice](https://en.wikipedia.org/wiki/Axiom_of_choice "Axiom of choice"), which is equivalent to the statement that every such product is nonempty, is not assumed. ${\displaystyle \prod _{i\in I}X_{i}}$ may also be denoted ${\displaystyle {\underset {i\in I}{\operatorname {\mathsf {X}} }}X_{i}}.$[^13]
 
 For each j in I, the function
-
 $$
 {\displaystyle \pi _{j}:\prod _{i\in I}X_{i}\to X_{j},}
 $$
-
  defined by ${\displaystyle \pi _{j}(f)=f(j)}$ is called the j **\-th [projection map](https://en.wikipedia.org/wiki/Projection_(mathematics) "Projection (mathematics)")**.
 
 **Cartesian power** is a Cartesian product where all the factors *X <sub>i</sub>* are the same set X. In this case,
-
 $$
 {\displaystyle \prod _{i\in I}X_{i}=\prod _{i\in I}X}
 $$
-
  is the set of all functions from I to X, and is frequently denoted *X <sup>I</sup>*. This case is important in the study of [cardinal exponentiation](https://en.wikipedia.org/wiki/Cardinal_exponentiation "Cardinal exponentiation"). An important special case is when the index set is ${\displaystyle \mathbb {N} },$ the [natural numbers](https://en.wikipedia.org/wiki/Natural_number "Natural number"): this Cartesian product is the set of all infinite sequences with the i-th term in its corresponding set *X <sub>i</sub>*. For example, each element of
-
 $$
 {\displaystyle \prod _{n=1}^{\infty }\mathbb {R} =\mathbb {R} \times \mathbb {R} \times \cdots }
 $$
-
  can be visualized as a [vector](https://en.wikipedia.org/wiki/Euclidean_vector "Euclidean vector") with countably infinite real number components. This set is frequently denoted ${\displaystyle \mathbb {R} ^{\omega }},$ or ${\displaystyle \mathbb {R} ^{\mathbb {N} }}.$
 
 ## Other forms
@@ -332,7 +298,6 @@ If several sets are being multiplied together (e.g., *X* <sub>1</sub>, *X* <sub>
 ### Cartesian product of functions
 
 If f is a function from X to A and g is a function from Y to B, then their Cartesian product *f* × *g* is a function from *X* × *Y* to *A* × *B* with
-
 $$
 {\displaystyle (f\times g)(x,y)=(f(x),g(y)).}
 $$

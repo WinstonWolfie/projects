@@ -20,7 +20,6 @@ This eBook is for the use of anyone anywhere in the United States and most other
 **Title**: The Enchiridion
 
 **Release date**: March 10, 2014 \[eBook #45109\]
-
 Most recently updated: October 24, 2024
 
 **Language**: English
@@ -34,43 +33,31 @@ Most recently updated: October 24, 2024
 ![Epictetus: The Enchiridion](https://www.gutenberg.org/cache/epub/45109/images/cover.jpg)
 
 The Library of Liberal Arts
-
 OSKAR PIEST, *General Editor*
-
 \[NUMBER EIGHT\]
 
 ## The Enchiridion By EPICTETUS
 
 Translated by
-
 THOMAS W. HIGGINSON
 
 With an Introduction by
-
 ALBERT SALOMON
-
 *Professor of Sociology
-
 New School for Social Research*
 
 THE LIBERAL ARTS PRESS
-
 NEW YORK
 
 COPYRIGHT, 1948
-
 THE LIBERAL ARTS PRESS, INC.
 
 First Edition, *October, 1948*
-
 Reprinted
-
 *December, 1950*; *August, 1954*
-
 Second Edition, *November, 1955*
 
 Published at 153 West 72nd Street, New York 23, N. Y.
-
 Printed in the United States of America
 
 ## CONTENTS
@@ -112,7 +99,6 @@ The translations of Epictetus and of all other Stoics had the widest effect on p
 ALBERT SALOMON
 
 The New School for Social Research
-
 *July, 1948*
 
 ## SELECTED BIBLIOGRAPHY
@@ -420,15 +406,11 @@ The first and most necessary topic in philosophy is the practical application of
 Upon all occasions we ought to have these maxims ready at hand:
 
 Conduct me, Zeus, and thou, O Destiny,
-
 Wherever your decrees have fixed my lot.
-
 I follow cheerfully; and, did I not,
-
 Wicked and wretched, I must follow still.[^8]
 
 Who’er yields properly to Fate is deemed
-
 Wise among men, and knows the laws of Heaven.[^9]
 
 And this third:
@@ -678,5 +660,4 @@ Whitman: *Democratic Vistas*. (LLA 9).50
 \* *In preparation.*
 
 THE LIBERAL ARTS PRESS, INC.
-
 153 W. 72nd Street, New York 23, N. Y.

@@ -1,4 +1,4 @@
-﻿---
+---
 title: 48 Hours in Cyprus (It Was a Surprise)
 source: https://www.youtube.com/watch?v=QRNP5wWVba0
 author:
@@ -18,37 +18,24 @@ Easy Greek 250: Dimitris and Marilena visited Cyprus for three days and two nigh
 \---
 
 BECOME A MEMBER OF EASY GREEK: https://www.easy-greek.org/membership
-
 SUBSCRIBE TO EASY GREEK: http://bit.ly/EasyGreekSub
-
 FOLLOW EASY GREEK ON FACEBOOK: https://www.facebook.com/easygreekvideos/
-
 FOLLOW EASY GREEK ON INSTAGRAM: https://www.instagram.com/easygreekvideos/
 
 \---
-
 ALL EASY GREEK STREET INTERVIEWS: http://bit.ly/EasyGreekPlaylist
-
 ALL SUPER EASY GREEK VIDEOS: http://bit.ly/SuperEasyGreekPlaylist
 
 \---
-
 Easy Languages is an international video project aiming at supporting people worldwide to learn languages through authentic street interviews and expose the street culture of participating partner countries abroad. Episodes are produced in local languages and contain subtitles in both the original language as well as in English.
-
 BECOME A CO-PRODUCER: https://bit.ly/2kyB9nM
-
 SUBSCRIBE TO EASY LANGUAGES: http://bit.ly/elsub
-
 WEBSITE: http://www.easy-languages.org/
-
 FACEBOOK: https://www.facebook.com/easylanguagesstreetinterviews/
 
 \---
-
 Hosts: Dimitris Hall & Marilena Salamanou
-
 Subtitles: Artemis Sakorafa & Dimitris Hall
-
 Production: Dimitris Hall
 
 ## Transcript

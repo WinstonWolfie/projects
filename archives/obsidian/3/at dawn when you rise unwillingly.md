@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Med. 5.1
 source: "[[Meditations]]"

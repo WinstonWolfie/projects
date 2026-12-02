@@ -1,4 +1,4 @@
-﻿---
+---
 title: No more delay — the practice of immediate engagement
 source: https://readaurelius.org/exercise/no-more-delay
 author:

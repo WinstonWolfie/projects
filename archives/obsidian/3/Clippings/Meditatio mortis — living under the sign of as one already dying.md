@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditatio mortis — living under the sign of "as one already dying"
 source: https://readaurelius.org/exercise/meditatio-mortis
 author:

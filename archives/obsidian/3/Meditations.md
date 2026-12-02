@@ -1,4 +1,4 @@
-﻿---
+---
 gutenberg: "[Long translation](https://www.gutenberg.org/cache/epub/6920/pg6920-images.html)"
 book-file:
   - "[[Meditations - The Annotated Edition (Waterfield).epub]]"

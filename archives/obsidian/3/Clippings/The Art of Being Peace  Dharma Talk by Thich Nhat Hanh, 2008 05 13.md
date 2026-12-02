@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Art of Being Peace | Dharma Talk by Thich Nhat Hanh, 2008 05 13
 source: https://www.youtube.com/watch?v=eh2G6_1i6tA&t=2949s
 author:
@@ -18,7 +18,6 @@ For the Fifth International Buddhist Conference in May 2008, the Venerable Zen M
 Promoting Peace
 
 Practicing Buddhism is the art of being peace, the art of promoting peace, in the society and in the world. We all should learn this art.
-
 We all have elements of war in our body. Practicing Buddhism is recognizing these elements so that we can then transform these elements. In the Sutra on Mindful Breathing, the Buddha provided us the practice to release the tension in our body. It only takes a few minutes. If we can release the tension in our body, then our body can learn to heal itself. When we make peace body, we can begin to make peace with our feelings and emotions. Do you know how to recognize your emotions? This is the art of making peace with ourselves. Our body, and our feelings and emotions. The Buddha also taught in this sutra how to recognize and transform our mental formations. The Buddhist practice means going home to oneself. To restore peace. How does this work in the family setting? Or in the school setting? Why is it important for parents and teachers to learn this art of being peace?
 
 Deep Listening and Loving Speech
@@ -38,11 +37,8 @@ Living happily in the present moment. And taking care of the present moment is t
 We conclude with a short guided meditation offered by Thich Nhat Hanh.
 
 \~~~~
-
 You can support us by:
-
 \- donating: https://plumvillage.org/support
-
 \- helping to caption & translate: https://amara.org/en/profiles/videos/plumvillage/ or http://www.youtube.com/timedtext\_cs\_panel?tab=2&c=UCcv7KJIAsiddB2YRegvrF7g
 
 Help us caption & translate this video!

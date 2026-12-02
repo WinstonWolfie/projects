@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Multiplicative inverse"
 source: "https://en.wikipedia.org/wiki/Multiplicative_inverse"
 author:
@@ -34,7 +34,6 @@ The [sedenions](https://en.wikipedia.org/wiki/Sedenion "Sedenion") are an algebr
 A [square matrix](https://en.wikipedia.org/wiki/Square_matrix "Square matrix") has an inverse [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") its [determinant](https://en.wikipedia.org/wiki/Determinant "Determinant") has an inverse in the coefficient [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)"). The linear map that has the matrix *A* <sup>−1</sup> with respect to some base is then the inverse function of the map having A as matrix in the same base. Thus, the two distinct notions of the inverse of a function are strongly related in this case, but they still do not coincide, since the multiplicative inverse of Ax would be (*Ax*) <sup>−1</sup>, not *A* <sup>−1</sup> x.
 
 These two notions of an inverse function do sometimes coincide, for example for the function ${\displaystyle f(x)=x^{i}=e^{i\ln(x)}}$ where ln is the [principal branch of the complex logarithm](https://en.wikipedia.org/wiki/Complex_logarithm#Definition "Complex logarithm") and ${\displaystyle e^{-\pi }<|x|<e^{\pi }}$:
-
 $$
 {\displaystyle \left({\tfrac {1}{f}}\circ f\right)(x)={\frac {1}{f}}(f(x))={\frac {1}{f(f(x))}}={\frac {1}{e^{i\ln(e^{i\ln(x)})}}}={\frac {1}{e^{ii\ln(x)}}}={\frac {1}{e^{-\ln(x)}}}=x.}
 $$
@@ -56,11 +55,9 @@ $$
 $$
 
 The intuition is that ${\displaystyle {\tfrac {\bar {z}}{\|z\|}}}$ gives us the [complex conjugate](https://en.wikipedia.org/wiki/Complex_conjugate "Complex conjugate") with a [magnitude](https://en.wikipedia.org/wiki/Magnitude_(mathematics) "Magnitude (mathematics)") reduced to a value of 1, so dividing again by |z| ensures that the magnitude is now equal to the reciprocal of the original magnitude as well, hence:
-
 $$
 {\displaystyle {\frac {1}{z}}={\frac {\bar {z}}{\|z\|^{2}}}}
 $$
-
  In particular, if || *z* || = 1 (z has unit magnitude), then ${\displaystyle {\tfrac {1}{z}}={\bar {z}}.}$ Consequently, the [imaginary units](https://en.wikipedia.org/wiki/Imaginary_unit "Imaginary unit"), ± *i*, have [additive inverse](https://en.wikipedia.org/wiki/Additive_inverse "Additive inverse") equal to multiplicative inverse, and are the only complex numbers with this property. For example, additive and multiplicative inverses of *i* are −(*i*) = − *i* and (*i*) <sup>−1</sup> = − *i*, respectively.
 
 For a complex number in polar form *z* = *r* (cos  *φ* + *i*  sin  *φ*), the reciprocal simply takes the reciprocal of the magnitude and the negative of the angle:
@@ -78,25 +75,19 @@ Geometrically in the complex plane the inverse of a complex number can be found 
 ## Calculus
 
 In real [calculus](https://en.wikipedia.org/wiki/Calculus "Calculus"), the [derivative](https://en.wikipedia.org/wiki/Derivative "Derivative") of ${\displaystyle {\tfrac {1}{x}}=x^{-1}}$ is given by the [power rule](https://en.wikipedia.org/wiki/Power_rule "Power rule") with the power −1:
-
 $$
 {\displaystyle {\frac {d}{dx}}x^{-1}=(-1)x^{(-1)-1}=-x^{-2}=-{\frac {1}{x^{2}}}.}
 $$
 
 The power rule for integrals ([Cavalieri's quadrature formula](https://en.wikipedia.org/wiki/Cavalieri's_quadrature_formula "Cavalieri's quadrature formula")) cannot be used to compute the integral of ${\displaystyle {\tfrac {1}{x}},}$ because doing so would result in [division by zero](https://en.wikipedia.org/wiki/Division_by_zero "Division by zero"):
-
 $$
 {\displaystyle \int {\frac {dx}{x}}={\frac {x^{0}}{0}}+C}
 $$
-
  Instead the integral is given by:
-
 $$
 {\displaystyle \int _{1}^{a}{\frac {dx}{x}}=\ln a,\qquad \int {\frac {dx}{x}}=\ln x+C.}
 $$
-
  where ln is the [natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm "Natural logarithm"). To show this, note that ${\textstyle {\frac {d}{dy}}e^{y}=e^{y}}$, so if ${\displaystyle x=e^{y}}$ and ${\displaystyle y=\ln x}$, we have:[^2]
-
 $$
 {\displaystyle {\begin{aligned}&{\frac {dx}{dy}}=x\\[2pt]\Rightarrow \quad &{\frac {dx}{x}}=dy\\[2pt]\Rightarrow \quad &\int {\frac {dx}{x}}=\int dy=y+C=\ln x+C.\end{aligned}}}
 $$
@@ -130,13 +121,10 @@ This iteration can also be generalized to a wider sort of inverses; for example,
 ## Reciprocals of irrational numbers
 
 Every real or complex number excluding zero has a reciprocal, and reciprocals of certain [irrational numbers](https://en.wikipedia.org/wiki/Irrational_number "Irrational number") can have important special properties. Examples include the reciprocal of [e](https://en.wikipedia.org/wiki/E_(mathematical_constant) "E (mathematical constant)") (≈ 0.367879) and the [golden ratio](https://en.wikipedia.org/wiki/Golden_ratio#Golden_ratio_conjugate_and_powers "Golden ratio") 's reciprocal (≈ 0.618034). The first reciprocal is special because no other positive number can produce a lower number when put to the power of itself; ${\displaystyle f{\bigl (}{\tfrac {1}{e}}{\bigr )}}$ is the [global minimum](https://en.wikipedia.org/wiki/Global_optimum "Global optimum") of *f* (*x*) = *x <sup>x</sup>*. The second number is the only positive number that is equal to its reciprocal plus one:
-
 $$
 {\displaystyle \varphi ={\frac {1}{\varphi }}+1.}
 $$
-
  Its [additive inverse](https://en.wikipedia.org/wiki/Additive_inverse "Additive inverse") is the only negative number that is equal to its reciprocal minus one:
-
 $$
 {\displaystyle -\varphi =-{\frac {1}{\varphi }}-1.}
 $$
@@ -162,11 +150,9 @@ The reciprocal function plays an important role in [simple continued fractions](
 If the multiplication is associative, an element x with a multiplicative inverse cannot be a [zero divisor](https://en.wikipedia.org/wiki/Zero_divisor "Zero divisor") (x is a zero divisor if some nonzero y, *xy* = 0). To see this, it is sufficient to multiply the equation *xy* = 0 by the inverse of x (on the left), and then simplify using associativity. In the absence of associativity, the [sedenions](https://en.wikipedia.org/wiki/Sedenion "Sedenion") provide a counterexample.
 
 The converse does not hold: an element which is not a [zero divisor](https://en.wikipedia.org/wiki/Zero_divisor "Zero divisor") is not guaranteed to have a multiplicative inverse. Within ⁠ ${\displaystyle \mathbb {Z} ,}$ ⁠ all integers except −1, 0, 1 provide examples; they are not zero divisors nor do they have inverses in ⁠ ${\displaystyle \mathbb {Z} .}$ ⁠ If the ring or algebra is [finite](https://en.wikipedia.org/wiki/Finite_set "Finite set"), however, then all elements a which are not zero divisors do have a (left and right) inverse. For, first observe that the map *f* (*x*) = *ax* must be [injective](https://en.wikipedia.org/wiki/Injective "Injective"): *f* (*x*) = *f* (*y*) implies *x* = *y*:
-
 $$
 {\displaystyle {\begin{aligned}ax=ay&&\Rightarrow &\quad ax-ay=0\\&&\Rightarrow &\quad a(x-y)=0\\&&\Rightarrow &\quad x-y=0\\&&\Rightarrow &\quad x=y.\end{aligned}}}
 $$
-
  Distinct elements map to distinct elements, so the image consists of the same finite number of elements, and the map is necessarily [surjective](https://en.wikipedia.org/wiki/Surjective "Surjective"). Specifically, f (namely multiplication by a) must map some element x to 1, *ax* = 1, so that x is an inverse for a.
 
 ## Applications

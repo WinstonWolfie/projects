@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Word of the day: θυμός"
 source: https://www.reddit.com/r/AncientGreek/comments/qmj4ow/word_of_the_day_%CE%B8%CF%85%CE%BC%CF%8C%CF%82/
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Cosmopolis — the single city of gods and human beings
 source: https://readaurelius.org/dogma/cosmopolis
 author:

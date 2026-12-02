@@ -1,4 +1,4 @@
-﻿---
+---
 title: Inside Hong Kong’s cage homes
 source: https://www.youtube.com/watch?v=hLrFyjGZ9NU
 author:
@@ -15,11 +15,8 @@ tags:
 ![](https://www.youtube.com/watch?v=hLrFyjGZ9NU)
 
 When houses are the size of parking spaces.
-
 Follow Johnny on Instagram: https://www.instagram.com/johnny.harris/
-
 Follow the Vox Borders watch page: https://www.facebook.com/VoxBorders/
-
 Sign up for the Borders newsletter: http://www.vox.com/borders-email
 
 With original music by Tom Fox: https://m.soundcloud.com/user-416166523
@@ -37,9 +34,7 @@ Subscribe to our channel! http://goo.gl/0bsAjO
 Vox Borders is an international documentary series by Emmy-nominated producer Johnny Harris exploring life at the edge of nations. For more, visit vox.com/borders.
 
 Check out our full video catalog: http://goo.gl/IZONyE
-
 Follow Vox on Twitter: http://goo.gl/XFrZ5H
-
 Or on Facebook: http://goo.gl/U2g06o
 
 ## Transcript

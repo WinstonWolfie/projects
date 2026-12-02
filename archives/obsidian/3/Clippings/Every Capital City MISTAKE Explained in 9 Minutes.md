@@ -1,4 +1,4 @@
-﻿---
+---
 title: Every Capital City MISTAKE Explained in 9 Minutes
 source: https://www.youtube.com/watch?v=ufQCdCLXVcI&t=154s
 author:
@@ -33,37 +33,24 @@ Hong Kong: How geographic constraints and a reliance on land reclamation created
 Which capital city do you think made the biggest planning mistake? Let me know in the comments below so we can discuss it.
 
 𝗖𝗛𝗘𝗖𝗞 𝗢𝗨𝗧 𝗢𝗧𝗛𝗘𝗥 𝗣𝗢𝗣𝗨𝗟𝗔𝗥 𝗩𝗜𝗗𝗘𝗢𝗦;
-
 Urban Planning Lessons | Urban Design and City Planning Info
-
 ↪ https://www.youtube.com/playlist?list=PLO5PaPVyUlAkfchYuUU2fV\_3\_9Z9\_-\_sR
 
 Every WORST Designed City Explained in 9 Minutes
-
 ↪ https://youtu.be/JSa31h-v4d4
 
 Every Insanely Well Designed Cities Explained in 8 Minutes
-
 ↪ https://youtu.be/ZJD-2vm0EPE
 
 \-TIMESTAMPS-
-
 00:00 Washington DC
-
 00:58 Ottawa
-
 02:06 Canberra
-
 03:08 London
-
 04:25 Berlin
-
 05:36 Beijing
-
 06:50 Moscow
-
 07:53 Hong Kong
-
 08:54 Outro
 
 If you'd like to support this channel and its mission to make urban planning knowledge accessible for everyone, you can join our "Planning Office" via the 'Join' button! 🤝 You can also offer one-time support using the 'Super Thanks' feature below the video and be featured on the 'Thank You Board' at the end of the video, just like all our supporters. 🙏

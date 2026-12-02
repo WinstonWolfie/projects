@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Tony Long
   - Anthony Arthur Long

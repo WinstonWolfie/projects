@@ -1,4 +1,4 @@
-﻿---
+---
 title: "What is an automorphism?"
 source: "https://www.reddit.com/r/learnmath/comments/1c1f6dx/what_is_an_automorphism/"
 author:

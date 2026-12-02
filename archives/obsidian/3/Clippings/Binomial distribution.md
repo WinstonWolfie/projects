@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Binomial distribution"
 source: "https://en.wikipedia.org/wiki/Binomial_distribution"
 author:
@@ -24,19 +24,15 @@ The binomial distribution is frequently used to model the number of successes in
 [[binomial distribution]] The formula can be understood as follows: *p* <sup><i>k</i></sup> *q* <sup><i>n</i> − <i>k</i></sup> is the probability of obtaining the sequence of n independent Bernoulli trials in which k trials are "successes" and the remaining *n* − *k* trials are "failures". Since the trials are independent with probabilities remaining constant between them, any sequence of n trials with k successes (and *n* − *k* failures) has the same probability of being achieved (regardless of positions of successes within the sequence). There are ${\textstyle {\binom {n}{k}}}$ such sequences, since the binomial coefficient ${\textstyle {\binom {n}{k}}}$ counts the number of ways to choose the positions of the k successes among the n trials. The binomial distribution is concerned with the probability of obtaining *any* of these sequences, meaning the probability of obtaining one of them (*p* <sup><i>k</i></sup> *q* <sup><i>n</i> − <i>k</i></sup>) must be added ${\textstyle {\binom {n}{k}}}$ times, hence ⁠ ${\displaystyle \textstyle \Pr(X=k)={\binom {n}{k}}p^{k}(1-p)^{n-k}}$ ⁠.
 
 In creating reference tables for binomial distribution probability, usually, the table is filled in up to ⁠ ${\displaystyle \textstyle {\tfrac {n}{2}}}$ ⁠ values. This is because for ⁠ ${\displaystyle \textstyle k>{\tfrac {n}{2}}}$ ⁠, the probability can be calculated by its complement as
-
 $$
 {\displaystyle f(k,n,p)=f(n-k,n,1-p).}
 $$
 
 Looking at the expression *f* (*k*, *n*, *p*) as a function of k, there is a k value that maximizes it. This k value can be found by calculating
-
 $$
 {\displaystyle {\frac {f(k+1,n,p)}{f(k,n,p)}}={\frac {(n-k)p}{(k+1)(1-p)}}}
 $$
-
  and comparing it to 1. There is always an integer M that satisfies [^2]
-
 $$
 {\displaystyle (n+1)p-1\leq M<(n+1)p.}
 $$
@@ -48,21 +44,16 @@ $$
 ### Cumulative distribution function
 
 The [cumulative distribution function](https://en.wikipedia.org/wiki/Cumulative_distribution_function "Cumulative distribution function") can be expressed as:
-
 $$
 {\displaystyle F(k;n,p)=\Pr(X\leq k)=\sum _{i=0}^{\lfloor k\rfloor }{n \choose i}p^{i}(1-p)^{n-i},}
 $$
-
  where ${\displaystyle \lfloor k\rfloor }$ is the "floor" under k; that is, the [greatest integer](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions "Floor and ceiling functions") less than or equal to k.
 
 It can also be represented in terms of the [regularized incomplete beta function](https://en.wikipedia.org/wiki/Regularized_incomplete_beta_function "Regularized incomplete beta function"), as follows:[^3]
-
 $$
 {\displaystyle {\begin{aligned}F(k;n,p)&=\Pr(X\leq k)\\&=I_{1-p}(n-k,k+1)\\&=(n-k){n \choose k}\int _{0}^{1-p}t^{n-k-1}(1-t)^{k}\,dt,\end{aligned}}}
 $$
-
  which is equivalent to the [cumulative distribution functions](https://en.wikipedia.org/wiki/Cumulative_distribution_function "Cumulative distribution function") of the [beta distribution](https://en.wikipedia.org/wiki/Beta_distribution "Beta distribution") and of the [F-distribution](https://en.wikipedia.org/wiki/F-distribution "F-distribution"):[^4]
-
 $$
 {\displaystyle F(k;n,p)=F_{\text{beta-distribution}}\left(x=1-p;\alpha =n-k,\beta =k+1\right)}
 $$
@@ -78,19 +69,16 @@ Some closed-form bounds for the cumulative distribution function are given [belo
 ### Expected value and variance
 
 If *X* ~ B(*n*, *p*), that is, X is a binomially distributed random variable, n being the total number of experiments and p the probability of each experiment yielding a successful result, then the [expected value](https://en.wikipedia.org/wiki/Expected_value "Expected value") of X is:[^5]
-
 $$
 {\displaystyle \operatorname {E} [X]=np.}
 $$
 
 This follows from the linearity of the expected value along with the fact that X is the sum of n identical Bernoulli random variables, each with expected value p. In other words, if ${\displaystyle X_{1},\ldots ,X_{n}}$ are identical (and independent) Bernoulli random variables with parameter p, then *X* = *X* <sub>1</sub> +... + *X* <sub><i>n</i></sub> and
-
 $$
 {\displaystyle \operatorname {E} [X]=\operatorname {E} [X_{1}+\cdots +X_{n}]=\operatorname {E} [X_{1}]+\cdots +\operatorname {E} [X_{n}]=p+\cdots +p=np.}
 $$
 
 The [variance](https://en.wikipedia.org/wiki/Variance "Variance") is:
-
 $$
 {\displaystyle \operatorname {Var} (X)=npq=np(1-p).}
 $$
@@ -100,29 +88,22 @@ This similarly follows from the fact that the variance of a sum of independent r
 ### Higher moments
 
 The first 6 [central moments](https://en.wikipedia.org/wiki/Central_moment "Central moment"), defined as ${\displaystyle \mu _{c}=\operatorname {E} \left[(X-\operatorname {E} [X])^{c}\right]}$, are given by
-
 $$
 {\displaystyle {\begin{aligned}\mu _{1}&=0,\\\mu _{2}&=np\left(1-p\right),\\\mu _{3}&=np\left(1-p\right)\left(1-2p\right),\\\mu _{4}&=np\left(1-p\right)\left[1+\left(3n-6\right)p\left(1-p\right)\right],\\\mu _{5}&=np\left(1-p\right)\left(1-2p\right)\left[1+\left(10n-12\right)p\left(1-p\right)\right],\\\mu _{6}&=np\left(1-p\right)\left[1-30p\left(1-p\right)\left[1-4p(1-p)\right]+5np\left(1-p\right)\left[5-26p\left(1-p\right)\right]+15n^{2}p^{2}\left(1-p\right)^{2}\right].\end{aligned}}}
 $$
 
 The non-central moments satisfy
-
 $$
 {\displaystyle {\begin{aligned}\operatorname {E} [X]&=np,\\\operatorname {E} [X^{2}]&=np(1-p)+n^{2}p^{2},\end{aligned}}}
 $$
-
  and in general [^6] [^7]
-
 $$
 {\displaystyle \operatorname {E} [X^{c}]=\sum _{k=0}^{c}\left\{{c \atop k}\right\}n^{\underline {k}}p^{k},}
 $$
-
  where ${\textstyle \left\{{c \atop k}\right\}}$ are the [Stirling numbers of the second kind](https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_kind "Stirling numbers of the second kind"), and ${\displaystyle n^{\underline {k}}=n(n-1)\cdots (n-k+1)}$ is the ${\displaystyle k}$ -th [falling power](https://en.wikipedia.org/wiki/Falling_and_rising_factorials "Falling and rising factorials") of ${\displaystyle n}$. A simple bound [^8] follows by bounding the Binomial moments via the [higher Poisson moments](https://en.wikipedia.org/wiki/Poisson_distribution#Higher_moments "Poisson distribution"):
-
 $$
 {\displaystyle \operatorname {E} [X^{c}]\leq \left[{\frac {c}{\ln \left(1+{\frac {c}{np}}\right)}}\right]^{c}\leq (np)^{c}\exp \left({\frac {c^{2}}{2np}}\right).}
 $$
-
  This shows that if ${\displaystyle c=O({\sqrt {np}})}$, then ${\displaystyle \operatorname {E} [X^{c}]}$ is at most a constant factor away from ${\displaystyle \operatorname {E} [X]^{c}}$.
 
 The [moment-generating function](https://en.wikipedia.org/wiki/Moment-generating_function "Moment-generating function") is ${\displaystyle M_{X}(t)=\mathbb {E} [e^{tX}]=(1-p+pe^{t})^{n}}$.
@@ -130,13 +111,11 @@ The [moment-generating function](https://en.wikipedia.org/wiki/Moment-generating
 ### Mode
 
 Usually the [mode](https://en.wikipedia.org/wiki/Mode_(statistics) "Mode (statistics)") of a binomial B(*n*, *p*) distribution is equal to ${\displaystyle \lfloor (n+1)p\rfloor }$, where ${\displaystyle \lfloor \cdot \rfloor }$ is the [floor function](https://en.wikipedia.org/wiki/Floor_function "Floor function"). However, when (*n* + 1) *p* is an integer and p is neither 0 nor 1, then the distribution has two modes: (*n* + 1) *p* and (*n* + 1) *p* − 1. When p is equal to 0 or 1, the mode will be 0 and n correspondingly. These cases can be summarized as follows:
-
 $$
 {\displaystyle {\text{mode}}={\begin{cases}\lfloor (n+1)\,p\rfloor &{\text{if }}(n+1)p{\text{ is 0 or a noninteger}},\\(n+1)\,p\ {\text{ and }}\ (n+1)\,p-1&{\text{if }}(n+1)p\in \{1,\dots ,n\},\\n&{\text{if }}(n+1)p=n+1.\end{cases}}}
 $$
 
 **Proof:** Let
-
 $$
 {\displaystyle f(k)={\binom {n}{k}}p^{k}q^{n-k}.}
 $$
@@ -144,13 +123,11 @@ $$
 For ${\displaystyle p=0}$ only ${\displaystyle f(0)}$ has a nonzero value with ${\displaystyle f(0)=1}$. For ${\displaystyle p=1}$ we find ${\displaystyle f(n)=1}$ and ${\displaystyle f(k)=0}$ for ${\displaystyle k\neq n}$. This proves that the mode is 0 for ${\displaystyle p=0}$ and ${\displaystyle n}$ for ${\displaystyle p=1}$.
 
 Let ${\displaystyle 0<p<1}$. We find
-
 $$
 {\displaystyle {\frac {f(k+1)}{f(k)}}={\frac {(n-k)p}{(k+1)(1-p)}}.}
 $$
 
 From this follows
-
 $$
 {\displaystyle {\begin{aligned}k>(n+1)p-1\Rightarrow f(k+1)<f(k)\\k=(n+1)p-1\Rightarrow f(k+1)=f(k)\\k<(n+1)p-1\Rightarrow f(k+1)>f(k)\end{aligned}}}
 $$
@@ -173,21 +150,16 @@ In general, there is no single formula to find the [median](https://en.wikipedia
 For *k* ≤ *np*, upper bounds can be derived for the lower tail of the cumulative distribution function ${\displaystyle F(k;n,p)=\Pr(X\leq k)}$, the probability that there are at most k successes. Since ${\displaystyle \Pr(X\geq k)=F(n-k;n,1-p)}$, these bounds can also be seen as bounds for the upper tail of the cumulative distribution function for *k* ≥ *np*.
 
 [Hoeffding's inequality](https://en.wikipedia.org/wiki/Hoeffding's_inequality "Hoeffding's inequality") yields the simple bound
-
 $$
 {\displaystyle F(k;n,p)\leq \exp \left(-2n\left(p-{\frac {k}{n}}\right)^{2}\right),\!}
 $$
-
  which is however not very tight. In particular, for *p* = 1, we have that *F* (*k*; *n*, *p*) = 0 (for fixed k, n with *k* < *n*), but Hoeffding's bound evaluates to a positive constant.
 
 A sharper bound can be obtained from the [Chernoff bound](https://en.wikipedia.org/wiki/Chernoff_bound "Chernoff bound"):[^15]
-
 $$
 {\displaystyle F(k;n,p)\leq \exp \left(-nD{\left({\frac {k}{n}}\parallel p\right)}\right)}
 $$
-
  where *D* (*a* ∥ *p*) is the [relative entropy (or Kullback-Leibler divergence)](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence "Kullback–Leibler divergence") between an a-coin and a p-coin (that is, between the Bernoulli(*a*) and Bernoulli(*p*) distribution):
-
 $$
 {\displaystyle D(a\parallel p)=(a)\ln {\frac {a}{p}}+(1-a)\ln {\frac {1-a}{1-p}}.\!}
 $$
@@ -195,19 +167,15 @@ $$
 Asymptotically, this bound is reasonably tight; see [^15] for details.
 
 One can also obtain *lower* bounds on the tail *F* (*k*; *n*, *p*), known as anti-concentration bounds. By approximating the binomial coefficient with [Stirling's formula](https://en.wikipedia.org/wiki/Stirling's_approximation "Stirling's approximation") it can be shown that [^16]
-
 $$
 {\displaystyle F(k;n,p)\geq {\frac {1}{\sqrt {8n{\tfrac {k}{n}}(1-{\tfrac {k}{n}})}}}\exp \left(-nD{\left({\frac {k}{n}}\parallel p\right)}\right),}
 $$
-
  which implies the simpler but looser bound
-
 $$
 {\displaystyle F(k;n,p)\geq {\frac {1}{\sqrt {2n}}}\exp \left(-nD\left({\frac {k}{n}}\parallel p\right)\right).}
 $$
 
 For *p* = 1/2 and *k* ≥ 3 *n* /8 for even n, it is possible to make the denominator constant:[^17]
-
 $$
 {\displaystyle F(k;n,{\tfrac {1}{2}})\geq {\frac {1}{15}}\exp \left(-16n\left({\frac {1}{2}}-{\frac {k}{n}}\right)^{2}\right).\!}
 $$
@@ -217,43 +185,33 @@ $$
 ### Estimation of parameters
 
 When n is known, the parameter p can be estimated using the proportion of successes:
-
 $$
 {\displaystyle {\widehat {p}}={\frac {x}{n}}.}
 $$
-
  This estimator is found using [maximum likelihood estimator](https://en.wikipedia.org/wiki/Maximum_likelihood_estimator "Maximum likelihood estimator") and also the [method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics) "Method of moments (statistics)"). This estimator is [unbiased](https://en.wikipedia.org/wiki/Bias_of_an_estimator "Bias of an estimator") and uniformly with [minimum variance](https://en.wikipedia.org/wiki/Minimum-variance_unbiased_estimator "Minimum-variance unbiased estimator"), proven using [Lehmann–Scheffé theorem](https://en.wikipedia.org/wiki/Lehmann%E2%80%93Scheff%C3%A9_theorem "Lehmann–Scheffé theorem"), since it is based on a [minimal sufficient](https://en.wikipedia.org/wiki/Minimal_sufficient "Minimal sufficient") and [complete](https://en.wikipedia.org/wiki/Completeness_(statistics) "Completeness (statistics)") statistic (that is, x). It is also [consistent](https://en.wikipedia.org/wiki/Consistent_estimator "Consistent estimator") both in probability and in [MSE](https://en.wikipedia.org/wiki/Mean_squared_error "Mean squared error"). This statistic is [asymptotically](https://en.wikipedia.org/wiki/Asymptotic_distribution "Asymptotic distribution") [normal](https://en.wikipedia.org/wiki/Normal_distribution "Normal distribution") thanks to the [central limit theorem](https://en.wikipedia.org/wiki/Central_limit_theorem "Central limit theorem"), because it is the same as taking the [mean](https://en.wikipedia.org/wiki/Arithmetic_mean "Arithmetic mean") over Bernoulli samples. It has a variance of ${\displaystyle \operatorname {Var} ({\hat {p}})={\frac {p(1-p)}{n}}}$, a property which is used in various ways, such as in [Wald's confidence intervals](https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Wald_interval "Binomial proportion confidence interval").
 
 A closed form [Bayes estimator](https://en.wikipedia.org/wiki/Bayes_estimator "Bayes estimator") for p also exists when using the [Beta distribution](https://en.wikipedia.org/wiki/Beta_distribution "Beta distribution") as a [conjugate](https://en.wikipedia.org/wiki/Conjugate_prior "Conjugate prior") [prior distribution](https://en.wikipedia.org/wiki/Prior_distribution "Prior distribution"). When using a general ${\displaystyle \operatorname {Beta} (\alpha ,\beta )}$ as a prior, the [posterior mean](https://en.wikipedia.org/wiki/Bayes_estimator#Posterior_mean "Bayes estimator") estimator is:
-
 $$
 {\displaystyle {\widehat {p}}_{b}={\frac {x+\alpha }{n+\alpha +\beta }}.}
 $$
-
  The Bayes estimator is [asymptotically efficient](https://en.wikipedia.org/wiki/Asymptotic_efficiency_(Bayes) "Asymptotic efficiency (Bayes)") and as the sample size approaches infinity (*n* → ∞), it approaches the [MLE](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation "Maximum likelihood estimation") solution.[^18] The Bayes estimator is [biased](https://en.wikipedia.org/wiki/Bias_of_an_estimator "Bias of an estimator") (how much depends on the priors), [admissible](https://en.wikipedia.org/wiki/Bayes_estimator#Admissibility "Bayes estimator") and [consistent](https://en.wikipedia.org/wiki/Consistent_estimator "Consistent estimator") in probability. Using the Bayesian estimator with the Beta distribution can be used with [Thompson sampling](https://en.wikipedia.org/wiki/Thompson_sampling "Thompson sampling").
 
 For the special case of using the [standard uniform distribution](https://en.wikipedia.org/wiki/Standard_uniform_distribution "Standard uniform distribution") as a [non-informative prior](https://en.wikipedia.org/wiki/Non-informative_prior "Non-informative prior"), ${\displaystyle \operatorname {Beta} (\alpha {=}1,\,\beta {=}1)=U(0,1)}$, the posterior mean estimator becomes:
-
 $$
 {\displaystyle {\widehat {p}}_{b}={\frac {x+1}{n+2}}.}
 $$
-
  (A [posterior mode](https://en.wikipedia.org/wiki/Bayes_estimator#Posterior_mode "Bayes estimator") should just lead to the standard estimator.) This method is called the [rule of succession](https://en.wikipedia.org/wiki/Rule_of_succession "Rule of succession"), which was introduced in the 18th century by [Pierre-Simon Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace "Pierre-Simon Laplace").
 
 When relying on [Jeffreys prior](https://en.wikipedia.org/wiki/Jeffreys_prior "Jeffreys prior"), the prior is ${\textstyle \operatorname {Beta} (\alpha {=}{\tfrac {1}{2}},\,\beta {=}{\tfrac {1}{2}})}$,[^19] which leads to the estimator:
-
 $$
 {\displaystyle {\widehat {p}}_{\mathrm {Jeffreys} }={\frac {x+{\frac {1}{2}}}{n+1}}.}
 $$
 
 When estimating p with very rare events and a small n (for example, if *x* = 0), then using the standard estimator leads to ${\displaystyle {\widehat {p}}=0,}$ which sometimes is unrealistic and undesirable. In such cases there are various alternative estimators.[^20] One way is to use the Bayes estimator ${\displaystyle {\widehat {p}}_{b}}$, leading to:
-
 $$
 {\displaystyle {\widehat {p}}_{b}={\frac {1}{n+2}}.}
 $$
-
  Another method is to use the upper bound of the [confidence interval](https://en.wikipedia.org/wiki/Confidence_interval "Confidence interval") obtained using the [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_(statistics) "Rule of three (statistics)"):
-
 $$
 {\displaystyle {\widehat {p}}_{\text{rule of 3}}={\frac {3}{n}}.}
 $$
@@ -279,13 +237,11 @@ A [continuity correction](https://en.wikipedia.org/wiki/Continuity_correction "C
 #### Agresti–Coull method
 
 [^22]
-
 $$
 {\displaystyle {\tilde {p}}\pm z{\sqrt {\frac {{\tilde {p}}(1-{\tilde {p}})}{n+z^{2}}}}}
 $$
 
 Here the estimate of p is modified to
-
 $$
 {\displaystyle {\tilde {p}}={\frac {n_{1}+{\frac {1}{2}}z^{2}}{n+z^{2}}}}
 $$
@@ -295,7 +251,6 @@ This method works well for *n* > 10 and *n* <sub>1</sub> ≠ 0, *n*.[^23] See he
 #### Arcsine method
 
 [^25]
-
 $$
 {\displaystyle \sin ^{2}\left(\arcsin \left({\sqrt {\hat {p}}}\right)\pm {\frac {z}{2{\sqrt {n}}}}\right).}
 $$
@@ -310,7 +265,6 @@ The notation in the formula below differs from the previous formulas in two resp
 $$
 {\displaystyle {\frac {{\hat {p}}+{\frac {z^{2}}{2n}}+z{\sqrt {{\frac {{\hat {p}}\left(1-{\hat {p}}\right)}{n}}+{\frac {z^{2}}{4n^{2}}}}}}{1+{\frac {z^{2}}{n}}}}}
 $$
-
  [^27]
 
 #### Comparison
@@ -324,7 +278,6 @@ The Wald method, although commonly recommended in textbooks, is the most biased.
 ### Sums of binomials
 
 If *X* ~ B(*n*, *p*) and *Y* ~ B(*m*, *p*) are independent binomial variables with the same probability p, then *X* + *Y* is again a binomial variable; its distribution is *Z* = *X* + *Y* ~ B(*n* + *m*, *p*):[^28]
-
 $$
 {\displaystyle {\begin{aligned}\operatorname {P} (Z=k)&=\sum _{i=0}^{k}\left[{\binom {n}{i}}p^{i}(1-p)^{n-i}\right]\left[{\binom {m}{k-i}}p^{k-i}(1-p)^{m-k+i}\right]\\&={\binom {n+m}{k}}p^{k}(1-p)^{n+m-k}\end{aligned}}}
 $$
@@ -354,35 +307,25 @@ For example, imagine throwing n balls to a basket *U* <sub><i>X</i></sub> and ta
 \[Proof\]
 
 Since ${\displaystyle X\sim \mathrm {B} (n,p)}$ and ${\displaystyle Y\sim \mathrm {B} (X,q)}$, by the [law of total probability](https://en.wikipedia.org/wiki/Law_of_total_probability "Law of total probability"),
-
 $$
 {\displaystyle {\begin{aligned}\Pr[Y=m]&=\sum _{k=m}^{n}\Pr[Y=m\mid X=k]\Pr[X=k]\\[2pt]&=\sum _{k=m}^{n}{\binom {n}{k}}{\binom {k}{m}}p^{k}q^{m}(1-p)^{n-k}(1-q)^{k-m}\end{aligned}}}
 $$
-
  Since ${\displaystyle {\tbinom {n}{k}}{\tbinom {k}{m}}={\tbinom {n}{m}}{\tbinom {n-m}{k-m}},}$ the equation above can be expressed as
-
 $$
 {\displaystyle \Pr[Y=m]=\sum _{k=m}^{n}{\binom {n}{m}}{\binom {n-m}{k-m}}p^{k}q^{m}(1-p)^{n-k}(1-q)^{k-m}}
 $$
-
  Factoring ${\displaystyle p^{k}=p^{m}p^{k-m}}$ and pulling all the terms that don't depend on ${\displaystyle k}$ out of the sum now yields
-
 $$
 {\displaystyle {\begin{aligned}\Pr[Y=m]&={\binom {n}{m}}p^{m}q^{m}\left(\sum _{k=m}^{n}{\binom {n-m}{k-m}}p^{k-m}(1-p)^{n-k}(1-q)^{k-m}\right)\\[2pt]&={\binom {n}{m}}(pq)^{m}\left(\sum _{k=m}^{n}{\binom {n-m}{k-m}}\left(p(1-q)\right)^{k-m}(1-p)^{n-k}\right)\end{aligned}}}
 $$
-
  After substituting ${\displaystyle i=k-m}$ in the expression above, we get
-
 $$
 {\displaystyle \Pr[Y=m]={\binom {n}{m}}(pq)^{m}\left(\sum _{i=0}^{n-m}{\binom {n-m}{i}}(p-pq)^{i}(1-p)^{n-m-i}\right)}
 $$
-
  Notice that the sum (in the parentheses) above equals ${\displaystyle (p-pq+1-p)^{n-m}}$ by the [binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem "Binomial theorem"). Substituting this in finally yields
-
 $$
 {\displaystyle {\begin{aligned}\Pr[Y=m]&={\binom {n}{m}}(pq)^{m}(p-pq+1-p)^{n-m}\\[4pt]&={\binom {n}{m}}(pq)^{m}(1-pq)^{n-m}\end{aligned}}}
 $$
-
  and thus ${\displaystyle Y\sim \mathrm {B} (n,pq)}$ as desired.
 
 ### Bernoulli distribution
@@ -396,11 +339,9 @@ The [Bernoulli distribution](https://en.wikipedia.org/wiki/Bernoulli_distributio
 Binomial probability mass function and normal probability density function approximation for n = 6 and p = 0.5
 
 If n is large enough, then the skew of the distribution is not too great. In this case a reasonable approximation to B(*n*, *p*) is given by the [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution "Normal distribution")
-
 $$
 {\displaystyle {\mathcal {N}}(np,\,np(1-p)),}
 $$
-
  and this basic approximation can be improved in a simple way by using a suitable [continuity correction](https://en.wikipedia.org/wiki/Continuity_correction "Continuity correction"). The basic approximation generally improves as n increases (at least 20) and is better when p is not near to 0 or 1.[^32] Various [rules of thumb](https://en.wikipedia.org/wiki/Rule_of_thumb "Rule of thumb") may be used to decide whether n is large enough, and p is far enough from the extremes of zero or one:
 
 - One rule [^32] is that for *n* > 5 the normal approximation is adequate if the absolute value of the skewness is strictly less than 0.3; that is, if
@@ -416,7 +357,6 @@ This can be made precise using the [Berry–Esseen theorem](https://en.wikipedia
 	$$
 
 This 3-standard-deviation rule is equivalent to the following conditions, which also imply the first rule above.
-
 $$
 {\displaystyle n>9\left({\frac {1-p}{p}}\right)\quad {\text{and}}\quad n>9\left({\frac {p}{1-p}}\right).}
 $$
@@ -424,37 +364,26 @@ $$
 \[Proof\]
 
 The rule ${\displaystyle np\pm 3{\sqrt {np(1-p)}}\in (0,n)}$ is totally equivalent to request that
-
 $$
 {\displaystyle np-3{\sqrt {np(1-p)}}>0\quad {\text{and}}\quad np+3{\sqrt {np(1-p)}}<n.}
 $$
-
  Moving terms around yields:
-
 $$
 {\displaystyle np>3{\sqrt {np(1-p)}}\quad {\text{and}}\quad n(1-p)>3{\sqrt {np(1-p)}}.}
 $$
-
  Since ${\displaystyle 0<p<1}$, we can apply the square power and divide by the respective factors ${\displaystyle np^{2}}$ and ${\displaystyle n(1-p)^{2}}$, to obtain the desired conditions:
-
 $$
 {\displaystyle n>9\left({\frac {1-p}{p}}\right)\quad {\text{and}}\quad n>9\left({\frac {p}{1-p}}\right).}
 $$
-
  Notice that these conditions automatically imply that ${\displaystyle n>9}$. On the other hand, apply again the square root and divide by 3,
-
 $$
 {\displaystyle {\frac {\sqrt {n}}{3}}>{\sqrt {\frac {1-p}{p}}}>0\quad {\text{and}}\quad {\frac {\sqrt {n}}{3}}>{\sqrt {\frac {p}{1-p}}}>0.}
 $$
-
  Subtracting the second set of inequalities from the first one yields:
-
 $$
 {\displaystyle {\frac {\sqrt {n}}{3}}>{\sqrt {\frac {1-p}{p}}}-{\sqrt {\frac {p}{1-p}}}>-{\frac {\sqrt {n}}{3}};}
 $$
-
  and so, the desired first rule is satisfied,
-
 $$
 {\displaystyle \left|{\sqrt {\frac {1-p}{p}}}-{\sqrt {\frac {p}{1-p}}}\,\right|<{\frac {\sqrt {n}}{3}}.}
 $$
@@ -464,13 +393,10 @@ $$
 \[Proof\]
 
 Assume that both values ${\displaystyle np}$ and ${\displaystyle n(1-p)}$ are greater than 9. Since ${\displaystyle 0<p<1}$, we easily have that
-
 $$
 {\displaystyle np\geq 9>9(1-p)\quad {\text{and}}\quad n(1-p)\geq 9>9p.}
 $$
-
  We only have to divide now by the respective factors ${\displaystyle p}$ and ${\displaystyle 1-p}$, to deduce the alternative form of the 3-standard-deviation rule:
-
 $$
 {\displaystyle n>9\left({\frac {1-p}{p}}\right)\quad {\text{and}}\quad n>9\left({\frac {p}{1-p}}\right).}
 $$
@@ -480,7 +406,6 @@ The following is an example of applying a [continuity correction](https://en.wik
 This approximation, known as [de Moivre–Laplace theorem](https://en.wikipedia.org/wiki/De_Moivre%E2%80%93Laplace_theorem "De Moivre–Laplace theorem"), is a huge time-saver when undertaking calculations by hand (exact calculations with large n are very onerous); historically, it was the first use of the normal distribution, introduced in [Abraham de Moivre](https://en.wikipedia.org/wiki/Abraham_de_Moivre "Abraham de Moivre") 's book *[The Doctrine of Chances](https://en.wikipedia.org/wiki/The_Doctrine_of_Chances "The Doctrine of Chances")* in 1738. Nowadays, it can be seen as a consequence of the [central limit theorem](https://en.wikipedia.org/wiki/Central_limit_theorem "Central limit theorem") since B(*n*, *p*) is a sum of n independent, identically distributed [Bernoulli variables](https://en.wikipedia.org/wiki/Bernoulli_distribution "Bernoulli distribution") with parameter p. This fact is the basis of a [hypothesis test](https://en.wikipedia.org/wiki/Hypothesis_test "Hypothesis test"), a "proportion z-test", for the value of p using *x* / *n*, the sample proportion and estimator of p, in a [common test statistic](https://en.wikipedia.org/wiki/Common_test_statistics "Common test statistics").[^35]
 
 For example, suppose one randomly samples n people out of a large population and ask them whether they agree with a certain statement. The proportion of people who agree will of course depend on the sample. If groups of n people were sampled repeatedly and truly randomly, the proportions would follow an approximate normal distribution with mean equal to the true proportion p of agreement in the population and with standard deviation
-
 $$
 {\displaystyle \sigma ={\sqrt {\frac {p(1-p)}{n}}}}
 $$
@@ -498,23 +423,19 @@ Concerning the accuracy of Poisson approximation, see Novak,[^40] ch. 4, and ref
 	$$
 	{\displaystyle {\frac {X-np}{\sqrt {np(1-p)}}}}
 	$$
-
 	 approaches the [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution "Normal distribution") with expected value 0 and [variance](https://en.wikipedia.org/wiki/Variance "Variance") 1. This result is sometimes loosely stated by saying that the distribution of X is [asymptotically normal](https://en.wikipedia.org/wiki/Asymptotic_normality "Asymptotic normality") with expected value 0 and [variance](https://en.wikipedia.org/wiki/Variance "Variance") 1. This result is a specific case of the [central limit theorem](https://en.wikipedia.org/wiki/Central_limit_theorem "Central limit theorem").
 
 ### Beta distribution
 
 The binomial distribution and beta distribution are different views of the same model of repeated Bernoulli trials. The binomial distribution is the [PMF](https://en.wikipedia.org/wiki/Probability_mass_function "Probability mass function") of k successes given n independent events each with a probability p of success. Mathematically, when *α* = *k* + 1 and *β* = *n* − *k* + 1, the beta distribution and the binomial distribution are related by a factor of *n* + 1:
-
 $$
 {\displaystyle \operatorname {Beta} (p;\alpha
 $$
 
 [Beta distributions](https://en.wikipedia.org/wiki/Beta_distribution "Beta distribution") also provide a family of [prior probability distributions](https://en.wikipedia.org/wiki/Prior_distribution "Prior distribution") for binomial distributions in [Bayesian inference](https://en.wikipedia.org/wiki/Bayesian_inference "Bayesian inference"):[^41]
-
 $$
 {\displaystyle P(p;\alpha ,\beta )={\frac {p^{\alpha -1}(1-p)^{\beta -1}}{\operatorname {Beta} (\alpha ,\beta )}}.}
 $$
-
  Given a uniform prior, the posterior distribution for the probability of success p given n independent events with k observed successes is a beta distribution.[^42]
 
 ## Computational methods

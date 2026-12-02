@@ -1,4 +1,4 @@
-﻿---
+---
 title: Quotient Ring
 source: https://www.bohrium.com/en/sciencepedia/feynman/keyword/factor_rings
 author:

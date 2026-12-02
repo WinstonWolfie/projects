@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Unending Violence of Vincent van Gogh
 source: https://www.youtube.com/watch?v=GgikYwXb55k
 author:
@@ -15,35 +15,22 @@ related:
 ![](https://www.youtube.com/watch?v=GgikYwXb55k)
 
 Find the full, uncensored versions of my essays and more at: https://horses.land/
-
 https://www.instagram.com/horses.ig/
 
 Sources:
-
 The Illness of Vincent van Gogh by Dietrich Blumer, M.D.
-
 A Reevaluation of the Death of Vincent van Gogh, by I. Kaufman Arenberg, MD, Vincent J.M. Di Maio, MD, and Michael M. Baden, MD
-
 Van Gogh: The Life, by Steven Naifeh and Gregory White
 
 Music:
-
 Be With Me - Eric Feinberg
-
 By the Lighthouse - Miles Avida
-
 Covered Bridge - American Legion
-
 Feeling Blessed - Eric Feinberg
-
 Immersion - Gavin Luke
-
 Mouvement II, Noir et Blanc - Franz Gordon
-
 The Farewell - Franz Gordon
-
 The Roundabout - Erasmus Talbot
-
 Walk Along the Lakeside - Franz Gordon
 
 ## Transcript

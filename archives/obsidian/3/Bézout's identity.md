@@ -5,25 +5,19 @@ Let $a$ and $b$ be integers with greatest common divisor $d.$ Then there exist i
 Given any nonzero integers a and b, let *S* = { *ax* + *by* | *x*, *y* ∈ **Z** and *ax* + *by* > 0}. The set S is nonempty since it contains either a or – *a* (with *x* = ±1 and *y* = 0). Since S is a nonempty set of positive integers, it has a minimum element *d* = *as* + *bt*, by the [well-ordering principle](https://en.wikipedia.org/wiki/Well-ordering_principle "Well-ordering principle"). To prove that d is the greatest common divisor of a and b, it must be proven that d is a common divisor of a and b, and that for any other common divisor c, one has *c* ≤ *d*.
 
 The [Euclidean division](https://en.wikipedia.org/wiki/Euclidean_division "Euclidean division") of a by d may be written as
-
 $$
 {\displaystyle a=dq+r\quad {\text{with}}\quad 0\leq r<d.}
 $$
-
  The remainder r is in *S* ∪ {0}, because
-
 $$
 {\displaystyle {\begin{aligned}r&=a-qd\\&=a-q(as+bt)\\&=a(1-qs)-bqt.\end{aligned}}}
 $$
-
  Thus r is of the form *ax* + *by*, and hence *r* ∈ *S* ∪ {0}. However, 0 ≤ *r* < *d*, and d is the smallest positive integer in S: the remainder r can therefore not be in S, making r necessarily 0. This implies that d is a divisor of a. Similarly d is also a divisor of b, and therefore d is a common divisor of a and b.
 
 Now, let c be any common divisor of a and b; that is, there exist u and v such that *a* = *cu* and *b* = *cv*. One has thus
-
 $$
 {\displaystyle {\begin{aligned}d&=as+bt\\&=cus+cvt\\&=c(us+vt).\end{aligned}}}
 $$
-
  That is, c is a divisor of d. Since *d* > 0, this implies *c* ≤ *d*.
 
 ### In logic symbols

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Every Reason Your Commute RUINS Your Life Explained in 8 Minutes
 source: https://www.youtube.com/watch?v=o7BktmYMWLw
 author:
@@ -34,37 +34,24 @@ LIFE QUALITY: Why humans never adapt to bad commutes and how it colors your enti
 How long is your daily commute? Do you think it's worth it? Share your story in the comments below!
 
 𝗖𝗛𝗘𝗖𝗞 𝗢𝗨𝗧 𝗢𝗧𝗛𝗘𝗥 𝗣𝗢𝗣𝗨𝗟𝗔𝗥 𝗩𝗜𝗗𝗘𝗢𝗦;
-
 Urban Planning Lessons | Urban Design and City Planning Info
-
 ↪ https://www.youtube.com/playlist?list=PLO5PaPVyUlAkfchYuUU2fV\_3\_9Z9\_-\_sR
 
 Every WORST Designed US City Explained in 9 Minutes
-
 ↪ https://youtu.be/I7OrDaQKZFc
 
 Every Insanely Well Designed Cities Explained in 8 Minutes
-
 ↪ https://youtu.be/ZJD-2vm0EPE
 
 \-TIMESTAMPS-
-
 00:00 Time Theft
-
 01:03 Health Damage
-
 02:11 Family Impact
-
 03:19 Career Limits
-
 04:25 Financial Drain
-
 05:31 Mental Health
-
 06:31 Social Isolation
-
 07:40 Life Quality Reduction
-
 08:52 Outro
 
 If you'd like to support this channel and its mission to make urban planning knowledge accessible for everyone, you can join our "Planning Office" via the 'Join' button! 🤝 You can also offer one-time support using the 'Super Thanks' feature below the video and be featured on the 'Thank You Board' at the end of the video, just like all our supporters. 🙏

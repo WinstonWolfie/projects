@@ -1,4 +1,4 @@
-﻿---
+---
 title: Moral letters to Lucilius/Letter 95 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_95
 author:
@@ -24,13 +24,9 @@ Don’t ask for what you’ll wish you hadn’t got.
 Furthermore, many arts, aye and the most liberal of them all, have their special doctrines, and not mere precepts of advice—the medical profession, for example. There are the different schools of Hippocrates, of Asclepiades, of Themison.[^6] <sup><b>10.</b></sup> And besides, no art that concerns itself with theories can exist without its own doctrines; the Greeks call them *dogmas*, while we Romans may use the term “doctrines,” or “tenets,” or “adopted principles,” [^7] —such as you will find in geometry or astronomy. But philosophy is both theoretic and practical; it contemplates and at the same time acts. You are indeed mistaken if you think that philosophy offers you nothing but worldly assistance; her aspirations are loftier than that. She cries: “I investigate the whole universe, nor am I content, keeping myself within a mortal dwelling, to give you favourable or unfavourable advice. Great matters invite and such as are set far above you. In the words of Lucretius:[^8]
 
 <sup><b>11.</b></sup> To thee shall I reveal the ways of heaven
-
 And the gods, spreading before thine eyes
-
 The atoms,—whence all things are brought to birth,
-
 Increased, and fostered by creative power,
-
 And eke their end when Nature casts them off.
 
 Philosophy, therefore, being theoretic, must have her doctrines. <sup><b>12.</b></sup> And why? Because no man can duly perform right actions except one who has been entrusted with reason, which will enable him, in all cases, to fulfil all the categories of duty. These categories he cannot observe unless he receives precepts for every occasion, and not for the present alone. Precepts by themselves are weak and, so to speak, rootless if they be assigned to the parts and not to the whole. It is the doctrines which will strengthen and support us in peace and calm, which will include simultaneously the whole of life and the universe in its completeness. There is the same difference between philosophical doctrines and precepts as there is between elements and members;[^9] the latter depend upon the former, while the former are the source both of the latter and of all things.
@@ -66,7 +62,6 @@ When people sit by the bedsides of their sick friends, we honour their motives. 
 <sup><b>50.</b></sup> The first way to worship the gods is to believe in the gods; the next to acknowledge their majesty, to acknowledge their goodness without which there is no majesty. Also, to know that they are supreme commanders in the universe, controlling all things by their power and acting as guardians of the human race, even though they are sometimes unmindful of the individual. They neither give nor have evil but they do chasten and restrain certain persons and impose penalties, and sometimes punish by bestowing that which seems good outwardly. Would you win over the gods? Then be a good man. Whoever imitates them, is worshipping them sufficiently. <sup><b>51.</b></sup> Then comes the second problem,—how to deal with men. What is our purpose? What precepts do we offer? Should we bid them refrain from bloodshed? What a little thing it is not to harm one whom you ought to help! It is indeed worthy of great praise, when man treats man with kindness! Shall we advise stretching forth the hand to the shipwrecked sailor, or pointing out the way to the wanderer, or sharing a crust with the starving? Yes, if I can only tell you first everything which ought to be afforded or withheld; meantime, I can lay down for mankind a rule, in short compass, for our duties in human relationships: <sup><b>52.</b></sup> [[membra sumus corporis magni]] <sup><b>53.</b></sup> Let this verse be in your heart and on your lips:
 
 I am a man; and nothing in man’s lot
-
 Do I deem foreign to me.[^25]
 
 Let us possess things in common; for birth is ours in common. Our relations with one another are like a stone arch, which would collapse if the stones did not mutually support each other, and which is upheld in this very way.
@@ -82,21 +77,13 @@ But reason is not satisfied by obvious facts; its higher and nobler function is 
 <sup><b>65.</b></sup> Posidonius holds that not only precept-giving (there is nothing to prevent my using this word), but even persuasion, consolation, and encouragement, are necessary. To these he adds the *investigation of causes* (but I fail to see why I should not dare to call it *aetiology*, since the scholars who mount guard over the Latin language thus use the term as having the right to do so). He remarks that it will also be useful to illustrate each particular virtue; this science Posidonius calls *ethology*, while others call it *characterization*.[^30] It gives the signs and marks which belong to each virtue and vice, so that by them distinction may be drawn between like things. <sup><b>66.</b></sup> Its function is the same as that of precept. For he who utters precepts says: “If you would have self-control, act thus and so!” He who illustrates, says “The man who acts thus and so, and refrains from certain other things, possesses self-control.” If you ask what the difference here is, I say that the one gives the precepts of virtue, the other its embodiment. These illustrations, or, to use a commercial term, these *samples*, have, I confess, a certain utility; just put them up for exhibition well recommended, and you will find men to copy them. <sup><b>67.</b></sup> Would you, for instance, deem it a useful thing to have evidence given you by which you may recognize a thoroughbred horse, and not be cheated in your purchase or waste your time over a low-bred animal?[^31] But how much more useful it is to know the marks of a surpassingly fine soul—marks which one may appropriate from another for oneself!
 
 <sup><b>68.</b></sup> Straightway the foal of the high-bred drove, nursed up in the pastures,
-
 Marches with spirited step, and treads with a delicate motion;
-
 First on the dangerous pathway and into the threatening river,
-
 Trusting himself to the unknown bridge, without fear at its creakings,
-
 Neck thrown high in the air, and clear-cut head, and a belly
-
 Spare, back rounded, and breast abounding in courage and muscle.
-
 He, when the clashing of weapons is heard to resound in the distance,
-
 Leaps from his place, and pricks up his ears, and all in a tremble
-
 Pours forth the pent-up fire that lay close-shut in his nostrils.[^32]
 
 <sup><b>69.</b></sup> Vergil’s description, though referring to something else, might perfectly well be the portrayal of a brave man; at any rate, I myself should select no other simile for a hero. If I had to describe Cato, who was unterrified amid the din of civil war, who was first to attack the armies that were already making for the Alps, who plunged face-forward into the civil conflict, this is exactly the sort of expression and attitude which I should give him. <sup><b>70.</b></sup> Surely none could “march with more spirited step” than one who rose against Caesar and Pompey at the same time and, when some were supporting Caesar’s party and others that of Pompey, issued a challenge to both leaders,[^33] thus showing that the republic also had some backers. For it is not enough to say of Cato “without fear at its creakings.” Of course he is not afraid! He does not quail before real and imminent noises; in the face of ten legions, Gallic auxiliaries, and a motley host of citizens and foreigners, he utters words fraught with freedom, encouraging the Republic not to fail in the struggle for freedom, but to try all hazards; he declares that it is more honourable to fall into servitude than to fall in line with it. <sup><b>71.</b></sup> What force and energy are his! What confidence he displays amid the general panic! He knows that he is the only one whose standing is not in question, and that men do not ask whether Cato is free, but whether he is still *among* the free. Hence his contempt for danger and the sword. What a pleasure it is to say, in admiration of the unflinching steadiness of a hero who did not totter when the whole state was in ruins:

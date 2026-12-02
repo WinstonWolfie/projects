@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Gaussian rational"
 source: "https://en.wikipedia.org/wiki/Gaussian_rational"
 author:

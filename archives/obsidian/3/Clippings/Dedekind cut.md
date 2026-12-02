@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Dedekind cut"
 source: "https://en.wikipedia.org/wiki/Dedekind_cut"
 author:

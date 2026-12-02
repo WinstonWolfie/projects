@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Last True Hermit Was Alone for 27 Years
 source: https://www.theatlantic.com/video/index/610459/north-pond-hermit/
 author:

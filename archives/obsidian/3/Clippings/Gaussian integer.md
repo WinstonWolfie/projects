@@ -1,4 +1,4 @@
-﻿---
+---
 title: Gaussian integer
 source: https://en.wikipedia.org/wiki/Gaussian_integer
 author:

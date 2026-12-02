@@ -1,4 +1,4 @@
-﻿---
+---
 title: Axiom of extensionality
 source: https://en.wikipedia.org/wiki/Axiom_of_extensionality
 author:
@@ -16,11 +16,9 @@ The **axiom of extensionality**,[^4] [^5] also called the **axiom of extent**,[^
 The term *[extensionality](https://en.wikipedia.org/wiki/Extensionality "Extensionality")*, as used in *'axiom of extensionality'* has its roots in [logic](https://en.wikipedia.org/wiki/Logic "Logic"). An [intensional definition](https://en.wikipedia.org/wiki/Intensional_definition "Intensional definition") describes the [necessary and sufficient](https://en.wikipedia.org/wiki/Necessary_and_sufficient "Necessary and sufficient") conditions for a term to apply to an object. For example: "An [even number](https://en.wikipedia.org/wiki/Even_number "Even number") is an [integer](https://en.wikipedia.org/wiki/Integer "Integer") that is [divisible](https://en.wikipedia.org/wiki/Divisible "Divisible") by 2." An extensional definition instead lists all objects where the term applies. For example: "An even number is any one of the following integers: 0, 2, 4, 6, 8..., -2, -4, -6, -8..." In logic, the [extension](https://en.wikipedia.org/wiki/Extension_(logic) "Extension (logic)") of a [predicate](https://en.wikipedia.org/wiki/Predicate_(mathematical_logic) "Predicate (mathematical logic)") is the set of all things for which the predicate is true.[^10]
 
 The logical term was introduced to set theory in 1893, [Gottlob Frege](https://en.wikipedia.org/wiki/Gottlob_Frege "Gottlob Frege") attempted to use this idea of an extension formally in his *[Basic Laws of Arithmetic](https://en.wikipedia.org/wiki/Basic_Laws_of_Arithmetic?action=edit&redlink=1 "Basic Laws of Arithmetic (page does not exist)")* (German: *Grundgesetze der Arithmetik*),[^11] [^12] where, if ${\displaystyle F}$ is a predicate, its extension (German: *Umfang*) ${\displaystyle \varepsilon F},$ is the set of all objects satisfying ${\displaystyle F}.$[^13] For example if ${\displaystyle F(x)}$ is "x is even" then ${\displaystyle \varepsilon F}$ is the set ${\displaystyle \{\cdots ,-4,-2,0,2,4,\cdots \}}.$ In his work, he defined his infamous *[Basic Law V](https://en.wikipedia.org/wiki/Basic_Law_V "Basic Law V")* as:[^14]
-
 $$
 {\displaystyle \varepsilon F=\varepsilon G\equiv \forall x(F(x)\equiv G(x))}
 $$
-
  Stating that if two predicates have the same extensions (they are satisfied by the same set of objects) then they are logically equivalent, however, it was determined later that this axiom led to [Russell's paradox](https://en.wikipedia.org/wiki/Russell's_paradox "Russell's paradox"). The first explicit statement of the modern axiom of extensionality was in 1908 by [Ernst Zermelo](https://en.wikipedia.org/wiki/Ernst_Zermelo "Ernst Zermelo") in a paper on the [well-ordering theorem](https://en.wikipedia.org/wiki/Well-ordering_theorem "Well-ordering theorem"), where he presented the first axiomatic set theory, now called [Zermelo set theory](https://en.wikipedia.org/wiki/Zermelo_set_theory "Zermelo set theory"), which became the basis of modern set theories.[^15] The specific term for "Extensionality" used by Zermelo was "Bestimmtheit". The specific English term "extensionality" only became common in mathematical and logical texts in the 1920s and 1930s,[^16] particularly with the formalization of logic and set theory by figures like [Alfred Tarski](https://en.wikipedia.org/wiki/Alfred_Tarski "Alfred Tarski") and [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann "John von Neumann").
 
 ## In ZF set theory

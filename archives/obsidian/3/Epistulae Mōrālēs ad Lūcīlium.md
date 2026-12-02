@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Epistulae Morales
   - Moral Letters

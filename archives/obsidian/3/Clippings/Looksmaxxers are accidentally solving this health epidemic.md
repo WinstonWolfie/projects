@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Looksmaxxers are accidentally solving this health epidemic"
 source: "https://www.youtube.com/watch?v=lz6FLIgzFps"
 author:
@@ -16,21 +16,13 @@ Go to https://DrinkLMNT.com/WhatIveLearned to get a sampler pack with any purcha
 Correction: 36:30 - 1mm per day is a mistake. It's 1/8th mm per day with the biobloc.
 
 NAVIGATION
-
 00:00 - Solving the Pugification of Humans
-
 09:50 - What if you need a better skull, not a better routine
-
 13:51 - How did we get here?
-
 19:44 - Solution #1 , clear out stuff
-
 21:05 - Solution #2, split your skull
-
 26:44 - Solution #3 , rearrange your bones
-
 30:22 - Solution #4, remodel your bones?
-
 40:00 - What am I going to do?
 
 As mentioned in the video, none of this is medical advice. Unsurprisingly, drilling a piece of metal into your bone and forcibly splitting your upper jaw bone can have complications. Surgically cutting your mandible and upper jaw and repositioning them with titanium plates can also have complications. A thorough investigation and consultations with professionals in this space is the first place to start if either of these procedures sound helpful to you. @JawHacks is a great place to start. You'll find testimonials but also cautionary tales that are worth checking out.

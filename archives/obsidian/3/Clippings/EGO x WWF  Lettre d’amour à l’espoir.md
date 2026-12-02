@@ -1,4 +1,4 @@
-﻿---
+---
 title: "EGO x WWF : Lettre d’amour à l’espoir"
 source: https://www.youtube.com/watch?v=WSbeMZlz61k
 author:
@@ -19,37 +19,23 @@ Les populations d'animaux sauvages ont décliné de 73 % en moyenne depuis 1970 
 🔗 Retrouvez le Rapport Planète Vivante 2026 : Insérer lien de ici
 
 Crédits :
-
 Recherches, écriture, voix, montage : Ego / / ego\_yt
-
 Production : Clara Tessier / / clara.muthos
-
 Motion Design : Lucas Perez / / levilllageois
-
 Sound Design : Opus June / / opusjune
-
 Miniature : Ego, Clara Tessier
 
 Sources :
-
 02:39 — Marge Brigadier, « Sea Otter Eats a Sea Urchin », YouTube, 21 mai 2019.
-
 • Sea Otter Eats a Sea Urchin
-
 03:01 — William Wells, « Otter Hunting », Harper's New Monthly Magazine, octobre 1856. Oregon Folklife Program, CN 022253.
-
 07:24 — Bell Laboratories, « The Bell Solar Battery », AT&T Archives, 1956.
-
 08:07 — Marge Brigadier, « Young Otter Eats a Sea Urchin », YouTube, 16 septembre 2020.
-
 • Young Otter Eats a Sea Urchin
 
 Engagez-vous avec WWF France !
-
 🐋 Signez la pétition Urgence baleines pour sauver les baleines de méditerrannée : https://www.wwf.fr/petition/sauver-le...
-
 🌱 Faites un don : https://faireundon.wwf.fr/don/~mon-don
-
 🐼 Découvrez notre site : https://www.wwf.fr/
 
 ## Transcription

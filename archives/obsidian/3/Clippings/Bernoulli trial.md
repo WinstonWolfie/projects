@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Bernoulli trial"
 source: "https://en.wikipedia.org/wiki/Bernoulli_trial"
 author:
@@ -31,7 +31,6 @@ Success and failure are in this context labels for the two outcomes, and should 
 ## Preliminary
 
 Suppose there exists an experiment consisting of independently repeated trials, each of which has only two possible outcomes; called experimental Bernoulli trials. The collection of ${\displaystyle n}$ experimental realizations of success (1) and failure (0) will be defined by a Bernoulli random variable: ${\displaystyle bX_{r}|==>{x:bX_{r}==f(bX_{r}=x)::[x=1,x=0;;(p,p-1)]}}$
-
 | ${\displaystyle p=total_{1}/n}$
 
 Let ${\displaystyle p}$ be the probability of success in a Bernoulli trial, and ${\displaystyle q}$ be the probability of failure. Then the probability of success and the probability of failure sum to one, since these are complementary events: "success" and "failure" are [mutually exclusive](https://en.wikipedia.org/wiki/Mutually_exclusive "Mutually exclusive") and [exhaustive](https://en.wikipedia.org/wiki/Collectively_exhaustive_events "Collectively exhaustive events"). Thus, one has the following relations:

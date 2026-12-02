@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Field extension"
 source: "https://en.wikipedia.org/wiki/Field_extension"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - supermemo.wiki Discord
 related:

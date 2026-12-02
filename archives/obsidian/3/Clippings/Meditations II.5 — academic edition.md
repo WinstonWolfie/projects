@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.5 — academic edition
 source: https://readaurelius.org/passage/2/5
 author:

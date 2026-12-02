@@ -332,15 +332,11 @@ La troisième partie est nécessaire à cause de la seconde, la seconde à cause
 En toute occasion aie présentes à l’esprit ces pensées:
 
 Conduis-moi, Jupiter, et toi, Destinée,
-
 En quelque lieu que vous ayez fixé ma place,
-
 Je vous suivrai sans hésitation; si je refusais,
-
 Je serais coupable, et je ne vous en suivrais pas moins [^109].
 
 « Quiconque sait céder à la nécessité,
-
 Nous le tenons pour sage et pour savant dans les choses divines [^110]. »
 
 « Ô Criton, s’il plaît ainsi aux dieux, qu’il en soit ainsi! »
@@ -454,7 +450,6 @@ Comparer un beau passage de Sénèque (*epist.* 81); Si gratum esse non licebit,
 [^52]: Perse, i, 70:
 
 *Scire tuum nihil est, nisi te scire hoc sciat alter!*
-
 *At pulchrum est digito monstrari et diceri: Hic est!*
 
 [^53]: Voir, dans les *Éclaircissements*, le chapitre d’Épictète sur l’amitié et les véritables amis.
@@ -522,7 +517,6 @@ D’après la fable, il est vrai, cet homme ne pouvait guère arracher son ami �
 [^82]: Le sage stoïcien ne doit s’étonner de rien: s’étonner, ce serait se troubler; s’étonner d’une chose extérieure, ce serait s’abaisser devant elle et perdre son indépendance; on connaît les vers d’Horace:
 
 Nil admirari prope res una…
-
 Solaque quæ possit facere et servare beatum.
 
 [^83]: On sait le rôle des lectures publiques à Rome et dans l’antiquité: les anciens, n’ayant point l’imprimerie, la remplaçaient comme ils pouvaient; du reste, les lectures publiques ont leur analogue dans nos conférences. — « On louait une salle, on y disposait des banquettes, on faisait courir des annonces, on lançait ses esclaves par la ville pour inviter les amateurs, puis, le grand jour venu, le poëte (ou tout autre genre d’écrivain) montait sur l’estrade, bien peigné, avec une belle robe blanche, un grand rubis au doigt, et, après avoir adouci sa voix par une gorgée de boisson onctueuse, il lisait ses vers d’un œil tendre et mourant. « Voyez maintenant, dit Perse, nos grands niais de « Romains se pâmer d’aise, pousser de petits cris de volupté à mesure que la tirade, avance, les pénètre et chatouille leurs sens.» L’admiration est si vive et si bruyante, que le poëte lui-même, confus de plaisir et tout rougissant, est obligé d’y mettre un terme en disant: C’est assez! « Et c’est pour cela, s’écrie Perse, que tu sèches et pâlis sur les livres! Où en sommes-nous? *En pallor seniumque, o mores*! » Bien plus, ces louanges sont en quelque sorte achetées: on ne les donne pas, on les vend. Les applaudisseurs sont des convives, de pauvres clients que l’amphitryon poëte nourrit et habille. « Vous servez sur votre table quelque mets délicat, vous donnez un manteau usé à un de vos clients transis, et puis vous dites: J’aime la vérité, dites-moi la vérité sur mes vers. Eh! comment le peuvent-ils? » (V. Martha, *Les moralistes sous l’empire romain, Perse*.)
@@ -580,7 +574,6 @@ Cette idée stoïcienne de la charité et du pardon des injures dérive trop de 
 [^104]: Les moralistes anciens reviennent sans cesse sur ce sujet: ne rien remettre au lendemain. Tout ce qui est en notre pouvoir est aussi bien en notre pouvoir aujourd’hui que demain. Le remettre à demain, c’est donc se créer pour aujourd’hui un obstacle, c’est enchaîner sa liberté. Aussi, dit ailleurs Épictète, « ce qu’on peut différer utilement, on peut plus utilement encore l’abandonner. » — « Nous ne vivons pas, dit énergiquement Sénèque, nous nous préparons à vivre; nous différons toutes choses; *non vivunt, sed* *victuri sunt; omnia differunt*. » — Et le poëte stoïcien Perse: « — Je le ferai demain, dites-vous? — Vous ferez demain comme aujourd’hui. — Quoi! c’est un grand don pour toi que de m’accorder un jour? — Mais quand, ce jour passé, l’autre aurore viendra, déjà nous aurons consumé demain devenu hier; et voilà qu’un autre demain poussera devant lui nos années, sans que nous puissions jamais l’atteindre:
 
 *Jam cras hesternum consumpsimus, aliud cras*
-
 *Egerit hos annos, et semper paulum erit ultra.*
 
 [^105]: La morale pratique, qui déduit des théorèmes moraux les règles de la conduite.

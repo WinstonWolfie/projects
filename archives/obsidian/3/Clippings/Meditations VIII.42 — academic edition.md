@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations VIII.42 — academic edition
 source: https://readaurelius.org/passage/8/42
 author:

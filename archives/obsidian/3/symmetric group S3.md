@@ -1,4 +1,4 @@
-﻿---
+---
 mathLink: $\mathrm{S}_3$
 ---
 $\mathrm{S}_3$ is the first nonabelian [[symmetric group]]. It is isomorphic to the [[dihedral group of order 6]], the group of reflection and rotation symmetries of an [equilateral triangle](https://en.wikipedia.org/wiki/Equilateral_triangle "Equilateral triangle"), since these symmetries permute the three vertices of the triangle.

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Plaidoyer pour l'altruisme | Matthieu Ricard | TEDxParis
 source: https://www.youtube.com/watch?v=-BnSRVqKZ6g
 author:
@@ -14,13 +14,10 @@ tags:
 ![](https://www.youtube.com/watch?v=-BnSRVqKZ6g)
 
 Filmé à TEDxParis le 28 novembre 2013 à la Gaîté Lyrique. Plus d'interventions sur http://tedxparis.com/
-
 Matthieu Ricard, est un moine bouddhiste, interprète du Dalaï Lama, auteur, traducteur, photographe et fondateur de l'association Karuna-Shechen qui développe plus de 130 projets éducatifs, médicaux et sociaux pour les populations déshéritées de la région himalayenne. Après un voyage en Inde en 1967 où il rencontre de grands maîtres spirituels tibétains, il termine son doctorat en génétique cellulaire en 1972 et part s'installer définitivement dans la région de l'Himalaya. Riche de sa double culture spirituelle et scientifique, cosignataire de plusieurs publications scientifiques Matthieu Ricard est membre de l'Institut Mind and Life où il contribue à l'étude des bienfaits de la méditation sur le cerveau.
 
 Rejoignez nous sur les réseaux sociaux :
-
 https://www.facebook.com/TEDxParis
-
 https://twitter.com/TEDxParis
 
 ## Transcript

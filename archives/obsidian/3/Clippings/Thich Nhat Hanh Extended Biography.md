@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Thich Nhat Hanh: Extended Biography"
 source: https://plumvillage.org/about/thich-nhat-hanh/biography/thich-nhat-hanh-full-biography
 author:

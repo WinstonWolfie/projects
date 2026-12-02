@@ -1,4 +1,4 @@
-﻿---
+---
 title: Modular arithmetic
 source: https://en.wikipedia.org/wiki/Modular_arithmetic
 author:
@@ -37,29 +37,22 @@ ${\displaystyle a\equiv b{\pmod {m}}.}$
 The parentheses mean that (mod *m*) applies to the entire equation, not just to the right-hand side (here, b).
 
 This notation is not to be confused with the notation *b* mod *m* or (*b* mod *m*) (without parentheses immediately before "mod"), which refers to the remainder of *b* when divided by *m*, known as the [modulo](https://en.wikipedia.org/wiki/Modulo "Modulo") operation; that is, *b* mod *m* denotes the unique integer r such that 0 ≤ *r* < *m* and *r* ≡ *b* (mod *m*). So, the relation
-
 $$
 {\displaystyle a\equiv b{\pmod {m}}}
 $$
-
  must be read
-
 $$
 {\displaystyle (a\equiv b){\bmod {m}},}
 $$
-
  and is equivalent with
-
 $$
 {\displaystyle a{\bmod {m}}=b{\bmod {m}}.}
 $$
 
 The congruence relation *a* ≡ *b* (mod *m*) may be rewritten as
-
 $$
 {\displaystyle \exists k\in \mathbb {Z} \quad a=km+b,}
 $$
-
  explicitly showing its relationship with [Euclidean division](https://en.wikipedia.org/wiki/Euclidean_division "Euclidean division"). However, the *b* here need not be the remainder in the division of *a* by *m*. Rather, *a* ≡ *b* (mod *m*) asserts that *a* and *b* have the same [remainder](https://en.wikipedia.org/wiki/Remainder "Remainder") when divided by *m*. That is,
 
 *a* = *p m* + *r*,

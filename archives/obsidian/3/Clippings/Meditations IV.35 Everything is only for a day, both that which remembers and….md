@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Meditations IV.35: "Everything is only for a day, both that which remembers and…"'
 source: https://readaurelius.org/passage/4/35
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Le biais qui te rend plus attachant"
 source: "https://www.youtube.com/watch?v=et5F7rFOAo0"
 author:
@@ -20,41 +20,27 @@ En fait, la question est plutôt : pourquoi ai-je autant confiance en des person
 Et si on essayait de l'utiliser pour être mieux apprécié ?
 
 Bon visionnage !
-
 \---
 
 🎬 Tu veux créer des vidéos sur YouTube ? Prends contact avec moi 👇
-
 https://tally.so/r/OD2rbg
 
 Au passage, si tu souhaites soutenir mon travail, tu peux m'aider ici :
-
 https://buymeacoffee.com/gnooki
-
 D'avance merci 🙏
-
 \---
 
 📸 Insta :
-
 https://www.instagram.com/gnooki8/
-
 🎥 Tiktok :
-
 https://www.tiktok.com/@gnooki2?is\_from\_webapp=1&sender\_device=pc
-
 👾 Discord :
-
 https://discord.gg/yBmbTwuBP7
-
 ✉️ Mail :
-
 gnooki.pro@gmail.com
-
 \---
 
 Ecriture, recherches, miniature : moi-même
-
 Montage : Samantha Friedrich - https://sl1nk.com/mun7wab
 
 ## Transcript

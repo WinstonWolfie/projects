@@ -1,6 +1,6 @@
 The term domain, according to [[Wolfram MathWorld]], has (at least) three different meanings.
 
-Mostly commonly, it's said to describe the set of values $D$ for which a [[Function]] is defined.
+Mostly commonly, it's said to describe the set of values $D$ for which a [[function]] is defined.
 
 Wolfram adds:
 

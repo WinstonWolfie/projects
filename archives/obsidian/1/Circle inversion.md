@@ -3,5 +3,4 @@ The concept of circle inversion appears frequently in triangles, conic sections,
 In ellipses and hyperbolas, a circle can be construed to show the inversion.
 
 ![[Ellipse construction of a directrix.jpg]]
-
 ![[Hyperbola circle inversion.jpg]]

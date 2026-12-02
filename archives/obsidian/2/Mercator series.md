@@ -24,4 +24,4 @@ $$
 \ln 2 = \sum_{k=1}^\infty \frac{(-1)^{k+1}}{k},
 $$
 
-also known as the [[Alternating harmonic series]].
+also known as the [[alternating harmonic series]].

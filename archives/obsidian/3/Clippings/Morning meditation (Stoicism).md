@@ -1,4 +1,4 @@
-﻿---
+---
 title: Morning meditation
 source: https://readaurelius.org/exercise/morning-meditation
 author:

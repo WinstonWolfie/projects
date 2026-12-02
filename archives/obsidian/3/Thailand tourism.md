@@ -1,4 +1,4 @@
-﻿---
+---
 wikivoyage: https://en.wikivoyage.org/wiki/Thailand
 created: 2026-09-12
 tags:

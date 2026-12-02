@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The Best hostels in Asia: Southeast Asia tops and flops"
 source: https://www.emmasdaydream.com/blog/the-best-hostels-in-asia
 author:

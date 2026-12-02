@@ -1,4 +1,4 @@
-﻿---
+---
 title: "A 97-Year-Old Philosopher Ponders Life and Death: 'What Is the Point?'"
 source: https://www.theatlantic.com/video/index/604840/being-97/
 author:

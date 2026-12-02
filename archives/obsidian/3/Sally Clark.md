@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/Sally_Clark
 created: 2026-09-18
 clipping: "[[Clippings/Sally Clark]]"

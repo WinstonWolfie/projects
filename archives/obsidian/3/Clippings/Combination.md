@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Combination"
 source: "https://en.wikipedia.org/wiki/Combination"
 author:
@@ -100,7 +100,6 @@ $$
 $$
 
 Alternatively, one may use the formula in terms of factorials and cancel the factors in the numerator against parts of the factors in the denominator, after which only multiplication of the remaining factors is required:
-
 $$
 {\displaystyle {\begin{alignedat}{2}{\binom {52}{5}}&={\frac {52!}{5!47!}}\\[5pt]&={\frac {52\times 51\times 50\times 49\times 48\times {\cancel {47!}}}{5\times 4\times 3\times 2\times {\cancel {1}}\times {\cancel {47!}}}}\\[5pt]&={\frac {52\times 51\times 50\times 49\times 48}{5\times 4\times 3\times 2}}\\[5pt]&={\frac {(26\times {\cancel {2}})\times (17\times {\cancel {3}})\times (10\times {\cancel {5}})\times 49\times (12\times {\cancel {4}})}{{\cancel {5}}\times {\cancel {4}}\times {\cancel {3}}\times {\cancel {2}}}}\\[5pt]&={26\times 17\times 10\times 49\times 12}\\[5pt]&=2{,}598{,}960.\end{alignedat}}}
 $$
@@ -172,7 +171,6 @@ As with binomial coefficients, there are several relationships between these mul
 $$
 {\displaystyle \left(\!\!{\binom {n}{k}}\!\!\right)=\left(\!\!{\binom {k+1}{n-1}}\!\!\right).}
 $$
-
  This identity follows from interchanging the stars and bars in the above representation.[^13]
 
 ### Example of counting multisubsets

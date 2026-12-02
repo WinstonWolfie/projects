@@ -1,4 +1,4 @@
-﻿---
+---
 mathLink: $\mathrm{S}_4$
 ---
 ![[Cayley-graph-of-S4.webp|289]]

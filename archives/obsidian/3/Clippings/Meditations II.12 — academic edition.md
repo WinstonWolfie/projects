@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.12 — academic edition
 source: https://readaurelius.org/passage/2/12
 author:

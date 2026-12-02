@@ -1,4 +1,4 @@
-﻿---
+---
 title: "I Was Almost A School Shooter | Aaron Stark | TEDxBoulder"
 source: "https://www.youtube.com/watch?v=azRl1dI-Cts&t=322s"
 author:

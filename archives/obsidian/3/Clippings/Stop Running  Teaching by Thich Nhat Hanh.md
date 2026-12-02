@@ -1,4 +1,4 @@
-﻿---
+---
 title: Stop Running | Teaching by Thich Nhat Hanh
 source: https://www.youtube.com/watch?v=Qch5ISD9Bxo
 author:
@@ -17,25 +17,17 @@ tags:
 This short film available on the FREE Plum Village App ➛ https://link.plumvillage.app/Pt4c is part of a new series of videos - Wake Up films - inspired by the spiritual teachings of Plum Village.
 
 \-------
-
 CREDITS
-
 ✩ Teachings by Thich Nhat Hanh (excerpt from a talk originally recorded on 2004.02.01)
-
 ✩ Directed and edited by Miguel Sánchez
-
 ✩ Filmed in Upper Hamlet, Plum Village France
-
 ✩ Co-produced by Plum Village App ➛ https://plumvillage.app and earth.fm ➛ https://earth.fm (2024)
-
 ✩ Length: 8 minutes and 55 seconds
 
 \-------
-
 🎬 Browse our collection of short films ➛ https://web.plumvillage.app/resources/short-films
 
 \-------
-
 This is one of the many short films included in the (completely free) Plum Village App ➛ https://plumvillage.app Enjoy! 🙏
 
 Help us caption and translate this video: https://web.plumvillage.app/subs?yt=Qch5ISD9Bxo

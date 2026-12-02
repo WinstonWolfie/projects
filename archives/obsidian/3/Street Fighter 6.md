@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - SF6
 game-series:

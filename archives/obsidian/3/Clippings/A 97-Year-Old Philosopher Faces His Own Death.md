@@ -1,4 +1,4 @@
-﻿---
+---
 title: A 97-Year-Old Philosopher Faces His Own Death
 source: https://www.youtube.com/watch?v=qX6NztnPU-4&t=25s
 author:

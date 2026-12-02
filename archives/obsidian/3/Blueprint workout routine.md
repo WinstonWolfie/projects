@@ -1,4 +1,4 @@
-﻿---
+---
 source: https://app.routines.club/blogs/workouts/bryan-johnson-workout-routine
 created: 2026-09-06
 ---

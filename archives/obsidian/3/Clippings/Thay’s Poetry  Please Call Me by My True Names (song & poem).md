@@ -1,4 +1,4 @@
-﻿---
+---
 title: Thay’s Poetry / Please Call Me by My True Names (song & poem)
 source: https://plumvillage.org/articles/please-call-me-by-my-true-names-song-poem
 author:

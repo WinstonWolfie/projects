@@ -1,4 +1,4 @@
-﻿---
+---
 title: Every Cities Skylines Pro Tip From a REAL Urban Planner Explained in 9 Minutes
 source: https://www.youtube.com/watch?v=qClfyb-rXt4
 author:
@@ -31,37 +31,24 @@ Water Base: The most overlooked Cities: Skylines guide to infrastructure. Learn 
 Staged Growth: The ultimate strategy for starting a city without going bankrupt. Learn the Urban Planning principle of staged growth to manage your budget and services like a pro.
 
 𝗖𝗛𝗘𝗖𝗞 𝗢𝗨𝗧 𝗢𝗧𝗛𝗘𝗥 𝗣𝗢𝗣𝗨𝗟𝗔𝗥 𝗩𝗜𝗗𝗘𝗢𝗦;
-
 Urban Planning Lessons | Urban Design and City Planning Info
-
 ↪ https://www.youtube.com/playlist?list=PLO5PaPVyUlAkfchYuUU2fV\_3\_9Z9\_-\_sR
 
 Every Major Street Pattern Explained in 9 Minutes
-
 ↪ https://youtu.be/OBl6n6ECVUA
 
 Every Urban Design That RUINS Your Life Explained in 9 Minutes
-
 ↪ https://youtu.be/0awS5j1l\_2k
 
 \-TIMESTAMPS-
-
 00:00 Value Zones
-
 01:10 Transit First
-
 02:16 Mixed Use
-
 03:22 Road Tiers
-
 04:24 Green Links
-
 05:38 Buffer Zones
-
 06:45 Water Base
-
 08:00 Staged Growth
-
 09:09 The End
 
 If you'd like to support this channel and its mission to make urban planning knowledge accessible for everyone, you can join our "Planning Office" via the 'Join' button! 🤝 You can also offer one-time support using the 'Super Thanks' feature below the video and be featured on the 'Thank You Board' at the end of the video, just like all our supporters. 🙏

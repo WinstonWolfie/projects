@@ -1,4 +1,4 @@
-﻿---
+---
 title: 28 Popular & Effective Grounding Techniques
 source: https://www.joondalupcounselling.com.au/joondalup-counselling-blog/2016/2/11/28-popular-effective-grounding-techniques
 author:

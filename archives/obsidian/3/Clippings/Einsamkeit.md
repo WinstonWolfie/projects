@@ -1,4 +1,4 @@
-﻿---
+---
 title: Einsamkeit
 source: https://www.youtube.com/watch?v=DwqwRYe6fKA
 author:
@@ -15,7 +15,6 @@ tags:
 Wir alle fühlen uns mal einsam – aber in den letzten Jahrzehnten ist dieses Gefühl für Millionen von Menschen zur Normalität geworden. Heute erklären wir was Einsamkeit ist, woher sie kommt und wie man damit umgehen kann.
 
 Quellen und weitere Infos findet ihr hier:
-
 https://sites.google.com/view/quelleneinsamkeit/startseite
 
 Dinge erklärt – Kurzgesagt ist ein Wissenschaftskanal der komplexe Themen aus Weltraumforschung, Physik, Biologie, Politik, Philosophie und Technik einfach und verständlich in animierter Form erklärt.

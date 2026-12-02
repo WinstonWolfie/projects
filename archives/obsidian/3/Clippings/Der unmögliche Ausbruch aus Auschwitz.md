@@ -1,4 +1,4 @@
-﻿---
+---
 title: Der unmögliche Ausbruch aus Auschwitz
 source: https://www.youtube.com/watch?v=gyEb8ErG5x8
 author:
@@ -23,195 +23,108 @@ Witold Pilecki lässt sich 1940 freiwillig nach Auschwitz deportieren. Dort baut
 Ein großer Dank geht an Dr. Bartłomiej Kapica vom Forschungszentrum für Totalitarismus des Pilecki-Instituts.
 
 Weiterführende Literatur:
-
 Witold Pilecki – "Freiwillig nach Auschwitz: Die geheimen Aufzeichnungen des Häftlings Witold Pilecki"
-
 Link: https://www.amazon.de/s?k=Freiwillig+nach+Auschwitz+Witold+Pilecki
-
 Jack Fairweather – "Der Freiwillige: Die wahre Geschichte des Widerstandskämpfers, der Auschwitz unterwanderte"
-
 Link: https://www.amazon.de/s?k=Der+Freiwillige+Jack+Fairweather
 
 Corrections:
-
 1:58: Die Animation zeigt fälschlicherweise, dass auch die Patronenhülse den Lauf verlässt. Tatsächlich wird nur das Geschoss abgefeuert und die Hülse separat ausgeworfen.
 
 \------
 
 Danke an unsere Patrons: / simplicissimus
-
 https://www.patreon.com/simplicissimus
-
 Simpli auf Instagram: / simplicissimusyt
-
 https://www.instagram.com/simplicissimusyt
-
 Simpli auf TikTok: / simplicissimus
-
 https://www.tiktok.com/@simplicissimus
 
 Quellen:
-
 https://docs.google.com/document/d/1v9gav1KGqdzDirQoCx9skmqAzbqul0ITwNKOxlMyyvI
 
 Musik:
-
 Artlist:
-
 Brianna Tam - Circularity
-
 Michael Vignola - 3 Hours
-
 Michael Vignola - A Mistake
-
 Adam Dib - It Comes at Night - Creative Cut - Alternative
-
 KNEELIO - The Weight
-
 Matooma - Infinite Emptiness
-
 Michael Vignola - Follow Me Nowhere
-
 Michael Vignola - XRB - 26
-
 Michael Vignola - Vanishing Point
-
 The North - Hall of Fame - Creative Cut - Percussion Only
-
 Ian Post - Yole Kross Ayle The Song of the Dead - No Lead Vocals
-
 Or Chausha - Dark Investigation - The Tomorrow War
-
 Or Chausha - Dark Investigation - A Twist of Fate
-
 Kyle Preston - Something in the Ether
-
 Vera Kay - Joke - Instrumental version
-
 Adam Dib - It Comes at Night
-
 Charlie Ryan - Action Required - Annihilator
-
 Michael Vignola - Leftover
-
 Timothy Shortell - Shimmer - Creative Cut - Dreamy
-
 Kyle Preston - Duality
-
 Ardie Son - Convolutions
 
 Epidemic Sound:
-
 Dark Premonitions - Jon Sumner
-
 Stale - Elin Piel
-
 Infiltrator - Christoffer Moe Ditlevsen
-
 Marker 0 - Luba Hilman
-
 You're Not Hiding Very Well - Trevor Kowalski
-
 Trapped in the Dark - Stefan Ekstrom
-
 Consumed by Darkness - Christoffer Moe Ditlevsen
-
 The Clearing - Golden Anchor
-
 Soma Theatre of Distorted Love - pär
-
 Dark Space - Ave Air
-
 Synthetic - Hampus Naeselius
-
 Final Interval - Guy Copeland
-
 Son of a Kind - Cobby Costa
-
 Things Lost and Found in the Fire - Playtown
-
 Bulletin World - Out To The World
-
 Flute - Daniella Ljungsberg
-
 Corner Cube - Christian Andersen
-
 Spiral - Luba Hilman
-
 Turning Stones - Stefan Ekstrom
-
 Tough Test - Christian Andersen
-
 Dark Secrets - Stefan Ekstrom
-
 Unitary Operations - Ethan Sloan
-
 Breaking Even - Christian Andersen
-
 Hostages in Love - Hampus Naeselius
-
 Filled With Smoke - Bill Ferngren
-
 Path to the Abyss - Christoffer Moe Ditlevsen
-
 Tough Test - Christian Andersen
-
 Evil Reigns - Bill Ferngren
-
 Bionic - Ethan Sloan
-
 Unease - Craft Case
-
 The Beginning of the End - Stefan Ekström
-
 Drone of Tension - Elm Lake
-
 Arson - Christian Andersen
-
 Dark Premonitions - Jon Sumner
-
 Bittersweet Lament - Max Anson
-
 Escape - Hampus Naeselius
-
 Marten Moses - Disappearances
 
 Audiio:
-
 Kodomo - Alpha Omega (Instrumental)
-
 Moonara - Moonara - The-Dark-Truth (Instrumental)
-
 Henry Miles - Chasing Prey (Instrumental)
-
 Andrew and Jared Depolo - Sand - Grit (Instrumental)
-
 Brad Hill - Short Cinematic Songs - Mild To Moderate Hysteria - Inst
-
 Lightning -Traveler - Origin - Revelation (Instrumental)
-
 Onedaneira - LOST RUINS - Darkness (Instrumental)
-
 Jon Winterstein - Unbroken - Breaking Point (Instrumental)
-
 Matthew Fisher - Single - Hunted
-
 Marco Ignio - Ambush (Instrumental)
-
 Atlas Reach - Forgotten Tales - March of the Undead (Instrumental)
-
 Etienne Forget - Missions - Chasing Jeanne (Instrumental)
-
 Joel Christian Goffin - Silhouettes and Shadows - Atonal Universe (Instrumental)
-
 Brad Hill - Dark City (Instrumental)
 
 Lens Distortions:
-
 Lean Forward - Underscore
-
 Kyle Preston - Echelon
-
 Next Gen - Midnight Flux
 
 \_\_\_\_\_

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Intervention de Matthieu Ricard au colloque "Génétique et Société" à l'Institut Imagine
 source: https://www.youtube.com/watch?v=CraQXK-TfUg
 author:
@@ -14,7 +14,6 @@ tags:
 ![](https://www.youtube.com/watch?v=CraQXK-TfUg)
 
 Entre puissance, sagesse et compassion : quel avenir pour le vivant ? | Matthieu Ricard
-
 Retrouvez l'intervention de Matthieu Ricard lors du colloque « Génétique et Société », organisé le 19 mars 2026 par l'Institut Imagine, l'Agence de la biomédecine et le Comité consultatif national d'éthique (CCNE).
 
 Docteur en génétique cellulaire — formé à l'Institut Pasteur sous la direction du Pr François Jacob, Prix Nobel de médecine — devenu moine bouddhiste, écrivain et philosophe, Matthieu Ricard porte un regard singulier sur les avancées de la génétique. À la croisée de la science et de la sagesse contemplative, son intervention interroge notre responsabilité collective face au vivant, à l'heure où les progrès de la génomique ouvrent des possibilités inédites.

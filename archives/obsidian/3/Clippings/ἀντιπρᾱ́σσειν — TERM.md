@@ -1,4 +1,4 @@
-﻿---
+---
 title: ἀντιπρᾱ́σσειν — TERM
 source: https://readaurelius.org/term/antiprassein
 author:

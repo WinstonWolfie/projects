@@ -1,4 +1,4 @@
-﻿---
+---
 title: I Have Arrived, I Am Home - Documentary About Thich Nhat Hanh
 source: https://www.youtube.com/watch?v=mkJLqq6j0Ic
 author:

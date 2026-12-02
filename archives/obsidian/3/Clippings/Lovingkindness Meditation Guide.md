@@ -1,4 +1,4 @@
-﻿---
+---
 title: Lovingkindness Meditation Guide
 source: https://jackkornfield.com/loving-kindness-meditation-2/
 author:

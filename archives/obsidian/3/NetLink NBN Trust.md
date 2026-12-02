@@ -1,4 +1,4 @@
-﻿---
+---
 ticker: CJLU.SI
 created: 2026-10-16
 tags:

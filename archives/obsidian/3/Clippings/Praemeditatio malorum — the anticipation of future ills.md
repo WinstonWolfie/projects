@@ -1,4 +1,4 @@
-﻿---
+---
 title: Praemeditatio malorum — the anticipation of future ills
 source: https://readaurelius.org/exercise/praemeditatio
 author:

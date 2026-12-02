@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Letters from a stoic, should I buy it?"
 source: "https://www.reddit.com/r/Stoicism/comments/56ooxi/letters_from_a_stoic_should_i_buy_it/"
 author:

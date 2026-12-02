@@ -1,4 +1,4 @@
-﻿---
+---
 title: Gen Z’s retreat from dating and sex | The Gray Area
 source: https://www.youtube.com/watch?v=jxRQKQEdWX0&t=2357s
 author:
@@ -17,19 +17,13 @@ Sean talks with writer Christine Emba about the strange and increasingly anti-so
 Subscribe to our channel! http://goo.gl/0bsAjO
 
 Host: Sean Illing (@seanilling)
-
 Guest: Christine Emba (@ChristineEmba)
 
 00:00 Intro
-
 01:47 The world of looksmaxxing: incels, bone smashing, and drugs
-
 12:18 The digital doom loop: anxiety, optimization, and the death of dating
-
 21:20 The growing gender divide of Gen Z
-
 28:25 When digital substitutes replace real connections
-
 38:27 Is the internet designed to destroy human connection?
 
 We would love to hear from you. To tell us what you thought of this episode, email us at thegrayarea@vox.com or leave us a voicemail at 1-800-214-5749. Your comments and questions help us make a better show.
@@ -41,9 +35,7 @@ Listen to The Gray Area ad-free by becoming a Vox Member: vox.com/members.
 Vox.com is a news website that helps you cut through the noise and understand what's really driving the events in the headlines. Check out http://www.vox.com.
 
 Watch our full video catalog: http://goo.gl/IZONyE
-
 Follow Vox on Facebook: http://goo.gl/U2g06o
-
 Or Twitter: http://goo.gl/XFrZ5H
 
 ## Transcript

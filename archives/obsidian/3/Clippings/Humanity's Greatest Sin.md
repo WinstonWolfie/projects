@@ -1,4 +1,4 @@
-﻿---
+---
 title: Humanity's Greatest Sin
 source: https://www.youtube.com/watch?v=DA9nVP479pw&t=842s
 author:
@@ -15,45 +15,28 @@ tags:
 Go to http://groundnews.com/solar for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.
 
 The Chicken Rescue: https://thechickenrescue.org/donate
-
 ASPCA Farm Bill: https://secure.aspca.org/action/farm-bill
 
 Patreon: https://www.patreon.com/user?u=3356654
-
 Second channel: https://www.youtube.com/@solarsands2
-
 Twitter: https://twitter.com/Solar\_Sas
 
 Send me an email to request the full script with citations, email in channel bio.
 
 Music in Order of Appearance:
-
 Dan Bodan – Symmetry of Sleepiness
-
 Haircuts for Men – Vaporwave Collection Vol. I
-
 Oneohtrix Point Never - The Trouble with Being Born
-
 1080 Snowboarding – This is a Test (instrumental)
-
 Windows96 - En Route
-
 Skimloop – Thugny Trungy
-
 Desolate Hope OST – We Still Have a Chance
-
 Silent Hill 2 Ost – Alone
-
 Sandinista Theme
-
 Zerofuturism – Manifold Paradox - 10 Manifold Paradox (x cremeshele)
-
 Haircuts for Men – Vaporwave Collection Vol. I
-
 Chris Zabriskie – Abandon Babylon – 01 An Extraordinary Was Custom Built and Only Used Once
-
 nobody – in a million jumbled pieces
-
 Chris Zabriskie – Short Songs 010923 – 030923 – 28 Short Song 020523
 
 Some stock images, videos, and sound effects by Storyblocks

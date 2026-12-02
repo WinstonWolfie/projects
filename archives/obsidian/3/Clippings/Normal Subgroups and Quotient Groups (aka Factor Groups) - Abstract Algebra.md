@@ -1,4 +1,4 @@
-﻿---
+---
 title: Normal Subgroups and Quotient Groups (aka Factor Groups) - Abstract Algebra
 source: https://www.youtube.com/watch?v=vYKdh5oQ4Zw
 author:

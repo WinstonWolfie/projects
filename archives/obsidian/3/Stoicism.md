@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Stoic
 compare-translations: https://www.stoicsource.com/

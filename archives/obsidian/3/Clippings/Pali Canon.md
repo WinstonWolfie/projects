@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Pali Canon"
 source: "https://en.wikipedia.org/wiki/Pali_Canon"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations II.1 — academic edition"
 source: "https://readaurelius.org/passage/2/1"
 author:

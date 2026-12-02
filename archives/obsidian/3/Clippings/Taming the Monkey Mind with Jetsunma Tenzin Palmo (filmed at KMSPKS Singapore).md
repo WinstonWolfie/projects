@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Taming the Monkey Mind with Jetsunma Tenzin Palmo (filmed at KMSPKS Singapore)"
 source: "https://www.youtube.com/watch?v=ArbJSmgf-y8"
 author:
@@ -20,7 +20,6 @@ Vicki Mackenzie, who wrote Cave in the Snow about her, relates that what inspire
 Filmed at Kong Meng San Phor Kark See Monastery in Singapore on 11th January 2020.
 
 http://tenzinpalmo.com/
-
 https://www.kmspks.org/
 
 Please comment if you have any suggestions and feel free to subscribe, thank you.

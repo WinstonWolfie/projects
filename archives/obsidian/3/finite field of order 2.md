@@ -1,4 +1,4 @@
-﻿---
+---
 mathLink: $\mathrm {GF} (2)$
 ---
 $\mathrm {GF} (2)$ (also denoted ${\displaystyle \mathbb {F} _{2}}$ or ${\displaystyle \mathbb {Z} /2\mathbb {Z} }$) is the [[finite field]] with two elements.

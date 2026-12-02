@@ -1,4 +1,4 @@
-﻿---
+---
 title: A spreadsheet of the Great Books of the Western World
 source: https://www.readingallowedsundays.com/2024/07/a-spreadsheet-of-great-books-of-western.html
 author:

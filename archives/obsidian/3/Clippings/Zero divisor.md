@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Zero divisor"
 source: "https://en.wikipedia.org/wiki/Zero_divisor"
 author:
@@ -16,7 +16,6 @@ An element of a ring that is not a left zero divisor (respectively, not a right 
 ## Examples
 
 [[zero divisor]]
-
 - A [nilpotent](https://en.wikipedia.org/wiki/Nilpotent "Nilpotent") element of a nonzero ring is always a two-sided zero divisor.
 - An [idempotent element](https://en.wikipedia.org/wiki/Idempotent_element_(ring_theory) "Idempotent element (ring theory)") ${\displaystyle e\neq 1}$ of a ring is always a two-sided zero divisor, since ${\displaystyle e(1-e)=0=(1-e)e}.$
 - The [ring of *n* × *n* matrices](https://en.wikipedia.org/wiki/Matrix_ring "Matrix ring") over a [field](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)") has nonzero zero divisors if *n* ≥ 2. Examples of zero divisors in the ring of 2 × 2 [matrices](https://en.wikipedia.org/wiki/Matrix_(mathematics) "Matrix (mathematics)") (over any nonzero ring) are shown here:

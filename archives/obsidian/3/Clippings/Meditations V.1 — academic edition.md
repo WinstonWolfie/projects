@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations V.1 — academic edition
 source: https://readaurelius.org/passage/5/1
 author:

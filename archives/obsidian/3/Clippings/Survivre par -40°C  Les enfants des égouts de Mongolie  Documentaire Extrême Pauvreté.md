@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Survivre par -40°C : Les enfants des égouts de Mongolie | Documentaire Extrême Pauvreté"
 source: https://www.youtube.com/watch?v=KFYJTITi3XE
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Muslim NYPD chaplain: saluted in uniform, harassed as a civilian"
 source: https://www.youtube.com/watch?v=GaYhcgwsfgg&list=PLoNZzFaplPoCNWxFmvwtSV59e6DgAdRQ5&index=2
 author:
@@ -23,9 +23,7 @@ The Secret Life of Muslims is directed by Joshua Seftel. www.secretlifeofmuslims
 Vox.com is a news website that helps you cut through the noise and understand what's really driving the events in the headlines. Check out http://www.vox.com to get up to speed on everything from Kurdistan to the Kim Kardashian app.
 
 Check out our full video catalog: http://goo.gl/IZONyE
-
 Follow Vox on Twitter: http://goo.gl/XFrZ5H
-
 Or on Facebook: http://goo.gl/U2g06o
 
 ## Transcript

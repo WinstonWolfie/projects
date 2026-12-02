@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Thirty-Seven Practices of Bodhisattvas
 source: https://www.37practices.info/wp-content/uploads/2018/01/37practices.pdf
 author:

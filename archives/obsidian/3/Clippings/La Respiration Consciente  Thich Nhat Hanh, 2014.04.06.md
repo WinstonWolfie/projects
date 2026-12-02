@@ -1,4 +1,4 @@
-﻿---
+---
 title: La Respiration Consciente | Thich Nhat Hanh, 2014.04.06
 source: https://www.youtube.com/watch?v=YB5omvq6x-k
 author:

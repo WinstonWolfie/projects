@@ -1,4 +1,4 @@
-﻿---
+---
 full-title: "The Dark Side of Dharma: Meditation, Madness and Other Maladies on the Contemplative Path"
 book-file:
   - "[[The Dark Side of Dharma.pdf]]"

@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - complex post-traumatic stress disorder
 ---

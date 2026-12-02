@@ -21,11 +21,9 @@ The ${\displaystyle \log }$ function is an isomorphism which translates multipli
 Although there are cases where isomorphic objects can be considered equal, one must distinguish *[equality](https://en.wikipedia.org/wiki/Equality_(mathematics) "Equality (mathematics)")* and *isomorphism*. Equality is when two objects are the same, and therefore everything that is true about one object is true about the other. On the other hand, isomorphisms are related to some structure, and two isomorphic objects share only the properties that are related to this structure.
 
 For example, the sets
-
 $$
 {\displaystyle A=\left\{x\in \mathbb {Z} \mid x^{2}<2\right\}\quad {\text{ and }}\quad B=\{-1,0,1\}}
 $$
-
  are *equal*; they are merely different representations—the first an [intensional](https://en.wikipedia.org/wiki/Intensional_definition "Intensional definition") one (in [set builder notation](https://en.wikipedia.org/wiki/Set_builder_notation "Set builder notation")), and the second [extensional](https://en.wikipedia.org/wiki/Extensional_definition "Extensional definition") (by explicit enumeration)—of the same subset of the integers. By contrast, the sets ${\displaystyle \{4,5,6\}}$ and ${\displaystyle \{1,2,3\}}$ are not *equal* since they do not have the same elements. They are isomorphic as sets, but there are many choices (in fact 6) of an isomorphism between them: one isomorphism is
 
 ${\displaystyle {\text{4}}\mapsto 1,{\text{5}}\mapsto 2,{\text{6}}\mapsto 3,}$

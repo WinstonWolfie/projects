@@ -1,4 +1,4 @@
-﻿---
+---
 title: "How to Prove: Bezout's Identity"
 source: "https://www.youtube.com/watch?v=CTfWgSREY_c"
 author:

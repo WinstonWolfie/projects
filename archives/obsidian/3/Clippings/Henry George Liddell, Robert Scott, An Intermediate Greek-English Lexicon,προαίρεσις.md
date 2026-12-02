@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Henry George Liddell, Robert Scott, An Intermediate Greek-English Lexicon,προαίρεσις"
 source: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0058:entry=proai/resis"
 author:

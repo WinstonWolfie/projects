@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Kallithea: Best Neighborhood in Athens?!"
 source: https://www.youtube.com/watch?v=2l_vmAam8AQ
 author:
@@ -18,35 +18,23 @@ Easy Greek 223: We recently explored Kallithea, one of Athens' largest and most 
 \---
 
 BECOME A MEMBER OF EASY GREEK: https://bit.ly/EaGr223
-
 SUBSCRIBE TO EASY GREEK: http://bit.ly/EasyGreekSub
-
 FOLLOW EASY GREEK ON FACEBOOK: https://www.facebook.com/easygreekvideos/
-
 FOLLOW EASY GREEK ON INSTAGRAM: https://www.instagram.com/easygreekvideos/
 
 \---
-
 ALL EASY GREEK STREET INTERVIEWS: http://bit.ly/EasyGreekPlaylist
-
 ALL SUPER EASY GREEK VIDEOS: http://bit.ly/SuperEasyGreekPlaylist
 
 \---
-
 Easy Languages is an international video project aiming at supporting people worldwide to learn languages through authentic street interviews and expose the street culture of participating partner countries abroad. Episodes are produced in local languages and contain subtitles in both the original language as well as in English.
-
 BECOME A CO-PRODUCER: https://bit.ly/2kyB9nM
-
 SUBSCRIBE TO EASY LANGUAGES: http://bit.ly/elsub
-
 WEBSITE: http://www.easy-languages.org/
-
 FACEBOOK: https://www.facebook.com/easylanguagesstreetinterviews/
 
 \---
-
 Hostess: Marilena Salamanou
-
 Production: Dimitris Hall
 
 ## Transcript

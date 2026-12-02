@@ -1,4 +1,4 @@
-﻿---
+---
 title: "2011 : WHAT SCIENTIFIC CONCEPT WOULD IMPROVE EVERYBODY'S COGNITIVE TOOLKIT?"
 source: https://www.edge.org/responses/what-scientific-concept-would-improve-everybodys-cognitive-toolkit
 author:
@@ -513,9 +513,7 @@ For your next exercise, you may want to calculate the cost of the Iraq war in do
 Or the cost per American of the 3 million dollar investment the DOE made in the very promising area of Airborne Wind Turbines. (10^6.5 / 10^8.5 = 10^(-2)). So we each spent about a penny on one of the most promising forms of renewable energy. These numbers are thought-provoking, and now they are comparable: do we want to spend:
 
 • $1,200 per Californian on High Speed Rail?
-
 • $100,000 per Iraqi on the Iraq war?
-
 • $.01 per American on renewable energy?
 
 Practice one of these back-of-the-envelope calculations every day and you will have the sense of proportion you need to know which policies to support and keep politicians accountable. It will serve you very well in business and personal finance. It is so easy once you get started!
@@ -1009,7 +1007,6 @@ The moral game of blame attribution is only one subtype of misattribution arbitr
 ## [Innovation](https://www.edge.org/response-detail/11378)
 
 As scientists, we're sympathetic to this question. We've asked it of ourselves before, many times, after fruitless days lost at the lab bench or computer seat. If only our brains could find a new way to process the delivered information faster, to interpret it better, to align the world's
-
 noisy torrents of data in an crystalline moment of clarity. In a word, for our brains to forgo their familiar thought sequences, and innovate.
 
 To be sure, the word "innovate" has become something of a badly overused cliche. Tenacious CEO's, clever engineers, and restless artists come to mind before the methodical, data-obsessed scientist. But how often do we consider the cognitive role of innovation in the supposedly bone-dry world of hypothesis-testing, mathematical constraints and data-dependent empiricism?
@@ -1017,7 +1014,6 @@ To be sure, the word "innovate" has become something of a badly overused cliche.
 In the world of science, innovation stretches the mind to find an explanation when the universe wants to hold on to its secrets just a little longer. This can-do attitude is made all the more valuable, not less, in a world constrained by ultimate barriers like continuity of mass and energy, Absolute zero, or the Clausius-Clapeyron relation. Innovation is a critical enabler of discovery around and of these bounds. It is the occasional architect of that rare, wonderful breakthrough even when the tide of scientific opinion is against you.
 
 A reexamination of this word from the scientific perspective reminds us of the extreme power of this cognitive tool, one that most people possess
-
 already. Through innovation, we all can transcend social, professional, political, scientific, and most importantly, personal limits. Perhaps we might all put it to better and more frequent use.
 
 [![david_rowan's picture](https://www.edge.org/sites/default/files/styles/mini-thumbnail/public/member-pictures/picture-516-1483996956.jpg?itok=CnUV8Y67)](https://www.edge.org/memberbio/david_rowan)
@@ -1055,23 +1051,14 @@ Darwin identified two separate (but potentially related) causal processes by whi
 Darwin's theory of sexual selection, controversial in his day and relatively neglected for nearly a century after its publication, has mushroomed today into a tremendously important theory in evolutionary biology and evolutionary psychology. Research on human mating strategies has exploded over the past decade, as the profound implications of sexual selection become more deeply understood. Adding sexual selection to everyone's cognitive toolkit will provide profound insights into many human phenomena that otherwise remain baffling. In its modern formulations, sexual selection theory provides answers to weighty and troubling questions that elude many scientists and most non-scientists living today:
 
 • Why do male and female minds differ?
-
 • What explains the rich menu of human mating strategies?
-
 • Why is conflict between the sexes so pervasive?
-
 • Why does conflict between women and men focus so heavily on sex?
-
 • What explains sexual harassment and sexual coercion?
-
 • Why do men die earlier than women, on average, in every culture around the world?
-
 • Why are most murderers men?
-
 • Why are men so much keener than women on forming coalitions for warfare?
-
 • Why are men so much more prone to becoming suicide terrorists?
-
 • Why is suicide terrorism so much more prevalent in polygynous cultures that create a greater pool of mateless males?
 
 Adding sexual selection theory to everyone's cognitive toolkit, in short, provides deep insight into the nature of human nature, people's obsession with sex and mating, the origins of sex differences, and many of the profound social conflicts that beset us all.
@@ -1153,7 +1140,6 @@ Such approximate reasoning may be as close as we can come to a Q. E. D. moment w
 There's an invidious rhetorical strategy that we've all seen — and I'm afraid that most of us have inflicted it on others as well. I call it the Veeck effect (of the first kind) — it occurs whenever someone adjusts the standards of evidence in order to favor a preferred outcome.
 
 Why Veeck? Bill Veeck was a flamboyant baseball owner and promoter.
-
 In his autobiography — (Veeck — As in Wreck) he described installing a flexible fence in the right field of the Milwaukee Brewers. At first he only put the fence up when facing a team full of power hitters, but eventually he took it to the limit, moving the fence up when the visitors were at bat and down when his team was.
 
 The history of science is littered with flexible fences. The phlogiston theory predicted that phlogiston would be released when magnesium burned. It looked bad for that theory when experiments showed that burning magnesium became heavier — but its supporters happily explained that phlogiston had negative weight.
@@ -1407,9 +1393,7 @@ We scientists have basically been saying "tanks are unethical, so let's fight ta
 To teach people what a scientific concept is and how a scientific lifestyle will improve their lives, we need to go about it scientifically:
 
 We need new science advocacy organizations which use all the same scientific marketing and fundraising tools as the anti-scientific coalition.
-
 We'll need to use many of the tools that make scientists cringe, from ads and lobbying to focus groups that identify the most effective sound bites.
-
 We won't need to stoop all the way down to intellectual dishonesty, however. Because in this battle, we have the most powerful weapon of all on our side: the facts.
 
 [![mark_pagel's picture](https://www.edge.org/sites/default/files/styles/mini-thumbnail/public/member-pictures/bk_121_mark_pagel.jpg?itok=QjsBd4Xm)](https://www.edge.org/memberbio/mark_pagel)
@@ -2080,27 +2064,19 @@ In 1971, when I was a teenager, my father died in a big airplane crash. Somehow 
 It was the beginning of my own "building a cognitive toolset" and I remember the pure joy of discovery, reading voraciously and — quite out of sync with friends and school — I devoured encyclopedias, philosophy, biographies and... science fiction.
 
 One such story stayed with me and one paragraph within it especially:
-
 "We need to make use of Thargola's Sword! The principle of Parsimony.
-
 First put forth by the medieval philosopher Thargola14, who said,
-
 'We must drive a sword through any hypothesis that is not strictly necessary"
 
 That really made me think — and rethink again...
-
 Finding out who this man might have been took quite a while, but it was also another beginning: a love affair with libraries, large tomes, dusty bindings... surfing knowledge, as it were.
 
 And I did discover: there had been a monk named Guillelmi, from a hamlet surrounded by oaks, apocryphally called 'William of Ockham'. He crossed my path again years later when lecturing in Munich near Occam Street, realizing he had spent the last 20 years of his life there, under King Ludwig IV in the mid 1300s.
 
 Isaac Asimov had pilfered, or let's say homaged, good old Guillelmi for what is now known in many variants as "Ockham's razor", such as
-
 "Plurality should not be posited without necessity."
-
 "Entities are not to be multiplied beyond necessity"
-
 or more general and colloquial and a bit less transliterated from Latin:
-
 A simpler explanation invoking fewer hypothetical constructs is preferrable.
 
 And there it was, the dancing interplay between Simplex and Complex, which has fascinated me in so many forms ever since. For me, it is very near the center of "understanding the world", as our question posited.
@@ -2108,35 +2084,26 @@ And there it was, the dancing interplay between Simplex and Complex, which has f
 Could it really be true, that the innocent sounding 'keep it simple' is really such an optimal strategy for dealing with questions large and small, scientific as well as personal? Surely, trying to eliminate superflous assumptions can be a useful tenet, and can be found from Sagan to Hawking as part of their approach to thinking in science. But something never quite felt right to me — intuitively it was clear that sometimesthings are just not simple — and that merely "the simplest" of all explanations cannot be taken as truth or proof.
 
 Any detective story would pride itself in not using the most obvious explanation who did it or how it happened.
-
 Designing a car to 'have the optimal feel going into a curve at high speed' will require hugely complex systems to finally arrive at "simply good".
-
 Water running downhill will take a meandering path instead of the straight line.
 
 Both are examples for a domain shift: the non-simple solution is still "the easiest" seen from another viewpoint: for the water the least energy used going down the shallowest slope is more important than taking the straightest line from A to B.
 
 And that is one of the issues with Ockham:
-
 The definition of what "simple" is — can already be anything but simple.
-
 And what "simpler" is — well, it just doesn't get any simpler there.
 
 There is that big difference between simple and simplistic.
-
 And seen more abstractly, the principle of simple things leading to complexity dances in parallel and involved me deeply throughout my life.
 
 In the early seventies I also began tinkering with the first large scale modular synthesizers, finding quickly how hard it is to recreate seemingly 'simple sounds'.
-
 There was unexpected complexity in a single note struck on a piano that eluded even dozens of oscillators and filters, by magnitudes.
 
 Lately one of many projects has been to revisit the aesthetic space of scientific visualizations, and another, which is the epitomy of mathematics made tangible: Fractals — which I had done almost 20 years ago with virtuoso coder Ben Weiss, now enjoying them via realtime flythroughs on a handheld little smartphone.
-
 Here was the most extreme example: a tiny formula, barely one line on paper, used recursively iterated it yields worlds of complex images of amazing beauty.
-
 (Ben had the distinct pleasure of showing Benoit Mandelbrot an alpha version at the last TED just months before his death)
 
 My hesitation towards overuse of parsimony was expressed perfectly in the quote by Albert Einstein, arguably the counterpart "blade" to Ockham's razor:
-
 "Things should be made as simple as possible — but not simpler"
 
 And there we have the perfect application of its truth, used recursively on itself: Neither Einstein nor Ockham actually used the exact words as quoted!
@@ -2144,15 +2111,12 @@ And there we have the perfect application of its truth, used recursively on itse
 After I sifted through dozens of books, his collected works and letters in German, the Einstein archives: nowhere there, nor in Britannica, Wikipedia or Wikiquote was anyone able to substantiate exact sources, and the same applies to Ockham. If anything can be found, it is earlier precedences...;)
 
 Surely one can amass retweeted, reblogged and regurgitated instances for both very quickly — they have become memes, of course. One could also take the standpoint that in each case they certainly 'might' have said it 'just like that', since each used several expressions quite similar in form and spirit.
-
 But just to attribute the exact words because they are kind of close would be, well..another case of: it is not that simple!
 
 And there is a huge difference between additional and redundantinformation.
-
 (Or else one could lose the second redundant "ein" in "Einstein"?)
 
 Linguistic jesting aside: Nonetheless, the Razor and the Blade constitute a very useful combination of approaching analytical thinking.
-
 Shaving away non-essential conjectures is a good thing, a worthy inclusion in "everybody's toolkit" — and so is the corollary: not to overdo it!
 
 And my own bottom line: There is nothing more complex than simplicity.
@@ -2314,7 +2278,6 @@ The relevance is that, if we wish to understand why as humans we often act in ce
 ## [Designing Your Mind](https://www.edge.org/response-detail/10586)
 
 Given recent research about brain plasticity and the dangers of cognitive load, the most powerful tool in our cognitive arsenal may well be design.
-
 Specifically, we can use design principles and discipline to shape our minds. This is different than learning and acquiring knowledge. It's about designing how each of us thinks, remembers and communicates — appropriately and effectively for the digital age.
 
 Today's popular handwringing about its effects on cognition has some merit. But rather than predicting a dire future, perhaps we should be trying to achieve a new one.
@@ -2372,7 +2335,6 @@ Most people tend to think of science in one of two ways. It is a body of knowled
 Science is provisional, always open to revision in light of new evidence. It is anti-authoritarian: anybody can contribute, and anybody can be wrong. It seeks actively to test its propositions. And it is comfortable with uncertainty. These qualities give the scientific method unparalleled strength as a way of finding things out. Its power, however, is too often confined to an intellectual ghetto: those disciplines that have historically been considered "scientific".
 
 Science as a method has great things to contribute to all sorts of pursuits beyond the laboratory. Yet it remains missing in action from far too much of public life. Politicians and civil servants too seldom appreciate how tools drawn from both the natural and social sciences can be used to design more effective policies, and even to win votes.
-
 In education and criminal justice, for example, interventions are regularly undertaken without being subjected to proper evaluation. Both fields can be perfectly amenable to one of science's most potent techniques — the randomised controlled trial — yet these are seldom required before new initiatives are put into place. Pilots are often derisory in nature, failing even to collect useful evidence that could be used to evaluate a policy's success.
 
 Sheila Bird of the Medical Research Council, for instance, has criticised the UK's introduction of a new community sentence called the Drug Treatment and Testing Order, following pilots designed so poorly as to be worthless. They included too few subjects; they were not randomised; they did not properly compare the orders with alternatives; and judges were not even asked to record how they would otherwise have sentenced offenders.

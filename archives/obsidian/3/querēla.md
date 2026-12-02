@@ -1,4 +1,4 @@
-﻿---
+---
 wiktionary: https://en.wiktionary.org/wiki/querela
 created: 2026-10-13
 tags:

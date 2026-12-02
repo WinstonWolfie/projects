@@ -1,4 +1,4 @@
-﻿---
+---
 title: "πάθος — TERM"
 source: "https://readaurelius.org/term/pathos"
 author:

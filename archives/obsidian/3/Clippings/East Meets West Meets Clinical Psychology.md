@@ -1,4 +1,4 @@
-﻿---
+---
 title: East Meets West Meets Clinical Psychology
 source: https://stoicismforhumans.substack.com/p/east-meets-west-meets-clinical-psychology
 author:

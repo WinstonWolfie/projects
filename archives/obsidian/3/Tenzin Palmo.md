@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Jetsunma Tenzin Palmo
 created: 2026-11-16

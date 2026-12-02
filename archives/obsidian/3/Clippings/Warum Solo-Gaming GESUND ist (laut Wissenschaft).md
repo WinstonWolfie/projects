@@ -1,4 +1,4 @@
-﻿---
+---
 title: Warum Solo-Gaming "GESUND" ist (laut Wissenschaft)
 source: https://www.youtube.com/watch?v=JCitsvO7Ol8
 author:
@@ -17,25 +17,15 @@ tags:
 Solo Gaming ist nicht das Problem – es ist Teil der Lösung. In diesem Video zeige ich dir, was Hunderte von wissenschaftlichen Studien aus Oxford, Rochester, Genf und anderen Universitäten wirklich über Singleplayer-Games sagen: Weniger Stress, bessere Kognition, Hilfe bei Depression – und ja, ein Videospiel ist offizielle medizinische Empfehlung für Therapie.
 
 0:00 – Intro
-
 0:58 – Die Mehrheit spielt alleine
-
 2:16 – Dein Körper entspannt sich beim Spielen
-
 4:09 – Games schlagen Meditations-Apps
-
 4:50 – Das Spiel das Therapie ersetzt (SPARX)
-
 7:24 – Dein Gehirn wird schneller und schärfer
-
 9:47 – Flow und das Gefühl von Verbindung
-
 11:36 – Solo Gaming vermeidet was Multiplayer anrichtet
-
 12:50 – Tetris und Super Mario 64 als mentaler Schutzschild
-
 14:08 – Die ehrliche Nuance (Spielsucht & Kritik)
-
 16:16 – Fazit
 
 Dieses Video ist kein Ersatz für Therapie und stellt keine Behandlung für Symptomen oder Sorgen deinerseits dar. Ich bin kein Therapeut. Such bei gesundheitlichen Fragen bitte professionelle Hilfe auf.

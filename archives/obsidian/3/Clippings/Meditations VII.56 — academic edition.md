@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations VII.56 — academic edition"
 source: "https://readaurelius.org/passage/7/56"
 author:

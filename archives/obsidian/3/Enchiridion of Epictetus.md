@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Enchiridion
 gutenberg:

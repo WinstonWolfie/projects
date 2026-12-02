@@ -1,4 +1,4 @@
-﻿---
+---
 title: PSYCHOTHERAPY - Sigmund Freud
 source: https://www.youtube.com/watch?v=mQaqXK7z9LM
 author:
@@ -31,7 +31,6 @@ You can read more on this and many other topics here: https://goo.gl/WtiV8v
 MORE SCHOOL OF LIFE
 
 More films on PSYCHOTHERAPY in our playlist below:
-
 http://bit.ly/TSOLpsychotherapy
 
 SOCIAL MEDIA
@@ -49,7 +48,6 @@ CREDITS
 Produced in collaboration with:
 
 Mad Adam
-
 http://www.madadamfilms.co.uk
 
 ## Transcript

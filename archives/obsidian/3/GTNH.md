@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - "GregTech: New Horizons"
 ---

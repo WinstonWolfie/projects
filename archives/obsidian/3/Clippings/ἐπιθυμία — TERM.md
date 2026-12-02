@@ -1,4 +1,4 @@
-﻿---
+---
 title: ἐπιθυμία — TERM
 source: https://readaurelius.org/term/epithymia
 author:

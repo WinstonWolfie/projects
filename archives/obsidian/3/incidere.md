@@ -1,4 +1,4 @@
-﻿---
+---
 wiktionary: https://en.wiktionary.org/wiki/incido
 created: 2026-10-07
 tags:

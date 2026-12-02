@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations VIII.55 — academic edition"
 source: "https://readaurelius.org/passage/8/55"
 author:

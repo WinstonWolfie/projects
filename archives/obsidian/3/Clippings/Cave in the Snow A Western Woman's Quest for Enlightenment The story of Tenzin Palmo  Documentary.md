@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Cave in the Snow: A Western Woman's Quest for Enlightenment: The story of Tenzin Palmo | Documentary"
 source: https://www.youtube.com/watch?v=A-oOc_xQxgA
 author:
@@ -23,15 +23,9 @@ Being the only woman amongst hundreds of monks, she began her battle against the
 In this mountain hideaway she faced unimaginable cold, wild animals, floods, snow and rockfalls, grew her own food and slept in a traditional wooden meditation box, three feet square - she never lay down. In 1988 she emerged from the cave with a determination to build a convent in northern India to revive the Togdenma lineage, a long-forgotten female spiritual elite.
 
 \[AudioBuddha\]
-
 https://audiobuddha.org
-
 Support the AudioBuddha (PayPal)
-
 https://paypal.me/AudioBuddho
-
 \-These Audio, Book, Video are Educational Purpose Only.
-
 :All rights are reserved to the owners or licensed. It is not intended to violate copyrighted material, which all belongs to its receptive owners.
-
 For enquiries or copyright issues, please contact me at audiobuddho@gmail.com

@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - AC3
 game-series:

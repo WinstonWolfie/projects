@@ -1,4 +1,4 @@
-﻿---
+---
 title: "零～zero～ - RTA in Japan Winter 2023"
 source: "https://www.youtube.com/watch?v=HztCOcjKOug&t=851s"
 author:
@@ -15,9 +15,7 @@ tags:
 2023/12/26～2023/12/31の間で行われた『RTA in Japan Winter 2023』の零～zero～のRTAです。
 
 プレイヤー： 久世悠琳 (https://twitter.com/kuzeyu\_rin1349)
-
 解説：ワイズ (https://twitter.com/YS51577346)
-
 カテゴリー： Low%
 
 Webサイト： https://rtain.jp

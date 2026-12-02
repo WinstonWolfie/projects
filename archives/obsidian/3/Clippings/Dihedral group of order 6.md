@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Dihedral group of order 6"
 source: "https://en.wikipedia.org/wiki/Dihedral_group_of_order_6"
 author:

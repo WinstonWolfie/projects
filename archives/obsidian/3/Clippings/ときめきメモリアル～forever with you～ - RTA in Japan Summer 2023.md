@@ -1,4 +1,4 @@
-﻿---
+---
 title: ときめきメモリアル～forever with you～ - RTA in Japan Summer 2023
 source: https://www.youtube.com/watch?v=Mcx4mynLSbc
 author:
@@ -15,7 +15,6 @@ tags:
 2023/8/10～2023/8/15の間で行われた『RTA in Japan Summer 2023』のときめきメモリアル～forever with you～のRTAです。
 
 プレイヤー： Kazupoon (https://twitter.com/honda\_kazupoon)
-
 カテゴリー： 藤崎詩織エンド 目隠し
 
 Webサイト： https://rtain.jp

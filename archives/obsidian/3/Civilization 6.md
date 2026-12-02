@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Civ6
 tags:

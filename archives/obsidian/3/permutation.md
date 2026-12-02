@@ -10,11 +10,9 @@ Permutations are used in almost every branch of mathematics and in many other fi
 The number of permutations of *n* distinct objects is *n* [factorial](https://en.wikipedia.org/wiki/Factorial "Factorial"), usually written as *n*!, which means the product of all positive integers less than or equal to *n*.
 
 According to the second meaning, a permutation of a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") *S* is defined as a [bijection](https://en.wikipedia.org/wiki/Bijection "Bijection") from *S* to itself. That is, it is a [function](https://en.wikipedia.org/wiki/Function_(mathematics) "Function (mathematics)") from *S* to *S* for which every element occurs exactly once as an [image](https://en.wikipedia.org/wiki/Image_(mathematics) "Image (mathematics)") value. Such a function ${\displaystyle \sigma :S\to S}$ is equivalent to the rearrangement of the elements of *S* in which each element *i* is replaced by the corresponding ${\displaystyle \sigma (i)}.$ For example, the permutation (3, 1, 2) corresponds to the function ${\displaystyle \sigma }$ defined as
-
 $$
 {\displaystyle \sigma (1)=3,\quad \sigma (2)=1,\quad \sigma (3)=2.}
 $$
-
 The collection of all permutations of a set form a [[group]] called the [[symmetric group]] of the set. See [[order#Example]]. The [group operation](https://en.wikipedia.org/wiki/Group_operation "Group operation") is the [composition of functions](https://en.wikipedia.org/wiki/Function_composition "Function composition") (performing one rearrangement after the other), which results in another function (rearrangement).
 
 In elementary combinatorics, the ***k*-permutations**, or [partial permutations](https://en.wikipedia.org/wiki/Partial_permutation "Partial permutation"), are the ordered arrangements of *k* distinct elements selected from a set. When *k* is equal to the size of the set, these are the permutations in the previous sense.

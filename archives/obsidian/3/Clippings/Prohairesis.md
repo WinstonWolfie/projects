@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Prohairesis"
 source: "https://en.wikipedia.org/wiki/Prohairesis"
 author:

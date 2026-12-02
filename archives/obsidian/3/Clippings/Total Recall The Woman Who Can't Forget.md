@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Total Recall: The Woman Who Can't Forget"
 source: https://www.wired.com/2009/03/ff-perfectmemory/
 author:
@@ -13,7 +13,6 @@ tags:
 [![](https://web.archive.org/web/20131208072327im_/https://www.wired.com/images/article/magazine/1704/ff_perfectmemory_f.jpg)](#)
 
 Researchers had never found a subject with a perfect memory — then along came Jill Price.*
-
 Photo: Bryce Duffy*
 
 **It's a Monday afternoon** in November, and I'm driving down Ventura Boulevard with [Jill Price](https://web.archive.org/web/20131208072327/http://en.wikipedia.org/wiki/Jill_Price), the woman who can't forget. Price, who is 43, has spent most of her life here in Los Angeles, and she remembers everything. In the space of two minutes, she tells me about the former motel lodge with a bear in front, the Courtyard hotel that used to be a Hilton, and a bowling alley—since replaced by a Marshalls—where a Nicolas Cage film was shot. All this comes pouring out so fast, I wonder aloud whether Price has had too much coffee. She laughs, says no, pulls slightly at her blond hair, and starts up again.
@@ -49,7 +48,6 @@ So when I hear about Price's feats, my mind boggles. From the perspective of evo
 ![](https://web.archive.org/web/20131208072327im_/https://www.wired.com/images/article/magazine/1704/ff_perfectmemory2_f.jpg)
 
 Media sensation Jill Price in the Southern California home she shares with her parents.
-
 *Photo: Bryce Duffy*
 
 **Yet here I am,** and here is Price. The three UC Irvine scientists who studied her decided that her case deserved its own name— [hyperthymestic syndrome](https://web.archive.org/web/20131208072327/http://en.wikipedia.org/wiki/Hyperthymesia), academic Greek for "exceptional memory"—and it's not hard to see why.
@@ -85,7 +83,6 @@ The difference is that she scans her past relentlessly. Every time we think abou
 ![](https://web.archive.org/web/20131208072327im_/https://www.wired.com/images/article/magazine/1704/ff_perfectmemory3_f.jpg)
 
 The memory woman clings tightly to her past.
-
 *Photo: Courtesy Jill Price*
 
 **Why were** Price's abilities blown so far out of proportion? I wouldn't blame Price; she's as happy to tell what she doesn't remember as what she does. But her story has taken on a life of its own. It started with that 2006 journal article: Although the scientists knew about Price's diaries and compulsions, little in the paper speaks to the question of whether it might be personality, not memory, that makes her extraordinary. Then there was the editor at Free Press who gave Price's book the manifestly false title [The Woman Who Can't Forget](https://web.archive.org/web/20131208072327/http://www.amazon.com/Woman-Cant-Forget-Extraordinary-Science/dp/1416561765), along with the equally overblown subtitle The Extraordinary Story of Living With the Most Remarkable Memory Known to Science. And don't forget the credulous media that ate up the story—without, apparently, ever seeking a second opinion from scientists not involved in the case.

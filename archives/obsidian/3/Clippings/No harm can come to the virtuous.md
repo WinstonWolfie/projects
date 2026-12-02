@@ -1,4 +1,4 @@
-﻿---
+---
 title: "No harm can come to the virtuous"
 source: "https://readaurelius.org/dogma/no-harm-to-virtuous"
 author:

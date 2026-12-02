@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-10-14
 tags:
   - buddhism

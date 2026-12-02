@@ -1,4 +1,4 @@
-﻿---
+---
 title: Every Urban Planning Concept Explained in 9 Minutes
 source: https://www.youtube.com/watch?v=Pj1vNBdQ2GA
 author:
@@ -33,37 +33,25 @@ Urban Design: The human-scale details that make Copenhagen's streets feel alive 
 What is the worst planning decision ruining your city? Leave your biggest urban planning disaster in the comments below so we can discuss it.
 
 𝗖𝗛𝗘𝗖𝗞 𝗢𝗨𝗧 𝗢𝗧𝗛𝗘𝗥 𝗣𝗢𝗣𝗨𝗟𝗔𝗥 𝗩𝗜𝗗𝗘𝗢𝗦;
-
 Urban Planning Lessons | Urban Design and City Planning Info
-
 ↪ https://www.youtube.com/playlist?list=PLO5PaPVyUlAkfchYuUU2fV\_3\_9Z9\_-\_sR
 
 Every Major Street Pattern Explained in 9 Minutes
-
 ↪ https://youtu.be/OBl6n6ECVUA
 
 Every Insanely Well Designed Cities Explained in 8 Minutes
-
 ↪ https://youtu.be/ZJD-2vm0EPE
 
 \-TIMESTAMPS-
 
 00:00 Strategic Planning
-
 01:11 Land-use Planning
-
 02:21 Master Planning
-
 03:18 Urban Revitalization
-
 04:26 Economic Development
-
 05:25 Environmental Planning
-
 06:23 Infrastructure Planning
-
 07:26 Urban Design
-
 09:04 Closing
 
 If you'd like to support this channel and its mission to make urban planning knowledge accessible for everyone, you can join our "Planning Office" via the 'Join' button! 🤝 You can also offer one-time support using the 'Super Thanks' feature below the video and be featured on the 'Thank You Board' at the end of the video, just like all our supporters. 🙏

@@ -1,4 +1,4 @@
-﻿---
+---
 wiktionary: https://en.wiktionary.org/wiki/spargo
 created: 2026-09-20
 tags:

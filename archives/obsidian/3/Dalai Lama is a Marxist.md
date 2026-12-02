@@ -1,4 +1,4 @@
-﻿---
+---
 backlink: "[[Dalai Lama]]"
 ---
 See:

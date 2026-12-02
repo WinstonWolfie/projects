@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.11 — academic edition
 source: https://readaurelius.org/passage/2/11
 author:

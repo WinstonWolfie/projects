@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Isomorphism"
 source: "https://en.wikipedia.org/wiki/Isomorphism"
 author:
@@ -39,11 +39,9 @@ In various areas of mathematics, isomorphisms have received specialized names, d
 Consider the [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") ${\displaystyle \mathbb {Z} _{6}}$ of the integers from 0 to 5 with addition and multiplication [modulo](https://en.wikipedia.org/wiki/Modular_arithmetic "Modular arithmetic") 6. Also consider the ring ${\displaystyle \mathbb {Z} _{2}\times \mathbb {Z} _{3}}$ of the ordered pairs where the first element is an integer modulo 2 and the second element is an integer modulo 3, with component-wise addition and multiplication modulo 2 and 3.
 
 These rings are isomorphic under the following map:
-
 $$
 {\displaystyle {\begin{alignedat}{4}(0,0)&\mapsto 0\\(1,1)&\mapsto 1\\(0,2)&\mapsto 2\\(1,0)&\mapsto 3\\(0,1)&\mapsto 4\\(1,2)&\mapsto 5\\\end{alignedat}}}
 $$
-
  or in general ${\displaystyle (a,b)\mapsto (3a+4b)\mod 6.}$
 
 For example, ${\displaystyle (1,1)+(1,0)=(0,1),}$ which translates in the other system as ${\displaystyle 1+3=4.}$
@@ -53,7 +51,6 @@ This is a special case of the [Chinese remainder theorem](https://en.wikipedia.o
 ### Relation-preserving isomorphism
 
 If one object consists of a set *X* with a [binary relation](https://en.wikipedia.org/wiki/Binary_relation "Binary relation") R and the other object consists of a set *Y* with a binary relation S then an isomorphism from *X* to *Y* is a bijective function ${\displaystyle f:X\to Y}$ such that:[^2]
-
 $$
 {\displaystyle \operatorname {S} (f(u),f(v))\quad {\text{ if and only if }}\quad \operatorname {R} (u,v)}
 $$
@@ -61,11 +58,9 @@ $$
 S is [reflexive](https://en.wikipedia.org/wiki/Reflexive_relation "Reflexive relation"), [irreflexive](https://en.wikipedia.org/wiki/Irreflexive_relation "Irreflexive relation"), [symmetric](https://en.wikipedia.org/wiki/Symmetric_relation "Symmetric relation"), [antisymmetric](https://en.wikipedia.org/wiki/Antisymmetric_relation "Antisymmetric relation"), [asymmetric](https://en.wikipedia.org/wiki/Asymmetric_relation "Asymmetric relation"), [transitive](https://en.wikipedia.org/wiki/Transitive_relation "Transitive relation"), [total](https://en.wikipedia.org/wiki/Connected_relation "Connected relation"), [trichotomous](https://en.wikipedia.org/wiki/Homogeneous_relation#Properties "Homogeneous relation"), a [partial order](https://en.wikipedia.org/wiki/Partial_order "Partial order"), [total order](https://en.wikipedia.org/wiki/Total_order "Total order"), [well-order](https://en.wikipedia.org/wiki/Well-order "Well-order"), [strict weak order](https://en.wikipedia.org/wiki/Strict_weak_order "Strict weak order"), [total preorder](https://en.wikipedia.org/wiki/Strict_weak_order#Total_preorders "Strict weak order") (weak order), an [equivalence relation](https://en.wikipedia.org/wiki/Equivalence_relation "Equivalence relation"), or a relation with any other special properties, if and only if R is.
 
 For example, R is an [ordering](https://en.wikipedia.org/wiki/Order_theory "Order theory") ≤ and S an ordering ${\displaystyle \scriptstyle \sqsubseteq ,}$ then an isomorphism from *X* to *Y* is a bijective function ${\displaystyle f:X\to Y}$ such that
-
 $$
 {\displaystyle f(u)\sqsubseteq f(v)\quad {\text{ if and only if }}\quad u\leq v.}
 $$
-
  Such an isomorphism is called an *[order isomorphism](https://en.wikipedia.org/wiki/Order_isomorphism "Order isomorphism")* or (less commonly) an *isotone isomorphism*.
 
 If ${\displaystyle X=Y,}$ then this is a relation-preserving [automorphism](https://en.wikipedia.org/wiki/Automorphism "Automorphism").

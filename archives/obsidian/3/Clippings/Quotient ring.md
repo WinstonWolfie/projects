@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Quotient ring"
 source: "https://en.wikipedia.org/wiki/Quotient_ring"
 author:
@@ -22,11 +22,9 @@ ${\displaystyle a\sim b}$ [if and only if](https://en.wikipedia.org/wiki/If_and_
 Using the ideal properties, it is not difficult to check that ${\displaystyle \sim }$ is a [congruence relation](https://en.wikipedia.org/wiki/Congruence_relation "Congruence relation"). In case ⁠ ${\displaystyle a\sim b}$ ⁠, we say that ${\displaystyle a}$ and ${\displaystyle b}$ are *congruent [modulo](https://en.wikipedia.org/wiki/Ideal_(ring_theory) "Ideal (ring theory)")* ${\displaystyle I.}$ For example, in ${\displaystyle \mathbb {Z} ,}$ ${\displaystyle 16}$ and ${\displaystyle 10}$ are congruent modulo ${\displaystyle (3)}$, as their difference ${\displaystyle 6}$ is an element of the ideal ${\displaystyle (3)=3\mathbb {Z} .}$ [^4]
 
 There are several different notations for the [equivalence class](https://en.wikipedia.org/wiki/Equivalence_class "Equivalence class") of the element ${\displaystyle a}$ in ${\displaystyle R}$:
-
 $$
 {\displaystyle \left[a\right]={\overline {a}}=a\ \operatorname {mod} \ I=a+I:=\left\lbrace a+r:r\in I\right\rbrace }
 $$
-
  The notation employing the infix "mod" is a generalization of the notation for residue classes in [modular arithmetic](https://en.wikipedia.org/wiki/Modular_arithmetic "Modular arithmetic") and leads to the terminology "residue class of ${\displaystyle a}$ modulo ${\displaystyle I}$ " for this equivalence class.
 
 The set of all such equivalence classes is denoted by ⁠ ${\displaystyle R\ /\ I}$ ⁠; it becomes a ring, the **factor ring** or **quotient ring** of ${\displaystyle R}$ modulo ⁠ ${\displaystyle I}$ ⁠, if one defines
@@ -58,13 +56,11 @@ Furthermore, the ring quotient ${\displaystyle \mathbb {R} [X]/(X^{2}-1)}$ does 
 ### Quaternions and variations
 
 Suppose ${\displaystyle X}$ and ${\displaystyle Y}$ are two non-commuting [indeterminates](https://en.wikipedia.org/wiki/Indeterminate_(variable) "Indeterminate (variable)") and form the [free algebra](https://en.wikipedia.org/wiki/Free_algebra "Free algebra") ⁠ ${\displaystyle \mathbb {R} \langle X,Y\rangle }$ ⁠. Then Hamilton's [quaternions](https://en.wikipedia.org/wiki/Quaternion "Quaternion") of 1843 can be cast as:
-
 $$
 {\displaystyle \mathbb {R} \langle X,Y\rangle /(X^{2}+1,\,Y^{2}+1,\,XY+YX)}
 $$
 
 If ${\displaystyle Y^{2}-1}$ is substituted for ⁠ ${\displaystyle Y^{2}+1}$ ⁠, then one obtains the ring of [split-quaternions](https://en.wikipedia.org/wiki/Split-quaternion "Split-quaternion"). The [anti-commutative property](https://en.wikipedia.org/wiki/Anti-commutative_property "Anti-commutative property") ${\displaystyle YX=-XY}$ implies that ${\displaystyle XY}$ has as its square:
-
 $$
 {\displaystyle (XY)(XY)=X(YX)Y=-X(XY)Y=-(XX)(YY)=-(-1)(+1)=+1}
 $$

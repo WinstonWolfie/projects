@@ -1,4 +1,4 @@
-﻿---
+---
 title: "GF(2)"
 source: "https://en.wikipedia.org/wiki/GF(2)"
 author:

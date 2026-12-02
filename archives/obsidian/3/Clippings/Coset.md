@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Coset"
 source: "https://en.wikipedia.org/wiki/Coset"
 author:
@@ -95,11 +95,9 @@ On the other hand, if the subgroup *N* is normal the set of all cosets forms a g
 ### Index of a subgroup
 
 Every left or right coset of *H* has the same number of elements (or [cardinality](https://en.wikipedia.org/wiki/Cardinality "Cardinality") in the case of an [infinite](https://en.wikipedia.org/wiki/Infinity "Infinity") *H*) as *H* itself. Furthermore, the number of left cosets is equal to the number of right cosets and is known as the **index** of *H* in *G*, written as \[*G*: *H*\]. [Lagrange's theorem](https://en.wikipedia.org/wiki/Lagrange's_theorem_\(group_theory\) "Lagrange's theorem (group theory)") allows us to compute the index in the case where *G* and *H* are finite:
-
 $$
 {\displaystyle |G|=[G:H]|H|.}
 $$
-
  This equation can be generalized to the case where the groups are infinite.
 
 ## More examples
@@ -113,39 +111,29 @@ This example may be generalized. Again let *G* be the additive group of the inte
 ### Vectors
 
 Another example of a coset comes from the theory of [vector spaces](https://en.wikipedia.org/wiki/Vector_space "Vector space"). The elements (vectors) of a vector space form an [abelian group](https://en.wikipedia.org/wiki/Abelian_group "Abelian group") under [vector addition](https://en.wikipedia.org/wiki/Vector_addition "Vector addition"). The [subspaces](https://en.wikipedia.org/wiki/Linear_subspace "Linear subspace") of the vector space are [subgroups](https://en.wikipedia.org/wiki/Subgroups "Subgroups") of this group. For a vector space *V*, a subspace *W*, and a fixed vector **a** in *V*, the sets
-
 $$
 {\displaystyle \{\mathbf {x} \in V\mid \mathbf {x} =\mathbf {a} +\mathbf {w} ,\mathbf {w} \in W\}}
 $$
-
  are called [affine subspaces](https://en.wikipedia.org/wiki/Affine_subspace "Affine subspace"), and are cosets (both left and right, since the group is abelian). In terms of 3-dimensional [geometric](https://en.wikipedia.org/wiki/Euclidean_space "Euclidean space") vectors, these affine subspaces are all the "lines" or "planes" [parallel](https://en.wikipedia.org/wiki/Parallel_\(geometry\) "Parallel (geometry)") to the subspace, which is a line or plane going through the origin. For example, consider the [plane](https://en.wikipedia.org/wiki/Plane_\(geometry\) "Plane (geometry)") **R** <sup>2</sup>. If m is a line through the origin O, then m is a subgroup of the abelian group **R** <sup>2</sup>. If P is in **R** <sup>2</sup>, then the coset *P* + *m* is a line *m* ′ parallel to m and passing through P.[^8]
 
 ### Matrices
 
 Let G be the multiplicative group of matrices,[^9]
-
 $$
 {\displaystyle G=\left\{{\begin{bmatrix}a&0\\b&1\end{bmatrix}}\colon a,b\in \mathbb {R} ,a\neq 0\right\},}
 $$
-
  and the subgroup H of G,
-
 $$
 {\displaystyle H=\left\{{\begin{bmatrix}1&0\\c&1\end{bmatrix}}\colon c\in \mathbb {R} \right\}.}
 $$
-
  For a fixed element of G consider the left coset
-
 $$
 {\displaystyle {\begin{aligned}{\begin{bmatrix}a&0\\b&1\end{bmatrix}}H=&~\left\{{\begin{bmatrix}a&0\\b&1\end{bmatrix}}{\begin{bmatrix}1&0\\c&1\end{bmatrix}}\colon c\in \mathbb {R} \right\}\\=&~\left\{{\begin{bmatrix}a&0\\b+c&1\end{bmatrix}}\colon c\in \mathbb {R} \right\}\\=&~\left\{{\begin{bmatrix}a&0\\d&1\end{bmatrix}}\colon d\in \mathbb {R} \right\}.\end{aligned}}}
 $$
-
  That is, the left cosets consist of all the matrices in G having the same upper-left entry. This subgroup H is normal in G, but the subgroup
-
 $$
 {\displaystyle T=\left\{{\begin{bmatrix}a&0\\0&1\end{bmatrix}}\colon a\in \mathbb {R} -\{0\}\right\}}
 $$
-
  is not normal in G.
 
 ## As orbits of a group action

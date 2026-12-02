@@ -1,4 +1,4 @@
-﻿---
+---
 title: Prosochē — attention to the present action
 source: https://readaurelius.org/exercise/prosokhe
 author:

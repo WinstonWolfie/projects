@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Integral domain"
 source: "https://en.wikipedia.org/wiki/Integral_domain"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Normal subgroup"
 source: "https://en.wikipedia.org/wiki/Normal_subgroup"
 author:
@@ -75,17 +75,13 @@ The lattice is [complete](https://en.wikipedia.org/wiki/Complete_lattice "Comple
 ## Normal subgroups, quotient groups and homomorphisms
 
 If ${\displaystyle N}$ is a normal subgroup, we can define a multiplication on cosets as follows:
-
 $$
 {\displaystyle \left(a_{1}N\right)\left(a_{2}N\right):=\left(a_{1}a_{2}\right)N.}
 $$
-
  This relation defines a mapping ${\displaystyle G/N\times G/N\to G/N.}$ To show that this mapping is well-defined, one needs to prove that the choice of representative elements ${\displaystyle a_{1},a_{2}}$ does not affect the result. To this end, consider some other representative elements ${\displaystyle a_{1}'\in a_{1}N,a_{2}'\in a_{2}N.}$ Then there are ${\displaystyle n_{1},n_{2}\in N}$ such that ${\displaystyle a_{1}'=a_{1}n_{1},a_{2}'=a_{2}n_{2}.}$ It follows that
-
 $$
 {\displaystyle a_{1}'a_{2}'N=a_{1}n_{1}a_{2}n_{2}N=a_{1}a_{2}n_{1}'n_{2}N=a_{1}a_{2}N,}
 $$
-
  where we also used the fact that ${\displaystyle N}$ is a *normal* subgroup, and therefore there is ${\displaystyle n_{1}'\in N}$ such that ${\displaystyle n_{1}a_{2}=a_{2}n_{1}'.}$ This proves that this product is a well-defined mapping between cosets.
 
 With this operation, the set of cosets is itself a group, called the [quotient group](https://en.wikipedia.org/wiki/Quotient_group "Quotient group") and denoted with ${\displaystyle G/N.}$ There is a natural [homomorphism](https://en.wikipedia.org/wiki/Group_homomorphism "Group homomorphism"), ${\displaystyle f:G\to G/N,}$ given by ${\displaystyle f(a)=aN.}$ This homomorphism maps ${\displaystyle N}$ into the identity element of ${\displaystyle G/N,}$ which is the coset ${\displaystyle eN=N,}$ [^24] that is, ${\displaystyle \ker(f)=N.}$

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Neuter Plural"
 source: "https://www.reddit.com/r/AncientGreek/comments/z9o76x/neuter_plural/"
 author:

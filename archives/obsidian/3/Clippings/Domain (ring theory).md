@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Domain (ring theory)"
 source: "https://en.wikipedia.org/wiki/Domain_(ring_theory)"
 author:
@@ -12,7 +12,6 @@ tags:
 In [algebra](https://en.wikipedia.org/wiki/Algebra "Algebra"), [[domain]][^1] [^2] Mathematical literature contains multiple variants of the definition of "domain".[^3]
 
 [[domain]]
-
 - A *finite* domain is automatically a [finite field](https://en.wikipedia.org/wiki/Finite_field "Finite field"), by [Wedderburn's little theorem](https://en.wikipedia.org/wiki/Wedderburn's_little_theorem "Wedderburn's little theorem").
 [[domain]]
 - The set of all [Lipschitz quaternions](https://en.wikipedia.org/wiki/Lipschitz_quaternion "Lipschitz quaternion"), that is, quaternions of the form ${\displaystyle a+bi+cj+dk}$ where *a*, *b*, *c*, *d* are integers, is a noncommutative subring of the quaternions, hence a noncommutative domain.

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Finite integral domain
 source: https://math.stackexchange.com/questions/1556415/finite-integral-domain
 author:
@@ -25,7 +25,6 @@ A finite integral domain which actually is a (finite) field will have the order 
 ---
 
 The smallest counter example would be the integral domain
-
 $$
 R = \left\{
 \begin{pmatrix}1 & 0\\ 0 & 1\end{pmatrix},
@@ -34,5 +33,4 @@ R = \left\{
 \begin{pmatrix}0 & 0\\ 0 & 0\end{pmatrix}
 \right\}
 $$
-
  under matrix multiplication and addition.

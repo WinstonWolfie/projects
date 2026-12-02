@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Pratītyasamutpāda"
 source: "https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da"
 author:
@@ -255,9 +255,7 @@ Waldron also mentions idea that in early Buddhism, consciousness may have been u
 In yet another linear version, dubbed the "Sutta-nipata version", consciousness is derived from *avijja* ("ignorance") and *[saṅkhāra](https://en.wikipedia.org/wiki/Sa%E1%B9%85kh%C4%81ra "Saṅkhāra")* ("activities" also translated as "volitional formations").[^209]
 
 show **Looped version** *vijnana* (consciousness)
-
 ↑↓
-
 *nama-rupa* (name-and-form) *\[salayana* (sixfold sense-base)\] *phassa* (contact) *vedana* (feeling)etc.
 
 According to Bucknell, while the "branched version" refers directly to the six sense objects, the "looped version" and the standard version instead use the term *nama-rupa* as "a collective term for the six types of sense object." He cites various passages from the early sources and the scholarship of [Yinshun](https://en.wikipedia.org/wiki/Yin_Shun "Yin Shun"), Reat and Watsuji in support.[^205] Bucknell thinks that name and form was eventually misinterpreted as referring to "mind and body", causing discrepancies in the 12 fold series and making it possible to interpret the beginning of the chain as referring to rebirth.[^210] [^49] According to Bucknell, the linear list, with its distortions and changed meaning for consciousness and name and form, may have developed when the list came to be recited in reverse order.[^212] Bucknell further notes that the "branched version", corresponds with the interpretation of the twelve nidanas as mental processes while the "looped version", (which sees consciousness as the "rebirth consciousness") corresponds with the "three lives" interpretation.[^213]

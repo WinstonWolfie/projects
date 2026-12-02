@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Degree of a field extension"
 source: "https://en.wikipedia.org/wiki/Degree_of_a_field_extension"
 author:
@@ -68,7 +68,6 @@ for each *n*. Then, since the *b* <sub><i>m</i>,<i>n</i></sub> coefficients are 
 In this case, we start with bases *u* <sub>α</sub> and *w* <sub>β</sub> of *L* / *K* and *M* / *L* respectively, where α is taken from an indexing set *A*, and β from an indexing set *B*. Using an entirely similar argument as the one above, we find that the products *u* <sub>α</sub> *w* <sub>β</sub> form a basis for *M* / *K*. These are indexed by the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product "Cartesian product") *A* × *B*, which by definition has [cardinality](https://en.wikipedia.org/wiki/Cardinality "Cardinality") equal to the product of the cardinalities of *A* and *B*.
 
 [[degree of a field extension]]
-
 - The [finite field](https://en.wikipedia.org/wiki/Finite_field "Finite field") (or Galois field) **GF** (125) = **GF** (5 <sup>3</sup>) has degree 3 over its subfield **GF** (5). More generally, if *p* is a prime and *n*, *m* are positive integers with *n* dividing *m*, then \[**GF** (*p* <sup><i>m</i></sup>):**GF** (*p* <sup><i>n</i></sup>)\] = *m* / *n*.
 - The field extension **C** (*T*)/ **C**, where **C** (*T*) is the field of [rational functions](https://en.wikipedia.org/wiki/Rational_function "Rational function") over **C**, has infinite degree (indeed it is a [purely transcendental](https://en.wikipedia.org/wiki/Purely_transcendental "Purely transcendental") extension). This can be seen by observing that the elements 1, *T*, *T* <sup>2</sup>, etc., are linearly independent over **C**.
 - The field extension **C** (*T* <sup>2</sup>) also has infinite degree over **C**. However, if we view **C** (*T* <sup>2</sup>) as a subfield of **C** (*T*), then in fact \[**C** (*T*):**C** (*T* <sup>2</sup>)\] = 2. More generally, if *X* and *Y* are [algebraic curves](https://en.wikipedia.org/wiki/Algebraic_curve "Algebraic curve") over a field *K*, and *F*: *X* → *Y* is a surjective [morphism](https://en.wikipedia.org/wiki/Morphism "Morphism") between them of degree *d*, then the [function fields](https://en.wikipedia.org/wiki/Function_field_of_an_algebraic_variety "Function field of an algebraic variety") *K* (*X*) and *K* (*Y*) are both of infinite degree over *K*, but the degree \[*K* (*X*):*K* (*Y*)\] turns out to be equal to *d*.

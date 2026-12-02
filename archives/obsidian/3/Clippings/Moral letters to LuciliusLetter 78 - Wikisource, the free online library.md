@@ -1,4 +1,4 @@
-﻿---
+---
 title: Moral letters to Lucilius/Letter 78 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_78
 author:
@@ -24,7 +24,6 @@ All these things gave me the inclination to succour myself and to endure any tor
 Two elements must therefore be rooted out once for all,—the fear of future suffering, and the recollection of past suffering; since the latter no longer concerns me, and the former concerns me not yet. <sup><b>15.</b></sup> But when set in the very midst of troubles one should say:
 
 Perchance some day the memory of this sorrow
-
 Will even bring delight.[^7]
 
 Let such a man fight against them with all his might: if he once gives way, he will be vanquished; but if he strives against his sufferings, he will conquer. As it is, however, what most men do is to drag down upon their own heads a falling ruin which they ought to try to support. If you begin to withdraw your support from that which thrusts toward you and totters and is ready to plunge, it will follow you and lean more heavily upon you; but if you hold your ground and make up your mind to push against it, it will be forced back. <sup><b>16.</b></sup> What blows do athletes receive on their faces and all over their bodies! Nevertheless, through their desire for fame they endure every torture, and they undergo these things not only because they are fighting but in order to be able to fight. Their very training means torture. So let us also win the way to victory in all our struggles,—for the reward is not a garland or a palm or a trumpeter who calls for silence at the proclamation of our names, but rather virtue, steadfastness of soul, and a peace that is won for all time, if fortune has once been utterly vanquished in any combat. You say, “I feel severe pain.” <sup><b>17.</b></sup> What then; are you relieved from feeling it, if you endure it like a woman? Just as an enemy is more dangerous to a retreating army, so every trouble that fortune brings attacks us all the harder if we yield and turn our backs. “But the trouble is serious.” What? Is it for this purpose that we are strong,—that we may have light burdens to bear? Would you have your illness long-drawn-out, or would you have it quick and short? If it is long, it means a respite, allows you a period for resting yourself, bestows upon you the boon of time in plenty; as it arises, so it must also subside. A short and rapid illness will do one of two things: it will quench or be quenched. And what difference does it make whether it is not or I am not? In either case there is an end of pain.

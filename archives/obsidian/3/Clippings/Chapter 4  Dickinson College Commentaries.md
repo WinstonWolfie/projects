@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Chapter 4 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-4"
 author:

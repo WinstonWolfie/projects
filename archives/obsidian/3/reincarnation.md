@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/Reincarnation
 created: 2026-09-06
 tags:

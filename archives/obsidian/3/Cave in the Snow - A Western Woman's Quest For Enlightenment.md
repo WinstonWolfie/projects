@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Cave in the Snow
 book-file:

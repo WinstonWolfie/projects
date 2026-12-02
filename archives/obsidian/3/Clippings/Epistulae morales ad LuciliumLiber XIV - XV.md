@@ -1,4 +1,4 @@
-﻿---
+---
 title: Epistulae morales ad Lucilium/Liber XIV - XV
 source: https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIV_-_XV
 author:

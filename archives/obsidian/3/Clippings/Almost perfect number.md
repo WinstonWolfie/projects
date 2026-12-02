@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Almost perfect number"
 source: "https://en.wikipedia.org/wiki/Almost_perfect_number"
 author:

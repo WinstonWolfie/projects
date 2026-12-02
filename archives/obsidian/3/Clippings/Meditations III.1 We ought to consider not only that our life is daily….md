@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Meditations III.1: "We ought to consider not only that our life is daily…"'
 source: https://readaurelius.org/passage/3/1
 author:

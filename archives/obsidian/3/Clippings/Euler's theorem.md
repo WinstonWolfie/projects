@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Euler's theorem"
 source: "https://en.wikipedia.org/wiki/Euler's_theorem"
 author:

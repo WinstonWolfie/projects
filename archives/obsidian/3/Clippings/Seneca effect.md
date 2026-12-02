@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Seneca effect"
 source: "https://en.wikipedia.org/wiki/Seneca_effect"
 author:

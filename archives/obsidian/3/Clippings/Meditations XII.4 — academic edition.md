@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations XII.4 — academic edition
 source: https://readaurelius.org/passage/12/4
 author:

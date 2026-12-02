@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/At_Eternity's_Gate
 artist: "[[Vincent van Gogh]]"
 created: 2026-09-07

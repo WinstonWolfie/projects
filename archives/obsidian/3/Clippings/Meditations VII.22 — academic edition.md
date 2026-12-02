@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations VII.22 — academic edition
 source: https://readaurelius.org/passage/7/22
 author:

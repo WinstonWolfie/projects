@@ -1,4 +1,4 @@
-﻿---
+---
 title: Kamma - Actions and Results
 source: https://www.thebuddhistsociety.org/page/kamma-actions-and-results
 author:
@@ -18,7 +18,6 @@ The teaching about actions and results is the Buddhist moral law of Kamma-Vipaka
 The first two verses of the Dhammapada summarize as:
 
 ‘Mind foreruns all conditions \[….\] they are mind made. If one speaks or acts with a wicked mind, because of that, pain follows one. If one speaks or acts with a good mind, because of that, happiness follows one.’
-
 *The Dhammapada, vv. 1and 2.*
 
 This is a law of nature and applies to all beings whether they are Buddhists or not. It does not apply to a Buddha or an arahat since they have gone beyond the plane at which the law of kamma operates, though they may continue to feel the consequences of previous bad actions. This teaching is common to all the traditions. It explains the great differences between people in the world.

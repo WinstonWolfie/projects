@@ -1,4 +1,4 @@
-﻿---
+---
 title: 13 Greek Words That Changed Meaning Over Time | Easy Greek 273
 source: https://www.youtube.com/watch?v=ovGpK4dvrXI
 author:
@@ -19,59 +19,37 @@ BECOME A MEMBER OF EASY GREEK: https://bit.ly/EG273\_Members
 Easy Greek 273: Marina and Dimitris talk about false friends between Ancient Greek and Modern Greek - words whose meaning has transformed over the millennia...
 
 SUBSCRIBE TO EASY GREEK: http://bit.ly/EasyGreekSub
-
 FOLLOW EASY GREEK ON INSTAGRAM: https://www.instagram.com/easygreekvideos/
 
 \---
-
 ALL EASY GREEK STREET INTERVIEWS: http://bit.ly/EasyGreekPlaylist2
-
 ALL SUPER EASY GREEK VIDEOS: http://bit.ly/SuperEasyGreekPlaylist2
 
 \---
-
 Easy Languages is an international video project aiming at supporting people worldwide to learn languages through authentic street interviews and expose the street culture of participating partner countries abroad. Episodes are produced in local languages and contain subtitles in both the original language as well as in English.
-
 BECOME A CO-PRODUCER: https://bit.ly/2kyB9nM
 
 \---
-
 Hosts: Marina Chouki & Dimitris Hall
-
 Editing: Mario Tedesco
-
 Subtitles: Artemis Sakorafa & Dimitris Hall
-
 Production: Dimitris Hall
 
 #learngreek #easygreek #easylanguages
 
 00:00 Introduction
-
 01:23 άγγελος
-
 02:15 δαίμων
-
 02:57 αμαρτία
-
 03:18 μάρτυρας
-
 03:44 δόξα
-
 04:43 ιδιώτης
-
 05:26 συμπόσιο
-
 05:51 παιδαγωγός
-
 08:24 βάρβαρος
-
 09:23 τύραννος
-
 10:09 πόνος
-
 10:51 καλός
-
 11:21 πάθος
 
 ## Transcript

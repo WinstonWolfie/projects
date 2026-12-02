@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Physis"
 source: "https://en.wikipedia.org/wiki/Physis"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Forget Meditation, Try Classical Chinese
 source: https://www.oldnorthwhale.com/p/forget-meditation-try-classical-chinese
 author:

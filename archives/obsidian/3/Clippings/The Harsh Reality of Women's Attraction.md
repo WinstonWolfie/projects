@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The Harsh Reality of Women's Attraction"
 source: "https://www.youtube.com/watch?v=SY0BNyFeQ9Q"
 author:
@@ -12,23 +12,16 @@ tags:
 ![](https://www.youtube.com/watch?v=SY0BNyFeQ9Q)
 
 Learn more from Dr. K: https://www.healthygamer.gg/about/guide
-
 Life Coaching designed by Dr. K: https://www.healthygamer.gg/about/coaching
 
 ▼ Timestamps ▼
-
 ────────────
 
 00:00 - Introduction
-
 02:05 - Evolutionary Biology
-
 06:33 - Female Perspective
-
 09:41 - Digging into the research
-
 13:08 - Why do women not prefer ripped men?
-
 18:03 - Tying it all together
 
 ────────────
@@ -38,7 +31,6 @@ We offer tons of mental wellness resources to help you get your life on track. L
 Dr. K wrote a book called "How to Raise a Healthy Gamer," available now: https://bit.ly/3VZSDLL
 
 DISCLAIMER
-
 Healthy Gamer is an online community and resource platform for gamers and their families. It does not provide medical services or professional counselling, and it is not a substitute for professional medical care. Our coaches are peer coaches, not professionally trained experts, and they cannot provide medical service. If you or a loved one are experiencing an emergency, please call your nation's emergency telephone number.
 
 All guests of Healthy Gamer are informed of the public, non-medical nature of the content and have expressly agreed to share their story.
@@ -46,7 +38,6 @@ All guests of Healthy Gamer are informed of the public, non-medical nature of th
 For clinical or crisis support resources in your area, check out our Mental Health pack: https://bit.ly/41g77Ja
 
 Learn more about the research that goes into making our videos:
-
 https://explore.healthygamer.gg/citations
 
 Find us on Instagram, Twitter, TikTok, and more here: https://bit.ly/4qiCXR7

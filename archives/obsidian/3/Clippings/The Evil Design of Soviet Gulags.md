@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Evil Design of Soviet Gulags
 source: https://www.youtube.com/watch?v=j1D_MedyJ0s
 author:
@@ -21,45 +21,28 @@ Our animators modelled the entire video from scratch in Unreal Engine, spending 
 Thanks to our amazing team!
 
 Louix (Co-Founder)
-
 Tatiana (Assistant Director)
-
 Sol (Pre-Production Lead)
-
 Jamie (Researcher)
-
 Nacho (Script Writer)
-
 Gabriel (Animator)
-
 Marcos (Animator)
-
 Felipe (Camerawork)
-
 Shevina (Camerawork)
-
 Thales (Editor)
-
 Luciano (Sound Designer)
-
 Raul (Voice Over)
-
 Andre (Thumbnails)
 
 This content is now available in multiple languages.
-
 German : https://www.youtube.com/@Auren3D
-
 Spanish : https://www.youtube.com/@AurenEspa%C3%B1ol
 
 Find us on social media:
 
 Tiktok - https://www.tiktok.com/@atriumexplores
-
 Instagram - https://www.instagram.com/atriumexplores
-
 Facebook - https://www.facebook.com/atriumexplores
-
 X - https://x.com/AtriumExplores
 
 ## Transcript

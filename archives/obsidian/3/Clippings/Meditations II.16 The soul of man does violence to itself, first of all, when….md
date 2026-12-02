@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Meditations II.16: "The soul of man does violence to itself, first of all, when…"'
 source: https://readaurelius.org/passage/2/16
 author:

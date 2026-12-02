@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Characteristic (algebra)"
 source: "https://en.wikipedia.org/wiki/Characteristic_(algebra)"
 author:

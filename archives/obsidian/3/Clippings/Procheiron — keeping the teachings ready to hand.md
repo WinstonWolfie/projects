@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - πρόχειρον
 title: Procheiron — keeping the teachings ready to hand

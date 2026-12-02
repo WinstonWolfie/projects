@@ -1,4 +1,4 @@
-﻿---
+---
 title: "ἀγαθόν — TERM"
 source: "https://readaurelius.org/term/agathon"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Stoicisms Ancient and Modern
 source: https://stoicismtoday.substack.com/p/stoicisms-ancient-and-modern
 author:
@@ -99,17 +99,11 @@ I am, as I say, a bit wary when people tell me that ancient Stoicism is scientif
 The planet would be much better off and we would be much better off if we acknowledged and cherished these natural blessings. When Epictetus urges his students to give thanks to providence and acknowledge divine agency, he starts by remarking on the interconnectedness of earth and sky, seasonal change, the sun’s rising and setting, and living bodies’ dependence on these things. As a modern Stoic you don’t need to credit Nature with divinity and providence, but if you are inclined to do so, take a walk in the country and read Wordsworth’s great poem *The Excursion*, for instance:
 
 *One adequate support
-
 for the calamities of mortal life
-
 exists – one only; an assured belief
-
 that the procession of our fate, howe’er sad or disturbed, is ordered
-
 by a Being
-
 of infinite benevolence and power; whose everlasting purposes embrace
-
 all accidents, converting them to good.*
 
 Or read Mark Garvey’s lovely essay in *Stoicism Today,* vol. 1, p. 60:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "【Minecraft】ありきたりな歯車宇宙 #16【CreateAstral】【ゆっくり実況】"
 source: https://www.youtube.com/watch?v=TrHxVQkHlVQ&t=11s
 author:
@@ -14,7 +14,6 @@ tags:
 ![](https://www.youtube.com/watch?v=TrHxVQkHlVQ)
 
 マインクラフトのMODパック「CreateAstral」を導入した、ゆっくり実況プレイ動画です。
-
 歯車の力で宇宙を目指していきます。
 
 #Minecraft #マインクラフト #ゆっくり実況 #CreateAstral

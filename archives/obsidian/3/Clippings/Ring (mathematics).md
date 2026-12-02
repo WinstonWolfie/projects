@@ -1,4 +1,4 @@
-﻿---
+---
 title: Ring (mathematics)
 source: https://en.wikipedia.org/wiki/Ring_(mathematics)
 author:
@@ -139,7 +139,6 @@ Authors who follow either convention for the use of the term "ring" may use one 
 	$$
 	{\displaystyle (f*g)(x)=\int _{-\infty }^{\infty }f(y)g(x-y)\,dy.}
 	$$
-
 	 Then R is a rng, but not a ring: the [Dirac delta function](https://en.wikipedia.org/wiki/Dirac_delta_function "Dirac delta function") has the property of a multiplicative identity, but it is not a function and hence is not an element of R.
 
 ## Basic concepts
@@ -258,23 +257,18 @@ ${\displaystyle {\begin{aligned}&(r_{1},s_{1})+(r_{2},s_{2})=(r_{1}+r_{2},s_{1}+
 for all *r* <sub>1</sub>, *r* <sub>2</sub> in R and *s* <sub>1</sub>, *s* <sub>2</sub> in S. The ring *R* × *S* with the above operations of addition and multiplication and the multiplicative identity (1, 1) is called the **[direct product](https://en.wikipedia.org/wiki/Direct_product_of_rings "Direct product of rings")** of R with S. The same construction also works for an arbitrary family of rings: if R <sub>i</sub> are rings indexed by a set I, then ${\textstyle \prod _{i\in I}R_{i}}$ is a ring with componentwise addition and multiplication.
 
 Let R be a commutative ring and ${\displaystyle {\mathfrak {a}}_{1},\cdots ,{\mathfrak {a}}_{n}}$ be ideals such that ${\displaystyle {\mathfrak {a}}_{i}+{\mathfrak {a}}_{j}=(1)}$ whenever *i* ≠ *j*. Then the [Chinese remainder theorem](https://en.wikipedia.org/wiki/Chinese_remainder_theorem "Chinese remainder theorem") says there is a canonical ring isomorphism:
-
 $$
 {\displaystyle R/{\textstyle \bigcap _{i=1}^{n}{{\mathfrak {a}}_{i}}}\simeq \prod _{i=1}^{n}{R/{\mathfrak {a}}_{i}},\qquad x{\bmod {\textstyle \bigcap _{i=1}^{n}{\mathfrak {a}}_{i}}}\mapsto (x{\bmod {\mathfrak {a}}}_{1},\ldots ,x{\bmod {\mathfrak {a}}}_{n}).}
 $$
 
 A "finite" direct product may also be viewed as a direct sum of ideals.[^41] Namely, let ${\displaystyle R_{i},1\leq i\leq n}$ be rings, ${\textstyle R_{i}\to R=\prod R_{i}}$ the inclusions with the images ${\displaystyle {\mathfrak {a}}_{i}}$ (in particular ${\displaystyle {\mathfrak {a}}_{i}}$ are rings though not subrings). Then ${\displaystyle {\mathfrak {a}}_{i}}$ are ideals of R and
-
 $$
 {\displaystyle R={\mathfrak {a}}_{1}\oplus \cdots \oplus {\mathfrak {a}}_{n},\quad {\mathfrak {a}}_{i}{\mathfrak {a}}_{j}=0,i\neq j,\quad {\mathfrak {a}}_{i}^{2}\subseteq {\mathfrak {a}}_{i}}
 $$
-
  as a direct sum of abelian groups (because for abelian groups finite products are the same as direct sums). Clearly the direct sum of such ideals also defines a product of rings that is isomorphic to R. Equivalently, the above can be done through [central idempotents](https://en.wikipedia.org/wiki/Central_idempotent "Central idempotent"). Assume that R has the above decomposition. Then we can write
-
 $$
 {\displaystyle 1=e_{1}+\cdots +e_{n},\quad e_{i}\in {\mathfrak {a}}_{i}.}
 $$
-
  By the conditions on ${\displaystyle {\mathfrak {a}}_{i},}$ one has that e <sub>i</sub> are central idempotents and *e <sub>i</sub> e <sub>j</sub>* = 0, *i* ≠ *j* (orthogonal). Again, one can reverse the construction. Namely, if one is given a partition of 1 in orthogonal central idempotents, then let ${\displaystyle {\mathfrak {a}}_{i}=Re_{i},}$ which are two-sided ideals. If each e <sub>i</sub> is not a sum of orthogonal central idempotents,[^5] then their direct sum is isomorphic to R.
 
 An important application of an infinite direct product is the construction of a [projective limit](https://en.wikipedia.org/wiki/Projective_limit "Projective limit") of rings (see below). Another application is a [restricted product](https://en.wikipedia.org/wiki/Restricted_product "Restricted product") of a family of rings (cf. [adele ring](https://en.wikipedia.org/wiki/Adele_ring "Adele ring")).
@@ -371,9 +365,7 @@ The most important properties of localization are the following: when R is a com
 	$$
 	{\displaystyle 0\to M'\left[S^{-1}\right]\to M\left[S^{-1}\right]\to M''\left[S^{-1}\right]\to 0}
 	$$
-
 	 is exact over ${\displaystyle R\left[S^{-1}\right]}$ whenever ${\displaystyle 0\to M'\to M\to M''\to 0}$ is exact over R.
-
 - Conversely, if ${\displaystyle 0\to M'_{\mathfrak {m}}\to M_{\mathfrak {m}}\to M''_{\mathfrak {m}}\to 0}$ is exact for any maximal ideal ${\displaystyle {\mathfrak {m}},}$ then ${\displaystyle 0\to M'\to M\to M''\to 0}$ is exact.
 - A remark: localization is no help in proving a global existence. One instance of this is that if two modules are isomorphic at all prime ideals, it does not follow that they are isomorphic. (One way to explain this is that the localization allows one to view a module as a sheaf over prime ideals and a sheaf is inherently a local notion.)
 
@@ -406,7 +398,6 @@ Let *A*, *B* be algebras over a commutative ring R. Then the tensor product of R
 A [nonzero](https://en.wikipedia.org/wiki/Zero_ring "Zero ring") ring with no nonzero [zero-divisors](https://en.wikipedia.org/wiki/Zero-divisor "Zero-divisor") is called a [domain](https://en.wikipedia.org/wiki/Domain_(ring_theory) "Domain (ring theory)"). A commutative domain is called an [integral domain](https://en.wikipedia.org/wiki/Integral_domain "Integral domain"). The most important integral domains are principal ideal domains, PIDs for short, and fields. A principal ideal domain is an integral domain in which every ideal is principal. An important class of integral domains that contain a PID is a [unique factorization domain](https://en.wikipedia.org/wiki/Unique_factorization_domain "Unique factorization domain") (UFD), an integral domain in which every nonunit element is a product of [prime elements](https://en.wikipedia.org/wiki/Prime_element "Prime element") (an element is prime if it generates a [prime ideal](https://en.wikipedia.org/wiki/Prime_ideal "Prime ideal").) The fundamental question in [algebraic number theory](https://en.wikipedia.org/wiki/Algebraic_number_theory "Algebraic number theory") is on the extent to which the [ring of (generalized) integers](https://en.wikipedia.org/wiki/Ring_of_integers "Ring of integers") in a [number field](https://en.wikipedia.org/wiki/Number_field "Number field"), where an "ideal" admits prime factorization, fails to be a PID.
 
 Among theorems concerning a PID, the most important one is the [structure theorem for finitely generated modules over a principal ideal domain](https://en.wikipedia.org/wiki/Structure_theorem_for_finitely_generated_modules_over_a_principal_ideal_domain "Structure theorem for finitely generated modules over a principal ideal domain"). The theorem may be illustrated by the following application to linear algebra.[^52] Let V be a finite-dimensional vector space over a field k and *f*: *V* → *V* a linear map with minimal polynomial q. Then, since *k* \[*t*\] is a unique factorization domain, q factors into powers of distinct irreducible polynomials (that is, prime elements):
-
 $$
 {\displaystyle q=p_{1}^{e_{1}}\ldots p_{s}^{e_{s}}.}
 $$
@@ -483,7 +474,6 @@ Examples:
 	$$
 	{\displaystyle (f*g)(t)=\sum _{s\in G}f(s)g(t-s).}
 	$$
-
 	 It also comes with the valuation v such that *v* (*f*) is the least element in the support of f. The subring consisting of elements with finite support is called the [group ring](https://en.wikipedia.org/wiki/Group_ring "Group ring") of G (which makes sense even if G is not commutative). If G is the ring of integers, then we recover the previous example (by identifying f with the series whose nth coefficient is *f* (*n*).)
 
 ## Rings with extra structure

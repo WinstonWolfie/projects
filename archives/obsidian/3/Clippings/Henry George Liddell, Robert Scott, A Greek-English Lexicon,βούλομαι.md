@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Henry George Liddell, Robert Scott, A Greek-English Lexicon,βούλομαι"
 source: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=bou/lomai"
 author:

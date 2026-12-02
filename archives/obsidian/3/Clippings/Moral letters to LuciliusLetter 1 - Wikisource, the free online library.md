@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Moral letters to Lucilius/Letter 1 - Wikisource, the free online library"
 source: "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1"
 author:

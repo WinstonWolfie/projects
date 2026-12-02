@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations VII.26 — academic edition
 source: https://readaurelius.org/passage/7/26
 author:

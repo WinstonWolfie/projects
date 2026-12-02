@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/Roy_Meadow
 created: 2026-09-18
 ---

@@ -1,4 +1,4 @@
-﻿---
+---
 source: "[[How to Read a Book.epub#cfi=/6/116!/4[TI1E0-2148a5cb20e6432191e13e6b5de62442]/24/4/1:0&end=/6/116!/4[TI1E0-2148a5cb20e6432191e13e6b5de62442]/856/2/1:11]]"
 related: "[[A spreadsheet of the Great Books of the Western World]]"
 created: 2026-07-27

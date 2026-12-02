@@ -1,4 +1,4 @@
-﻿---
+---
 title: Bézout's identity
 source: https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity
 author:
@@ -25,19 +25,15 @@ A [Bézout domain](https://en.wikipedia.org/wiki/B%C3%A9zout_domain "Bézout dom
 ## Structure of solutions
 
 If *a* and *b* are not both zero and one pair of Bézout coefficients (*x*, *y*) has been computed (for example, using the [extended Euclidean algorithm](https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm "Extended Euclidean algorithm")), all pairs can be represented in the form
-
 $$
 {\displaystyle \left(x-k{\frac {b}{d}},\ y+k{\frac {a}{d}}\right),}
 $$
-
  where *k* is an arbitrary integer, *d* is the greatest common divisor of *a* and *b*, and the fractions simplify to integers.
 
 If a and b are both nonzero and none of them divides the other, then exactly two of the pairs of Bézout coefficients satisfy
-
 $$
 {\displaystyle |x|<\left|{\frac {b}{d}}\right|\quad {\text{and}}\quad |y|<\left|{\frac {a}{d}}\right|.}
 $$
-
  If a and b are both positive, one has ${\displaystyle x>0}$ and ${\displaystyle y<0}$ for one of these pairs, and ${\displaystyle x<0}$ and ${\displaystyle y>0}$ for the other. If *a* > 0 is a divisor of b (including the case ${\displaystyle b=0}$), then one pair of Bézout coefficients is (1, 0).
 
 This relies on a property of [Euclidean division](https://en.wikipedia.org/wiki/Euclidean_division "Euclidean division"): given two non-zero integers *c* and *d*, if d does not divide c, there is exactly one pair (*q*, *r*) such that *c* = *dq* + *r* and 0 < *r* < | *d* |, and another one such that *c* = *dq* + *r* and −| *d* | < *r* < 0.
@@ -69,17 +65,13 @@ An immediate [corollary](https://en.wikipedia.org/wiki/Corollary "Corollary") of
 ### For three or more integers
 
 Bézout's identity can be extended to more than two integers: if
-
 $$
 {\displaystyle \gcd(a_{1},a_{2},\ldots ,a_{n})=d}
 $$
-
  then there are integers ${\displaystyle x_{1},x_{2},\ldots ,x_{n}}$ such that
-
 $$
 {\displaystyle d=a_{1}x_{1}+a_{2}x_{2}+\cdots +a_{n}x_{n}}
 $$
-
  has the following properties:
 
 - *d* is the smallest positive integer of this form

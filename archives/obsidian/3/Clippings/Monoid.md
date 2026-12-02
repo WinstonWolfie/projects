@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Monoid"
 source: "https://en.wikipedia.org/wiki/Monoid"
 author:
@@ -94,9 +94,7 @@ A monoid for which the operation is commutative for some, but not all elements i
 $$
 {\displaystyle {\begin{bmatrix}0&1&2&\cdots &n-2&n-1\\1&2&3&\cdots &n-1&k\end{bmatrix}}}
 $$
-
  or, equivalently
-
 $$
 {\displaystyle f(i):={\begin{cases}i+1,&{\text{if }}0\leq i<n-1\\k,&{\text{if }}i=n-1.\end{cases}}}
 $$
@@ -223,7 +221,6 @@ There is also a notion of [monoid object](https://en.wikipedia.org/wiki/Monoid_(
 In computer science, many [abstract data types](https://en.wikipedia.org/wiki/Abstract_data_types "Abstract data types") can be endowed with a monoid structure. In a common pattern, a [sequence](https://en.wikipedia.org/wiki/Sequence "Sequence") of elements of a monoid is " [folded](https://en.wikipedia.org/wiki/Fold_(higher-order_function) "Fold (higher-order function)") " or "accumulated" to produce a final value. For instance, many iterative algorithms need to update some kind of "running total" at each iteration; this pattern may be elegantly expressed by a monoid operation. Alternatively, the associativity of monoid operations ensures that the operation can be [parallelized](https://en.wikipedia.org/wiki/Parallelization "Parallelization") by employing a [prefix sum](https://en.wikipedia.org/wiki/Prefix_sum "Prefix sum") or similar algorithm, in order to utilize multiple cores or processors efficiently.
 
 Given a sequence of values of type *M* with identity element *ε* and associative operation •, the *fold* operation is defined as follows:
-
 $$
 {\displaystyle \mathrm {fold} :M^{*}\rightarrow M=\ell \mapsto {\begin{cases}\varepsilon &{\text{if }}\ell =\mathrm {nil} \\m\bullet \mathrm {fold} \,\ell '&{\text{if }}\ell =\mathrm {cons} \,m\,\ell '\end{cases}}}
 $$
@@ -239,35 +236,27 @@ For example, if we have a [multiset](https://en.wikipedia.org/wiki/Multiset "Mul
 ## Complete monoids
 
 A **complete monoid** is a commutative monoid equipped with an [infinitary](https://en.wikipedia.org/wiki/Finitary "Finitary") sum operation ${\displaystyle \Sigma _{I}}$ for any [index set](https://en.wikipedia.org/wiki/Index_set "Index set") *I* such that [^13] [^14] [^15] [^16]
-
 $$
 {\displaystyle \sum _{i\in \emptyset }{m_{i}}=0;\quad \sum _{i\in \{j\}}{m_{i}}=m_{j};\quad \sum _{i\in \{j,k\}}{m_{i}}=m_{j}+m_{k}\quad {\text{ for }}j\neq k}
 $$
-
  and
-
 $$
 {\displaystyle \sum _{j\in J}{\sum _{i\in I_{j}}{m_{i}}}=\sum _{i\in I}m_{i}\quad {\text{ if }}\bigcup _{j\in J}I_{j}=I{\text{ and }}I_{j}\cap I_{j'}=\emptyset \quad {\text{ for }}j\neq j'}
 $$
-
 .
 
 An **ordered commutative monoid** is a commutative monoid *M* together with a [partial ordering](https://en.wikipedia.org/wiki/Partial_ordering "Partial ordering") ≤ such that *a* ≥ 0 for every *a* ∈ *M*, and *a* ≤ *b* implies *a* + *c* ≤ *b* + *c* for all *a*, *b*, *c* ∈ *M*.
 
 A **continuous monoid** is an ordered commutative monoid (*M*, ≤) in which every [directed subset](https://en.wikipedia.org/wiki/Directed_set "Directed set") has a [least upper bound](https://en.wikipedia.org/wiki/Least_upper_bound "Least upper bound"), and these least upper bounds are compatible with the monoid operation:
-
 $$
 {\displaystyle a+\sup S=\sup(a+S)}
 $$
-
  for every *a* ∈ *M* and directed subset *S* of *M*.
 
 If (*M*, ≤) is a continuous monoid, then for any index set *I* and collection of elements (*a* <sub><i>i</i></sub>) <sub><i>i</i> ∈ <i>I</i></sub>, one can define
-
 $$
 {\displaystyle \sum _{I}a_{i}=\sup _{{\text{finite }}E\subset I}\;\sum _{E}a_{i},}
 $$
-
  and *M* together with this infinitary sum operation is a complete monoid.[^16]
 
 [^1]: If both *e* <sub>1</sub> and *e* <sub>2</sub> satisfy the above equations, then *e* <sub>1</sub> = *e* <sub>1</sub> • *e* <sub>2</sub> = *e* <sub>2</sub>.

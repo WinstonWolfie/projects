@@ -1,4 +1,4 @@
-﻿---
+---
 full-title: "Buddhism without Beliefs: A Contemporary Guide to Awakening"
 book-file:
   - "[[Buddhism without Beliefs.epub]]"

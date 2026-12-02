@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The 1950s Were Not Good"
 source: "https://www.youtube.com/watch?v=cYJYzzT02MA"
 author:
@@ -15,13 +15,10 @@ tags:
 The past ain't what it used to be.
 
 Follow me: https://twitter.com/\_britmonkey
-
 Patreon: https://www.patreon.com/BritMonkey
-
 Merch: https://crowdmade.com/collections/britmonkey
 
 Sources & further reading: https://pastebin.com/tNTjPsS0
-
 Music used: https://pastebin.com/cFAUHzUC
 
 The really high quality footage of Soho in 1956 was upscaled by @livinghistoryaienhanced, who has a great catalogue of similar videos from all around the world, go check them out.

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Glossary of Stoicism terms
 source: https://en.wikipedia.org/wiki/Glossary_of_Stoicism_terms
 author:

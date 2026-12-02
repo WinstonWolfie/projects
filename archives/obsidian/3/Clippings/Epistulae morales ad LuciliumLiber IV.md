@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Epistulae morales ad Lucilium/Liber IV"
 source: "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IV"
 author:

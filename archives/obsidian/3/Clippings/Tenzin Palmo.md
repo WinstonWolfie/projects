@@ -1,4 +1,4 @@
-﻿---
+---
 title: Tenzin Palmo
 source: https://en.wikipedia.org/wiki/Tenzin_Palmo
 author:

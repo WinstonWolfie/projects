@@ -1,4 +1,4 @@
-﻿---
+---
 book-file: "[[Analysis I (Tao).pdf]]"
 solutions: https://taoanalysis.wordpress.com/analysis-i-exercises/
 lean: https://github.com/teorth/analysis

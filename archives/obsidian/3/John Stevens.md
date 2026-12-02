@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/John_Stevens_(scholar)
 created: 2026-11-09
 tags:

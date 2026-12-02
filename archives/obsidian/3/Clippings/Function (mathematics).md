@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Function (mathematics)"
 source: "https://en.wikipedia.org/wiki/Function_(mathematics)"
 author:

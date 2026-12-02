@@ -1,4 +1,4 @@
-﻿---
+---
 title: MU puzzle
 source: https://en.wikipedia.org/wiki/MU_puzzle
 author:

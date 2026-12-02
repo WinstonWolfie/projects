@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Fermat's little theorem"
 source: "https://en.wikipedia.org/wiki/Fermat's_little_theorem"
 author:
@@ -62,17 +62,13 @@ Several proofs of Fermat's little theorem are known. It is frequently proved as 
 The [converse](https://en.wikipedia.org/wiki/Logical_converse "Logical converse") of Fermat's little theorem fails for [Carmichael numbers](https://en.wikipedia.org/wiki/Carmichael_number "Carmichael number"). However, a slightly weaker variant of the converse is **Lehmer's theorem**:
 
 If there exists an integer a such that
-
 $$
 {\displaystyle a^{p-1}\equiv 1{\pmod {p}}}
 $$
-
  and for all primes q dividing *p* − 1 one has
-
 $$
 {\displaystyle a^{(p-1)/q}\not \equiv 1{\pmod {p}},}
 $$
-
  then p is prime.
 
 This theorem forms the basis for the [Lucas primality test](https://en.wikipedia.org/wiki/Lucas_primality_test "Lucas primality test"), an important [primality test](https://en.wikipedia.org/wiki/Primality_test "Primality test"), and Pratt's [primality certificate](https://en.wikipedia.org/wiki/Primality_certificate "Primality certificate").
@@ -82,11 +78,9 @@ This theorem forms the basis for the [Lucas primality test](https://en.wikipedia
 If a and p are coprime numbers such that *a* <sup><i>p</i> −1</sup> − 1 is divisible by p, then p need not be prime. If it is not, then p is called a *(Fermat) pseudoprime* to base a. The first pseudoprime to base 2 was found in 1820 by [Pierre Frédéric Sarrus](https://en.wikipedia.org/wiki/Pierre_Fr%C3%A9d%C3%A9ric_Sarrus "Pierre Frédéric Sarrus"): 341 = 11 × 31.[^12] [^13]
 
 A number p that is a Fermat pseudoprime to base a for every number a coprime to p is called a [Carmichael number](https://en.wikipedia.org/wiki/Carmichael_number "Carmichael number"). Alternately, any number p satisfying the equality
-
 $$
 {\displaystyle \gcd \left(p,\sum _{a=1}^{p-1}a^{p-1}\right)=1}
 $$
-
  is either a prime or a Carmichael number.
 
 ## Miller–Rabin primality test

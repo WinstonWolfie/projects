@@ -1,4 +1,4 @@
-﻿---
+---
 wiktionary: https://en.wiktionary.org/wiki/onero
 created: 2026-10-13
 tags:

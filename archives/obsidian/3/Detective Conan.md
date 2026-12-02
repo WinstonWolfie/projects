@@ -1,4 +1,4 @@
-﻿---
+---
 original-title: 名探偵コナン
 created: 2026-08-22
 tags:

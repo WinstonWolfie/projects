@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Spaced Repetition: Beginner Guide/FAQ"
 source: https://entropicthoughts.com/spaced-repetition-beginner-guide-faq
 author:

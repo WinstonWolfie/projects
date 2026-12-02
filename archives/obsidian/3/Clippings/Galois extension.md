@@ -1,4 +1,4 @@
-﻿---
+---
 title: Galois extension
 source: https://en.wikipedia.org/wiki/Galois_extension
 author:

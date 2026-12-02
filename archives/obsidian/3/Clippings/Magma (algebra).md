@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Magma (algebra)"
 source: "https://en.wikipedia.org/wiki/Magma_(algebra)"
 author:

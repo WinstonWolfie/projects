@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Richter: The Enigma (Bruno Monsaingeon, 1998)"
 source: https://www.youtube.com/watch?v=ZNmb7It0G7c
 author:
@@ -16,9 +16,7 @@ tags:
 ![](https://www.youtube.com/watch?v=ZNmb7It0G7c)
 
 Richter: The Enigma
-
 Great Artists of the 20th Century
-
 A film by Bruno Monsaingeon
 
 (NVC Arts, 1998)
@@ -38,13 +36,10 @@ But most of all this documentary is rich with archive footage of Richter in conc
 Performance extracts include works by Prokofiev, Rachmaninoff, R. Strauss, Chopin, Liszt, Beethoven, Haydn, Mozart, Brahms, Mendelssohn, Schumann, Schubert, Bach, Debussy, Ravel and Shostakovich.
 
 Executive Producers: PIERRE-OLIVIER BARDET, IDEAL AUDIENCE and STEPHEN WRIGHT, IMG ARTISTS
-
 Executive Producer for NVC ARTS: CLIVE SUGARS
 
 Also in the Great Artists of the 20th Century series:
-
 David Oistrakh, Artist of the People?
-
 Dietrich Fischer-Dieskau, Autumn Journey
 
 Visit NVC ARTS’ Website: http://www.nvcarts.com
@@ -52,13 +47,9 @@ Visit NVC ARTS’ Website: http://www.nvcarts.com
 BOOKLET ENCLOSED • MIT DEUTCHEM TEXTHEFT • LIVRET D’INFORMATION IN FRANCAIS INCLUS • INCLUYE FOLLETO EN ESPANOL
 
 BOOKLET EDITOR: SHELAGH HUGHES • COVER DESIGN: PAT DOYLE
-
 PHOTOGRAPHY: SVIATOSLAV RICHTER PRIVATE COLLECTION
-
 AN IDEALE AUDIENCE & IMG ARTISTS PRODUCTION IN COPRODUCTION WITH LA SEPT ARTE, BAYERISCHER RUNDFUNK & IMALYRE GROUPE FRANCE TELECOM WITH THE PARTICIPATION OF SVERIGES TELEVISION, YLE, NRK, FERNSEHEN DRS, TELEFISIONE SVIZZERA-TSI, TELEVISION SUISSE ROMANDE, CANAL ONCE TV, FONDS D’ ACTION SECAM AND THE GENEROUS SUPPORT OF YAMAHA
-
 © IDEALE AUDIENCE / IMG ARTISTS / LA SEPT ARTE / IMALYRE GROUPE FRANCE TELECOM 1998
-
 ℗ NVC ARTS 1998 A WARNER MUSIC GROUP COMPANY
 
 Uploader's note: Sourced from VHS cassette tape. I do not own the copyright on this content; it is presented here strictly for educational purposes. With that in mind, I urge you to donate to Archive.org and its mission to preserve the past digitally for future generations to enjoy. https://archive.org/donate/

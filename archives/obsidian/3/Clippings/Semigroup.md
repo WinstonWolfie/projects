@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Semigroup"
 source: "https://en.wikipedia.org/wiki/Semigroup"
 author:
@@ -176,11 +176,9 @@ where ${\displaystyle H^{2}}$ is a [Sobolev space](https://en.wikipedia.org/wiki
 ${\displaystyle {\begin{cases}{\dot {u}}(t)=Au(t);\\u(0)=u_{0}.\end{cases}}}$
 
 On an heuristic level, the solution to this problem "ought" to be
-
 $$
 {\displaystyle u(t)=\exp(tA)u_{0}.}
 $$
-
  However, for a rigorous treatment, a meaning must be given to the [exponential](https://en.wikipedia.org/wiki/Exponentiation "Exponentiation") of *tA*. As a function of *t*, exp(*tA*) is a semigroup of operators from *X* to itself, taking the initial state *u* <sub>0</sub> at time *t* = 0 to the state *u* (*t*) = exp(*tA*) *u* <sub>0</sub> at time *t*. The operator *A* is said to be the [infinitesimal generator](https://en.wikipedia.org/wiki/C0_semigroup#Infinitesimal_generator "C0 semigroup") of the semigroup.
 
 ## History

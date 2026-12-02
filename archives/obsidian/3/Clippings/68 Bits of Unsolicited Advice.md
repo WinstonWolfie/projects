@@ -1,4 +1,4 @@
-﻿---
+---
 author:
   - "[[Kevin Kelly]]"
 source: https://kk.org/thetechnium/68-bits-of-unsolicited-advice/

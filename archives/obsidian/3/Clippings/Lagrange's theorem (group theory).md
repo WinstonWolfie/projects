@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Lagrange's theorem (group theory)"
 source: "https://en.wikipedia.org/wiki/Lagrange's_theorem_(group_theory)"
 author:

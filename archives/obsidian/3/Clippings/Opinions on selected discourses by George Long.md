@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Opinions on selected discourses by George Long?"
 source: "https://www.reddit.com/r/Stoicism/comments/nfc4cq/opinions_on_selected_discourses_by_george_long/"
 author:

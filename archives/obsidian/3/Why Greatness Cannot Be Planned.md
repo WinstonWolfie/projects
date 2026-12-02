@@ -1,4 +1,4 @@
-﻿---
+---
 book-file: "[[Why Greatness Cannot Be Planned.epub]]"
 created: 2026-07-08
 ---

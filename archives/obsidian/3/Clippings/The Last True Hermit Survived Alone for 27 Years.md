@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Last True Hermit Survived Alone for 27 Years
 source: https://www.youtube.com/watch?v=uFcbAllQmxc
 author:

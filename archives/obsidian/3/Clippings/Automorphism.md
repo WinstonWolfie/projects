@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Automorphism"
 source: "https://en.wikipedia.org/wiki/Automorphism"
 author:
@@ -28,7 +28,6 @@ The automorphisms of an object X form a [group](https://en.wikipedia.org/wiki/Gr
 The automorphism group of an object *X* in a category *C* is often denoted Aut <sub><i>C</i></sub> (*X*), or simply Aut(*X*) if the category is clear from context.
 
 [[automorphism]]
-
 - In [elementary arithmetic](https://en.wikipedia.org/wiki/Elementary_arithmetic "Elementary arithmetic"), the set of [integers](https://en.wikipedia.org/wiki/Integer "Integer"), ⁠ ${\displaystyle \mathbb {Z} }$ ⁠, considered as a group under addition, has a unique nontrivial automorphism: negation. Considered as a ring, however, it has only the trivial automorphism. Generally speaking, negation is an automorphism of any [abelian group](https://en.wikipedia.org/wiki/Abelian_group "Abelian group"), but not of a ring or field.
 - A group automorphism is a [group isomorphism](https://en.wikipedia.org/wiki/Group_isomorphism "Group isomorphism") from a group to itself. Informally, it is a permutation of the group elements such that the structure remains unchanged. For every group *G* there is a natural group homomorphism *G* → Aut(*G*) whose [image](https://en.wikipedia.org/wiki/Image_(mathematics) "Image (mathematics)") is the group Inn(*G*) of [inner automorphisms](https://en.wikipedia.org/wiki/Inner_automorphism "Inner automorphism") and whose [kernel](https://en.wikipedia.org/wiki/Kernel_(algebra) "Kernel (algebra)") is the [center](https://en.wikipedia.org/wiki/Center_(group_theory) "Center (group theory)") of *G*. Thus, if *G* has [trivial](https://en.wikipedia.org/wiki/Trivial_group "Trivial group") center it can be embedded into its own automorphism group.[^1]
 - In [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra "Linear algebra"), an [endomorphism](https://en.wikipedia.org/wiki/Endomorphism "Endomorphism") of a [vector space](https://en.wikipedia.org/wiki/Vector_space "Vector space") *V* is a [linear operator](https://en.wikipedia.org/wiki/Linear_transformation "Linear transformation") *V* → *V*. An automorphism is an invertible linear operator on *V*. When the vector space is finite-dimensional, the automorphism group of *V* is the same as the [general linear group](https://en.wikipedia.org/wiki/General_linear_group "General linear group"), GL(*V*). (The algebraic structure of [all endomorphisms of *V*](https://en.wikipedia.org/wiki/Endomorphism_algebra "Endomorphism algebra") is itself an algebra over the same base field as *V*, whose [invertible elements](https://en.wikipedia.org/wiki/Group_of_units "Group of units") precisely consist of GL(*V*).)

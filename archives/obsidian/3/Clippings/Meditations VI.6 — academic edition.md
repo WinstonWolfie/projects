@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations VI.6 — academic edition"
 source: "https://readaurelius.org/passage/6/6"
 author:

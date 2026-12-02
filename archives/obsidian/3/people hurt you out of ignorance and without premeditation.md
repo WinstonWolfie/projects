@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-09-15
 ---
 This note is inspired by: [[No Era Contra Ti - La Rueda de las Armas Afiladas (Corto de la lección 6)  Lama Rinchen]].

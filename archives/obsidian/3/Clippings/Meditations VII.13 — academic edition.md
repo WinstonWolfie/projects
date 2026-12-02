@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations VII.13 — academic edition
 source: https://readaurelius.org/passage/7/13
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Chapter 30 | Dickinson College Commentaries"
 source: "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-30"
 author:

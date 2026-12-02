@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Proof of Fermat Last Theorem FROM SCRATCH"
 source: "https://www.youtube.com/watch?v=9f-hGSh8lF0"
 author:
@@ -19,7 +19,6 @@ Feel free to use and share, but please credit me and include a link to the origi
 Q. How rigorously does this video treat Fermat’s Last Theorem?
 
 Fermat’s Last Theorem follows from the modularity theorem together with Ribet’s theorem. Wiles proved the part of the modularity theorem that was needed at the time which is the semistable case.
-
 The goal of this video is to explain, in the language of mathematics, why these results imply Fermat’s Last Theorem. However, it DOES NOT prove major results such as the modularity theorem or Ribet’s theorem themselves. In one sentence, this video explains how what Wiles proved ultimately led to a proof of Fermat’s Last Theorem.
 
 Q. Does this video contain Wiles’s complete proof?
@@ -29,17 +28,13 @@ No. Please refer to the first answer above. Wiles’s proof is extraordinarily d
 Q. Will I really understand the proof of Fermat’s Last Theorem after watching this video?
 
 In theory, yes. In practice, however, it will not be easy to understand everything simply by watching this video once.
-
 I recommend using the video as a roadmap. Whenever you encounter an unfamiliar concept, you can pause and study it separately before returning to the video.
-
 One piece of advice: rather than trying to understand every single detail, focus first on the overall story. Failing to follow the proof of one particular theorem or not understanding one example does not necessarily prevent you from understanding the broader argument.
 
 Q. What background knowledge do I need?
 
 This video was made primarily for viewers who are familiar with mathematics at roughly the high school level.
-
 It uses concepts such as functions, equations, polynomials, vectors, greatest common divisors, basic calculus, complex numbers, and mathematical induction. However, you do not need to be completely comfortable with every one of these topics before starting.
-
 There is no single prerequisite that you absolutely must satisfy in order to watch the video. Even if your mathematical background is limited, you can still follow the overall story and use the video as a guide for deciding what to study next.
 
 Q. What should I do if I find an error?
@@ -55,65 +50,45 @@ My email: belikewater050412@gmail.com
 Chapter 1. Basics
 
 0:00 Introduction
-
 5:19 Basic set/number theory
-
 17:01 Proof of FLT for n = 3
-
 27:49 Proof of FLT for n = 4
-
 38:59 Basic Calculus and Complex Analysis
 
 Chapter 2. Linear Algebra
 
 1:07:03 Matrices, Linear Systems, and Determinants
-
 1:40:28 Vector Spaces, Basis, and Dimension
-
 2:02:27 Linear Transformations, Eigenvalues, Inner Products, and the Spectral Theorem
 
 Chapter 3. Abstract Algebra
 
 2:44:50 Groups, Homomorphisms, and Group Actions
-
 3:36:07 Rings, Fields, Ideals, and Unique Factorization
-
 4:16:53 Field Extensions and Galois Theory
-
 4:37:32 Galois Representations, Ramification, and Frobenius
-
 4:54:08 p-adic Valuations and p-adic Numbers
 
 Chapter 4. Elliptic Curves
 
 5:13:30 Projective Geometry and the Definition of Elliptic Curves
-
 5:30:52 The Group Law on Elliptic Curves
-
 5:38:44 Reduction Modulo p, Point Counting, and Frobenius
-
 5:46:45 Torsion Points, Tate Modules, and Galois Representations
-
 6:18:21 Invariants, Minimal Models, Semistability, L-functions, and the Conductor
 
 Chapter 5. Modular Forms
 
 6:38:21 The Eta Function, Modular Group, and Modular Forms
-
 7:07:36 Spaces of Modular Forms and the Petersson Inner Product
-
 7:14:59 Hecke Operators and Hecke Forms
-
 7:48:27 L-functions, Newforms, and Galois Representations
 
 Chapter 6. The Endgame
 
 8:03:02 Four Clues Connecting Elliptic Curves and Modular Forms
-
 8:22:40 The Modularity Theorem and Galois Representations
-
 8:31:10 Serre, Ribet, and the Frey Curve
-
 8:48:36 The Final Proof of Fermat’s Last Theorem
 
 ## Transcript

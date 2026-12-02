@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Absorbing element"
 source: "https://en.wikipedia.org/wiki/Absorbing_element"
 author:
@@ -25,7 +25,6 @@ Absorbing elements are particularly interesting for [semigroups](https://en.wiki
 ## Examples
 
 [[absorbing element]]
-
 - [Floating point](https://en.wikipedia.org/wiki/Floating_point "Floating point") arithmetics as defined in IEEE-754 standard contains a special value called Not-a-Number (${\displaystyle \mathrm {NaN} }$). It is an absorbing element for every operation; i.e., ${\displaystyle x+\mathrm {NaN} =\mathrm {NaN} +x=\mathrm {NaN} }$, ${\displaystyle x-\mathrm {NaN} =\mathrm {NaN} -x=\mathrm {NaN} }$, etc.
 - The set of [binary relations](https://en.wikipedia.org/wiki/Binary_relations "Binary relations") over a set ${\displaystyle X}$, together with the [composition of relations](https://en.wikipedia.org/wiki/Composition_of_relations "Composition of relations") forms a [monoid](https://en.wikipedia.org/wiki/Monoid "Monoid") with zero, where the zero element is the [empty relation](https://en.wikipedia.org/wiki/Empty_relation "Empty relation") ([empty set](https://en.wikipedia.org/wiki/Empty_set "Empty set")).
 - The closed interval ${\displaystyle H=[0,1]}$ with ${\displaystyle x*y=\min(x,y)}$ is also a monoid with zero, and the zero element is ${\displaystyle 0}$.

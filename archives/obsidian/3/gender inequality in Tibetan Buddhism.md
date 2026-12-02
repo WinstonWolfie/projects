@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-09-08
 tags:
   - gender-inequality

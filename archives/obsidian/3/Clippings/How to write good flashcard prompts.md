@@ -1,4 +1,4 @@
-﻿---
+---
 title: How to write good prompts
 source: https://andymatuschak.org/prompts/
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Binary operation"
 source: "https://en.wikipedia.org/wiki/Binary_operation"
 author:

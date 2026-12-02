@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - St Jerome
   - Saint Jerome

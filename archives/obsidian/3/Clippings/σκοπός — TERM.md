@@ -1,4 +1,4 @@
-﻿---
+---
 title: "σκοπός — TERM"
 source: "https://readaurelius.org/term/skopos"
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 clipping:
   - "[[Charlton T. Lewis, An Elementary Latin Dictionary,commōtus]]"
 created: 2026-10-07

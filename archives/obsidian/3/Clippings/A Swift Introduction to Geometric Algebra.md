@@ -1,4 +1,4 @@
-﻿---
+---
 title: A Swift Introduction to Geometric Algebra
 source: https://www.youtube.com/watch?v=60z_hpEAtD8
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Cayley table"
 source: "https://planetmath.org/cayleytable"
 author:

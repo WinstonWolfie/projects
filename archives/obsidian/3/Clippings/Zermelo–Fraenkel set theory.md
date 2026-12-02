@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Zermelo–Fraenkel set theory"
 source: "https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory#Axioms"
 author:
@@ -91,7 +91,6 @@ With the axioms of pairing and union, this implies that no set is an element of 
 ### Axiom schema of specification (or of separation, or of restricted comprehension) - 3
 
 Subsets are commonly constructed using [set builder notation](https://en.wikipedia.org/wiki/Set_builder_notation "Set builder notation"). For example, the even integers can be constructed as the subset of the integers ${\displaystyle \mathbb {Z} }$ satisfying the [congruence modulo](https://en.wikipedia.org/wiki/Congruence_modulo_n "Congruence modulo n") predicate ${\displaystyle x\equiv 0{\pmod {2}}}:$
-
  ${\displaystyle \{x\in \mathbb {Z} :x\equiv 0{\pmod {2}}\}.}$
 
 In general, the subset of a set ${\displaystyle z}$ obeying a formula ${\displaystyle \varphi (x)}$ with one free variable ${\displaystyle x}$ may be written as:
@@ -119,7 +118,6 @@ Thus, the [axiom of the empty set](https://en.wikipedia.org/wiki/Axiom_of_the_em
 ### Axiom of pairing - 4
 
 If ${\displaystyle x}$ and ${\displaystyle y}$ are sets, then there exists a set which contains ${\displaystyle x}$ and ${\displaystyle y}$ as elements; for example, if ${\displaystyle x=\{1,2\}}$ and ${\displaystyle y=\{2,3\}},$then ${\displaystyle z}$ might be ${\displaystyle \{\{1,2\},\{2,3\}\}}.$
-
  ${\displaystyle \forall x\forall y\exists z((x\in z)\land (y\in z)).}$
 
 The axiom schema of specification must be used to reduce this to a set with exactly these two elements.
@@ -129,7 +127,6 @@ The axiom schema of specification must be used to reduce this to a set with exac
 The [union](https://en.wikipedia.org/wiki/Union_(set_theory) "Union (set theory)") over the elements of a set exists. For example, the union over the elements of the set ${\displaystyle \{\{1,2\},\{2,3\}\}}$ is ${\displaystyle \{1,2,3\}.}$
 
 The axiom of union states that for any set of sets ${\displaystyle {\mathcal {F}}},$there is a set ${\displaystyle A}$ containing every element that is a member of some member of ${\displaystyle {\mathcal {F}}}:$
-
  ${\displaystyle \forall {\mathcal {F}}\,\exists A\,\forall Y\,\forall x[(x\in Y\land Y\in {\mathcal {F}})\Rightarrow x\in A].}$
 
 Although this formula doesn't directly assert the existence of ${\displaystyle \cup {\mathcal {F}}},$the set ${\displaystyle \cup {\mathcal {F}}}$ can be constructed from ${\displaystyle A}$ in the above using the axiom schema of specification:
@@ -168,11 +165,9 @@ More colloquially, there exists a set X having infinitely many members. These me
 ### Axiom of power set - 8
 
 By definition, a set ${\displaystyle z}$ is a [subset](https://en.wikipedia.org/wiki/Subset "Subset") of a set ${\displaystyle x}$ if and only if every element of ${\displaystyle z}$ is also an element of ${\displaystyle x}:$
-
  ${\displaystyle (z\subseteq x)\Leftrightarrow (\forall q(q\in z\Rightarrow q\in x)).}$
 
 The Axiom of power set states that for any set ${\displaystyle x},$there is a set ${\displaystyle y}$ that contains every subset of ${\displaystyle x}:$
-
  ${\displaystyle \forall x\exists y\forall z(z\subseteq x\Rightarrow z\in y).}$
 
 The axiom schema of specification is then used to define the [power set](https://en.wikipedia.org/wiki/Power_set "Power set") ${\displaystyle {\mathcal {P}}(x)}$ as the subset of such a ${\displaystyle y}$ containing the subsets of ${\displaystyle x}$ exactly:
@@ -186,11 +181,9 @@ The following axiom is added to turn ZF into ZFC:
 ### Axiom of well-ordering (choice) - 9
 
 The last axiom, commonly known as the [axiom of choice](https://en.wikipedia.org/wiki/Axiom_of_choice "Axiom of choice"), is presented here as a property about [well-orders](https://en.wikipedia.org/wiki/Well-order "Well-order"), as in [Kunen (1980)](#CITEREFKunen1980). For any set ${\displaystyle X},$there exists a [binary relation](https://en.wikipedia.org/wiki/Binary_relation "Binary relation") ${\displaystyle R}$ which [well-orders](https://en.wikipedia.org/wiki/Well-order "Well-order") ${\displaystyle X}.$This means ${\displaystyle R}$ is a [linear order](https://en.wikipedia.org/wiki/Linear_order "Linear order") on ${\displaystyle X}$ such that every nonempty [subset](https://en.wikipedia.org/wiki/Subset "Subset") of ${\displaystyle X}$ has a [least element](https://en.wikipedia.org/wiki/Least_element "Least element") under the order ${\displaystyle R}.$
-
  ${\displaystyle \forall X\exists R(R\;{\mbox{well-orders}}\;X).}$
 
 Given axioms 1–8, many statements are provably equivalent to axiom 9. The most common of these goes as follows. Let ${\displaystyle X}$ be a set whose members are all nonempty. Then there exists a function ${\displaystyle f}$ from ${\displaystyle X}$ to the union of the members of ${\displaystyle X},$called a " [choice function](https://en.wikipedia.org/wiki/Choice_function "Choice function") ", such that for all ${\displaystyle Y\in X}$ one has ${\displaystyle f(Y)\in Y}.$
-
 Formally, this may be expressed as follows:
 
  ${\displaystyle \forall X\left[\varnothing \notin X\Rightarrow \exists f\left[f\colon X\to \bigcup X\land \forall Y\in X\,(f(Y)\in Y)\right]\right].}$

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Field (mathematics)"
 source: "https://en.wikipedia.org/wiki/Field_(mathematics)"
 author:
@@ -368,11 +368,9 @@ These two types of local fields share some fundamental similarities. In this rel
 ### Differential fields
 
 [Differential fields](https://en.wikipedia.org/wiki/Differential_field "Differential field") are fields equipped with a [derivation](https://en.wikipedia.org/wiki/Derivation_(abstract_algebra) "Derivation (abstract algebra)"), that is, an operator **D** such that
-
 $$
 {\displaystyle \mathbf {D} (ab)=\mathbf {D} (a)b+a\mathbf {D} (b)}
 $$
-
  for all elements a and b of the field.[^51] For example, the field **R** (*X*), together with the standard derivative operator **D** on polynomials, forms a differential field. These fields are central to [differential Galois theory](https://en.wikipedia.org/wiki/Differential_Galois_theory "Differential Galois theory"), a variant of Galois theory dealing with [linear differential equations](https://en.wikipedia.org/wiki/Linear_differential_equation "Linear differential equation").
 
 ## Galois theory

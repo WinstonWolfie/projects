@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Subgroup"
 source: "https://en.wikipedia.org/wiki/Subgroup"
 author:
@@ -63,7 +63,6 @@ If *aH* = *Ha* for every a in G, then H is said to be a [normal subgroup](https:
 ## Example: Subgroups of S4
 
 The [symmetric group](https://en.wikipedia.org/wiki/Symmetric_group "Symmetric group") S <sub>4</sub> is the group whose elements are the [permutations](https://en.wikipedia.org/wiki/Permutation "Permutation") of ${\displaystyle \{1,2,3,4\}}$.
-
 Below are all its subgroups, ordered by cardinality.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_all_30_subgroups.svg/250px-Symmetric_group_S4%3B_lattice_of_subgroups_Hasse_diagram%3B_all_30_subgroups.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)

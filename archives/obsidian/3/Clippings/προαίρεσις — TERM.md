@@ -1,4 +1,4 @@
-﻿---
+---
 title: προαίρεσις — TERM
 source: https://readaurelius.org/term/prohairesis
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/Calcium
 created: 2026-09-27
 tags:

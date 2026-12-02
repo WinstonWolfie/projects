@@ -1,4 +1,4 @@
-﻿---
+---
 title: Visite eͪẍt̶̜̯ṟ̑aͨ͟ord́̀i͕̾̄n͓̳͗ạͯi_̹r͕ė͊͗ d'une Bibliothèque-Univers.
 source: https://www.youtube.com/watch?v=foabbu6v7ok
 author:
@@ -22,55 +22,37 @@ Avec le soutien du Centre National du Cinéma et de l'image animée.
 Tous les éléments de cette vidéo ont été soigneusement fabriqués et assemblés, durant plusieurs mois de travail acharné, par de vrais humains, formidablement faillibles, que voici :
 
 Réalisation - 3dyco : https://www.instagram.com/3dyco
-
 Coréalisation - Majin : https://www.instagram.com/majinstory
 
 Écriture - Ego : https://www.instagram.com/ego\_yt & Lisa Compagnon : https://www.instagram.com/yunanlh
-
 Recherches — Pascal Marrot : https://pascalmarrot.weebly.com/ & Ego : https://www.instagram.com/ego\_yt
 
 Administratrice de production - Clara Tessier : https://www.instagram.com/clara.muthos
-
 Production exécutive - Odyssey France : https://www.instagram.com/odysseyfrance
 
 Direction artistique - Majin : https://www.instagram.com/majinstory & 3dyco : https://www.instagram.com/3dyco
-
 Montage - Sofiane Chidekh : https://www.instagram.com/sofiane\_chks
-
 Musique originale - Majin : https://www.instagram.com/majinstory
-
 Ajustements musicaux - Émilien « Mim » Bernaux : https://www.instagram.com/mim.audio
-
 Sound design - Sami Boukermi : https://www.instagram.com/sameztwitch
 
 Studio 3D - Paio Studio : https://www.instagram.com/paio.\_studio
-
 Lead 3D - 3dyco : https://www.instagram.com/3dyco
-
 Animation des personnages - Waterssonne : https://www.instagram.com/waterssonne
-
 Généralistes 3D :
-
 Rémy Alleman : https://www.instagram.com/remy.alleman
-
 Max Nicolas : https://www.instagram.com/maaaaaaxnicolas
-
 3dyco : https://www.instagram.com/3dyco
-
 Simulation FX - Mayz : https://www.instagram.com/mayzcreates
-
 Compositing - Florian Wagner : https://www.instagram.com/\_wagner.florian
-
 Motion design - Majin : https://www.instagram.com/majinstory
 
 Étalonnage - Majin : https://www.instagram.com/majinstory & 3dyco : https://www.instagram.com/3dyco
-
 Mixage son - NathanLSFX : https://www.instagram.com/nathanlsfx & Émilien « Mim » Bernaux : https://www.instagram.com/mim.audio
 
 Miniature - 3dyco : https://www.instagram.com/3dyco
 
 Images d'archives (séquence de fin) - Clément Morin : https://www.instagram.com/clementmor
-
 Extraits de « Une espèce à part », série documentaire de Franck Courchamp et Clément Morin (France, 2018)
 
 \_ \_ \_
@@ -78,7 +60,6 @@ Extraits de « Une espèce à part », série documentaire de Franck Courchamp e
 Mes réseaux :
 
 Instagram : https://www.instagram.com/ego\_yt/
-
 Mail : contact@egobusiness.fr
 
 \_ \_ \_

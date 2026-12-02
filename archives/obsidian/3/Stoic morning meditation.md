@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Med. 2.1
 source: "[[Meditations]]"

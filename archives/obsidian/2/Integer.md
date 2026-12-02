@@ -2,7 +2,7 @@ An integer has the form $a — b$, where $a$ and $b$ are [[natural number]]s. Tw
 
 Informally, integers are what you get by subtracting two [[natural number]]s.
 
-In [[Set theory]] terms, we are starting with the [[space]] $\mathbf N \times \mathbf N$ of [[ordered pairs]] $(a, b)$ of natural numbers. Then we declare $(a, b) \sim (c, d)$ iff $a + d = c + b.$ Note that $a — b$ is the space of all pairs equivalent to $(a, b) : a — b := \{(c, d) \in \mathbf{N} \times \mathbf{N} : (a, b) \sim (c, d)\};$ by [[Axiom of replacement]], we get $\mathbf Z = \{a — b : (a, b) \in \mathbf N \times \mathbf N\}.$
+In [[set theory]] terms, we are starting with the [[space]] $\mathbf N \times \mathbf N$ of [[ordered pairs]] $(a, b)$ of natural numbers. Then we declare $(a, b) \sim (c, d)$ iff $a + d = c + b.$ Note that $a — b$ is the space of all pairs equivalent to $(a, b) : a — b := \{(c, d) \in \mathbf{N} \times \mathbf{N} : (a, b) \sim (c, d)\};$ by [[axiom of replacement]], we get $\mathbf Z = \{a — b : (a, b) \in \mathbf N \times \mathbf N\}.$
 
 Consider that if $(a, b) = (0, 2),$ then $0 — 2$ is the set
 

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Live Like a Hong Kong Local? You Wouldn’t Last a Week.
 source: https://www.michaeljensen.com/p/live-like-a-hong-kong-local-you-wouldnt
 author:
@@ -38,7 +38,6 @@ I expected Victoria Peak, that iconic skyline, and gleaming malls stocked with G
 When Brent and I found a two‑bedroom Airbnb in Hong Kong last October at a price that felt reasonable — reasonable by the standards of Westerners able to travel the world full‑time — we were pleased.
 
 The listing advertised “True local HK living,” which felt like a bonus.
-
 After nine years of full‑time nomading, we don’t kid ourselves that we actually ever live like locals. But we do try to live in a way that gives us a deeper experience than visiting for a week.
 
 ![](https://substackcdn.com/image/fetch/$s_!4IO1!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6c2bd3f-a6ac-4943-8d92-bf4db8c3233f_1789x606.png)

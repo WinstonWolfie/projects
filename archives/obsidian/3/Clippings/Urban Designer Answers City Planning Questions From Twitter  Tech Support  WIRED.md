@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Urban Designer Answers City Planning Questions From Twitter | Tech Support | WIRED"
 source: "https://www.youtube.com/watch?v=ldtUrIco_rk"
 author:
@@ -15,51 +15,30 @@ tags:
 Former Chief Urban Designer of The City of New York Alexandros Washburn joins WIRED to answer the internet's burning questions about city planning. How does the New York City Subway compare to others worldwide? What are the pros and cons of rent control initiatives? Which city can lay claim to being "smartest" in the world? Or has the best airport? What challenges will the urban designers of tomorrow need to meet? Alexandros Washburn answers these questions and many more on City Planning Support.
 
 0:00 Urban Planning Support
-
 0:15 Safer bike lanes
-
 0:37 How does the NYC Subway compare to others worldwide?
-
 1:26 The pros and cons of rent control policy
-
 2:33 Sorry, Boston drivers
-
 2:56 Green Singapore
-
 3:43 …featuring the best airport in the world
-
 4:29 P A R I S
-
 5:09 Smart cities
-
 5:39 Car go vroom
-
 6:24 Converting empty offices into housing
-
 7:30 The challenges facing urban planners of tomorrow
-
 8:17 Library Late Nites
-
 8:50 Why pay tolls?
-
 9:49 How to survive summer Dubai heat
-
 10:49 “Fixing” Los Angeles traffic?
 
 Still haven’t subscribed to WIRED on YouTube? ►► http://wrd.cm/15fP7B7
-
 Listen to the Get WIRED podcast ►► https://link.chtbl.com/wired-ytc-desc
-
 Want more WIRED? Get the magazine ►► https://subscribe.wired.com/subscribe/splits/wired/WIR\_YouTube?source=EDT\_WIR\_YouTube\_0\_Video\_Description\_ZZ
 
 Follow WIRED:
-
 Instagram ►►https://instagram.com/wired
-
 Twitter ►►http://www.twitter.com/wired
-
 Facebook ►►https://www.facebook.com/wired
-
 Tik Tok ►►https://www.tiktok.com/@wired
 
 Get more incredible stories on science and tech with our daily newsletter: https://wrd.cm/DailyYT
@@ -67,7 +46,6 @@ Get more incredible stories on science and tech with our daily newsletter: https
 Also, check out the free WIRED channel on Roku, Apple TV, Amazon Fire TV, and Android TV.
 
 ABOUT WIRED
-
 WIRED is where tomorrow is realized. Through thought-provoking stories and videos, WIRED explores the future of business, innovation, and culture.
 
 ## Transcript

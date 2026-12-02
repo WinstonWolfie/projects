@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Oikeiôsis"
 source: "https://en.wikipedia.org/wiki/Oikei%C3%B4sis"
 author:

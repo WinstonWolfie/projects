@@ -1,4 +1,4 @@
-﻿---
+---
 title: Japan’s reaction to foreigners isn’t anger, it’s a broken heart
 source: https://intojapan.substack.com/p/japan-foreign-resident-broken-heart
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 book-file: "[[Peak - Secrets from the New Science of Expertise.epub]]"
 created: 2026-07-30
 ---

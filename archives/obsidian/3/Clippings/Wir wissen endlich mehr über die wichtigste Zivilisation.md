@@ -1,4 +1,4 @@
-﻿---
+---
 title: Wir wissen endlich mehr über die wichtigste Zivilisation
 source: https://www.youtube.com/watch?v=HPjZDlQexeY
 author:
@@ -18,7 +18,6 @@ Der 12.027 Human Era Calendar ist endlich da! Hol ihn dir jetzt: https://shop.kg
 Der Human Era Calendar ist mehr als nur ein Jahr voller kurzgesagt Kunst für deine vier Wände: Jeder Kauf unterstützt uns dabei, weiterhin gut recherchierte, und mit Liebe und Sorgfalt kreierte Videos kostenlos auf YouTube stellen zu können.
 
 Quellen & weiterführende Literatur:
-
 https://sites.google.com/view/sources-dark-matter-history/
 
 Was wir über die Geschichte der Menschheit wissen, ist nur ein Bruchteil von allem was passiert ist. Das Meiste ist unsichtbar, wie dunkle Materie. Wir können sie selbst nicht sehen, sondern nur ihre Auswirkungen. Aber neue Technologien wie DNA-Sequenzierung, die Datierung antiker Überreste, mathematische Modelle, Luftbild- und LiDAR-Archäologie lassen uns langsam erahnen, wie diese Welt ausgesehen haben könnte.
@@ -26,59 +25,37 @@ Was wir über die Geschichte der Menschheit wissen, ist nur ein Bruchteil von al
 Wer war der erste namentlich bekannte Mensch? Wo begann die erste Zivilisation, und wie sah das Leben damals aus?
 
 UNSERE ENGLISCHER KANAL:
-
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-
  https://www.youtube.com/kurzgesagt
 
 WIE KÖNNT IHR UNS UNTERSTÜTZEN?
-
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-
 Der beste Weg uns zu unterstützen ist etwas aus unserem Shop zu kaufen oder uns auf Patreon zu supporten.
-
 Unser Shop: https://shop-eu.kurzgesagt.org
-
 Patreon: https://kgs.link/patreon
 
 FÜR MEHR KURZGESAGT FOLGT UNS AUF:
-
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-
 TikTok: https://kgs.link/tiktok
-
 Reddit: https://kgs.link/reddit
-
 Instagram: https://kgs.link/instagram
-
 Twitter: https://kgs.link/twitter
-
 Facebook: https://kgs.link/facebook
-
 Diskord: https://kgs.link/discord
-
 Rundschreiben: https://kgs.link/newsletter
 
 UNSERE MUSIK ♬♪
-
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-
 Kurzgesagt Soundtracks von Epic Mountain:
 
 Spotify: https://kgs.link/music-spotify
-
 Soundcloud: https://kgs.link/music-soundcloud
-
 Bandcamp: https://kgs.link/music-bandcamp
-
 Youtube: https://kgs.link/music-youtube
-
 Facebook: https://kgs.link/music-facebook
 
 Der Soundtrack zu diesem Video:
-
 Soundcloud: https://bit.ly/4i87WgN
-
 Bandcamp: https://bit.ly/4jLiO5u
 
 ## Transcript

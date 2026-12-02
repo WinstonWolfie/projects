@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Dharma"
 source: "https://en.wikipedia.org/wiki/Dharma"
 author:

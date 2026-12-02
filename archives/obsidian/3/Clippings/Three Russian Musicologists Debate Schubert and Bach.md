@@ -1,4 +1,4 @@
-﻿---
+---
 title: Three Russian Musicologists Debate Schubert and Bach.
 source: https://www.youtube.com/watch?v=UPeLLqcNyD4
 author:
@@ -23,7 +23,6 @@ Natalia Entelis, Ella Fradkina, and Emil Finkelstein in 2019 argue about profess
 Шум вокруг Виленской и Страдариума — три музыковеда после банкета (2019)
 
 На тему шума вокруг Виленской и Страдариума.
-
 Домашний архив: три музыковеда после банкета, 2019, Петербург, Петроградская сторона.
 
 The problem of Schubert's Polyphony.

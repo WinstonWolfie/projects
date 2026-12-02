@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.4 — academic edition
 source: https://readaurelius.org/passage/2/4
 author:

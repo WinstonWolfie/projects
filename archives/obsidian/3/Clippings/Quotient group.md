@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Quotient group"
 source: "https://en.wikipedia.org/wiki/Quotient_group"
 author:

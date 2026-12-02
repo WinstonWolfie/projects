@@ -1,4 +1,4 @@
-﻿---
+---
 title: "r/CPTSD Wiki: Flashback First Aid"
 source: https://www.reddit.com/r/CPTSD/wiki/firstaidkit/
 author: "[[thewayofxen]]"

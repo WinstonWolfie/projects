@@ -1,4 +1,4 @@
-﻿---
+---
 title: Andrea Yates
 source: https://en.wikipedia.org/wiki/Andrea_Yates
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Invariant (mathematics)"
 source: "https://en.wikipedia.org/wiki/Invariant_(mathematics)"
 author:

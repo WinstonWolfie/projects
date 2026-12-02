@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Ench. 1
 source: "[[Enchiridion of Epictetus]]"
@@ -12,7 +12,6 @@ sr-interval: 2
 sr-ease: 170
 ---
 Also see:
-
 - [[some things are up to us (Waterfield translation)]]
 - [[some things are within our power (Long translation)]]
 

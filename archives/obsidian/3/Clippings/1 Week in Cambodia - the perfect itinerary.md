@@ -1,4 +1,4 @@
-﻿---
+---
 title: "1 Week in Cambodia - the perfect itinerary"
 source: "https://www.emmasdaydream.com/blog/1-week-in-cambodia-itinerary"
 author:
@@ -63,9 +63,7 @@ I would say ANY month is the best time to visit Cambodia, as you can’t really 
 So for this specific itinerary, it’s ideal to fly into Phnom Penh and then fly out of Siem Reap. I personally entered the country from Vietnam and continued onto Thailand (If you’re backpacking - this is probably what you’ll do as well!) But if you’re planning Cambodia as a stand alone vacation, maybe check to see if a short domestic flight from Siem Reap to Phnom Penh (in order to get round trip international flights) is more or less expensive than flying into one city and out of the other!
 
 - ### Where to stay in Phnom Penh
-
 	There are so many incredible places to stay in Phnom Penh for SO CHEAP, so if you’re looking to splash out in Cambodia (and by splash out I mean spend 50 bucks on the most beautiful hotel you’ve ever seen), Phnom Penh is the place to do it.
-
 	- Luxury:
 		- [Raffles Hotel Le Royal](https://booking.tp.st/SZGsvwQw): When I think of a luxury hotel - THIS is what I picture. The old-world vibe of Raffles Hotel is to die for - and you MUST click through and take a look at that courtyard with the pool (necessary with the heat - that’s all I’m sayin’). A night of luxury here will run you about $300 - a steal.
 				- [The Peninsula Phnom Penh](https://booking.tp.st/uzM69Ib6): While Raffles is located in the heart of Phnom Penh, the Peninsula is about a mile form city center. And while you sacrifice centrality, you gain an epic rooftop infinity pool with a view - so it’s honestly depends on what your priority is when it comes to choosing which to stay at!
@@ -133,9 +131,7 @@ I’m not going to lie: I’m sure that there are great things to do on these is
 But if I’m being honest, the main thing I did here is to lay on the beach. The sand is white, the water is as clear as a swimming pool, and it was exactly what I picture when the word “paradise” comes into my head.
 
 - ### Where to stay in Koh Rong
-
 	On both islands, I spent the majority of the time hanging out at the hostels, as transportation on the island is extremely difficult, so choose where you stay wisely!
-
 	- Luxury:
 		- [The Royal Sands Resort:](https://booking.tp.st/s9ywjjKh) Located on their own private beach, The Royal Sands is the crown jewel of resorts on Koh Rong. They have private transfer options, the rooms has private pools, and if you’re looking for a full resort vibe where you’re waited on hand and foot, you know where to head.
 		- Mid-range:
@@ -161,9 +157,7 @@ People flock to Siem Reap because of it’s proximity to the temples of Angkor, 
 Pub street is so much fun for a bar crawl, you can take a day trip to the floating villages of Tonle Sap Lake or take a cooking class! Make sure you allow a few days in the city to explore Siem Reap beyond Angkor Wat because it really is such a cool city.
 
 - ### Where to stay in Siem Reap
-
 	Siem Reap is probably the most expensive place in terms of accommodation in Cambodia, but it is still extremely affordable compared to other countries!
-
 	- Luxury:
 		- [Park Hyatt Siem Reap](https://booking.tp.st/tAd6Khko): Okay I KNOW I don’t usually mention big hotel chains like Hyatt, but this one specifically is on my hotel bucket list. I’ve never wanted to stay at a hotel more tbh - the courtyard is dreamy, there are cultural experiences every morning and night, complimentary airport transfers - I’m obsessed.
 				- [FCC Angkor by Avani:](https://booking.tp.st/nO8CIOgx) I’m convinced Siem Reap is the hidden gem of gorgeous hotels - because this one is jaw dropping. The rooms are stunning (the pool is nice but just LOOK at those bathtubs) and the reviews rave about the location and the service. It’s a little more affordable than the Hyatt, but just as stunning.

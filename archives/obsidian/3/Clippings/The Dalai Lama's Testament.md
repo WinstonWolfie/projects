@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The Dalai Lama's Testament"
 source: "https://www.cfr.org/articles/dalai-lamas-testament-0"
 author:

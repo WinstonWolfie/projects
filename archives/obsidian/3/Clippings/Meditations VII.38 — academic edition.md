@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations VII.38 — academic edition"
 source: "https://readaurelius.org/passage/7/38"
 author:

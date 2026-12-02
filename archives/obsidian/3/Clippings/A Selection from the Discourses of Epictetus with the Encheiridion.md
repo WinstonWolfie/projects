@@ -1,4 +1,4 @@
-﻿---
+---
 title: A Selection from the Discourses of Epictetus with the Encheiridion
 source: https://www.gutenberg.org/cache/epub/10661/pg10661-images.html
 author:
@@ -17,7 +17,6 @@ This eBook is for the use of anyone anywhere in the United States and most other
 **Title**: A Selection from the Discourses of Epictetus with the Encheiridion
 
 **Release date**: January 1, 2004 \[eBook #10661\]
-
 Most recently updated: October 28, 2024
 
 **Language**: English
@@ -193,7 +192,6 @@ When death appears an evil, we ought to have this rule in readiness, that it is 
 THAT WE OUGHT NOT TO BE ANGRY WITH MEN; AND WHAT ARE THE SMALL AND THE GREAT THINGS AMONG MEN.—What is the cause of assenting to anything? The fact that it appears to be true. It is not possible then to assent to that which appears not to be true. Why? Because this is the nature of the understanding, to incline to the true, to be dissatisfied with the false, and in matters uncertain to withhold assent. What is the proof of this? Imagine (persuade yourself), if you can, that it is now night. It is not possible. Take away your persuasion that it is day. It is not possible. Persuade yourself or take away your persuasion that the stars are even in number. It is impossible. When then any man assents to that which is false, be assured that he did not intend to assent to it as false, for every soul is unwillingly deprived of the truth, as Plato says; but the falsity seemed to him to be true. Well, in acts what have we of the like kind as we have here truth or falsehood? We have the fit and the not fit (duty and not duty), the profitable and the unprofitable, that which is suitable to a person and that which is not, and whatever is like these. Can then a man think that a thing is useful to him and not choose it? He cannot. How says Medea?
 
 “’Tis true I know what evil I shall do,
-
 But passion overpowers the better counsel.”
 
 She thought that to indulge her passion and take vengeance on her husband was more profitable than to spare her children. It was so; but she was deceived. Show her plainly that she is deceived, and she will not do it; but so long as you do not show it, what can she follow except that which appears to herself (her opinion)? Nothing else. Why then are you angry with the unhappy woman that she has been bewildered about the most important things, and is become a viper instead of a human creature? And why not, if it is possible, rather pity, as we pity the blind and the lame, so those who are blinded and maimed in the faculties which are supreme?
@@ -301,13 +299,11 @@ OF DISPUTATION OR DISCUSSION.—What things a man must learn in order to be able
 Now this was the first and chief peculiarity of Socrates, never to be irritated in argument, never to utter anything abusive, anything insulting, but to bear with abusive persons and to put an end to the quarrel. If you would know what great power he had in this way, read the Symposium of Xenophon, and you will see how many quarrels he put an end to. Hence with good reason in the poets also this power is most highly praised:
 
 Quickly with skill he settles great disputes.
-
 Hesiod, Theogony, v. 87.
 
 ON ANXIETY (SOLICITUDE).—When I see a man anxious, I say, What does this man want? If he did not want something which is not in his power, how could he be anxious? For this reason a lute player when he is singing by himself has no anxiety, but when he enters the theatre, he is anxious, even if he has a good voice and plays well on the lute; for he not only wishes to sing well, but also to obtain applause: but this is not in his power. Accordingly, where he has skill, there he has confidence. Bring any single person who knows nothing of music, and the musician does not care for him. But in the matter where a man knows nothing and has not been practised, there he is anxious. What matter is this? He knows not what a crowd is or what the praise of a crowd is. However, he has learned to strike the lowest chord and the highest; but what the praise of the many is, and what power it has in life, he neither knows nor has he thought about it. Hence he must of necessity tremble and grow pale. Is any man then afraid about things which are not evils? No. Is he afraid about things which are evils, but still so far within his power that they may not happen? Certainly he is not. If then the things which are independent of the will are neither good nor bad, and all things which do depend on the will are within our power, and no man can either take them from us or give them to us, if we do not choose, where is room left for anxiety? But we are anxious about our poor body, our little property, about the will of Cæsar; but not anxious about things internal. Are we anxious about not forming a false opinion? No, for this is in my power. About not exerting our movements contrary to nature? No, not even about this. When then you see a man pale, as the physician says, judging from the complexion, this man’s spleen is disordered, that man’s liver; so also say, this man’s desire and aversion are disordered, he is not in the right way, he is in a fever. For nothing else changes the color, or causes trembling or chattering of the teeth, or causes a man to
 
 Sink in his knees and shift from foot to foot.
-
 Iliad, xiii., 281.
 
 For this reason, when Zeno was going to meet Antigonus, he was not anxious, for Antigonus had no power over any of the things which Zeno admired; and Zeno did not care for those things over which Antigonus had power. But Antigonus was anxious when he was going to meet Zeno, for he wished to please Zeno; but this was a thing external (out of his power). But Zeno did not want to please Antigonus; for no man who is skilled in any art wishes to please one who has no such skill.
@@ -457,13 +453,9 @@ Then you will say, I met with Epictetus as I should meet with a stone or a statu
 IN WHAT MANNER WE OUGHT TO BEAR SICKNESS.—When the need of each opinion comes, we ought to have it in readiness: on the occasion of breakfast, such opinions as relate to breakfast; in the bath, those that concern the bath; in bed, those that concern bed.
 
 Let sleep not come upon thy languid eyes
-
 Before each daily action thou hast scann’d;
-
 What’s done amiss, what done, what left undone;
-
 From first to last examine all, and then
-
 Blame what is wrong, in what is right rejoice.
 
 And we ought to retain these verses in such way that we may use them, not that we may utter them aloud, as when we exclaim, “Paean Apollo.” Again in fever we should have ready such opinions as concern a fever; and we ought not, as soon as the fever begins, to lose and forget all. A man who has a fever may say: If I philosophize any longer, may I be hanged: wherever I go, I must take care of the poor body, that a fever may not come. But what is philosophizing? Is it not a preparation against events which may happen? Do you not understand that you are saying something of this kind? “If I shall still prepare myself to bear with patience what happens, may I be hanged.” But this is just as if a man after receiving blows should give up the Pancratium. In the Pancratium it is in our power to desist and not to receive blows.
@@ -527,17 +519,13 @@ Then, if he is thus prepared, the true Cynic cannot be satisfied with this; but 
 It is his duty then to be able with a loud voice, if the occasion should arise, and appearing on the tragic stage to say like Socrates: Men, whither are you hurrying, what are you doing, wretches? like blind people you are wandering up and down; you are going by another road, and have left the true road; you seek for prosperity and happiness where they are not, and if another shows you where they are, you do not believe him. Why do you seek it without? In the body? It is not there. If you doubt, look at Myro, look at Ophellius. In possessions? It is not there. But if you do not believe me, look at Croesus: look at those who are now rich, with what lamentations their life is filled. In power? It is not there. If it is, those must be happy who have been twice and thrice consuls; but they are not. Whom shall we believe in these matters? You who from without see their affairs and are dazzled by an appearance, or the men themselves? What do they say? Hear them when they groan, when they grieve, when on account of these very consulships and glory and splendor they think that they are more wretched and in greater danger. Is it in royal power? It is not: if it were, Nero would have been happy, and Sardanapalus. But neither was Agamemnon happy, though he was a better man than Sardanapalus and Nero; but while others are snoring, what is he doing?
 
 Much from his head he tore his rooted hair:
-
 Iliad, x., 15.
 
 and what does he say himself?
 
 “I am perplexed,” he says, “and
-
 Disturb’d I am,” and “my heart out of my bosom
-
 Is leaping.”
-
 Iliad, x., 91.
 
 Wretch, which of your affairs goes badly? Your possessions? No. Your body? No. But you are rich in gold and copper. What then is the matter with you? That part of you, whatever it is, has been neglected by you and is corrupted, the part with which we desire, with which we avoid, with which we move towards and move from things. How neglected? He knows not the nature of good for which he is made by nature and the nature of evil; and what is his own, and what belongs to another; and when anything that belongs to others goes badly, he says, Woe to me, for the Hellenes are in danger. Wretched is his ruling faculty, and alone neglected and uncared for. The Hellenes are going to die destroyed by the Trojans. And if the Trojans do not kill them, will they not die? Yes; but not all at once. What difference then does it make? For if death is an evil, whether men die altogether, or if they die singly, it is equally an evil. Is anything else then going to happen than the separation of the soul and the body? Nothing. And if the Hellenes perish, is the door closed, and is it not in your power to die? It is. Why then do you lament (and say), Oh, you are a king and have the sceptre of Zeus? An unhappy king does not exist more than an unhappy god. What then art thou? In truth a shepherd: for you weep as shepherds do, when a wolf has carried off one of their sheep: and these who are governed by you are sheep. And why did you come hither? Was your desire in any danger? was your aversion (\[Greek: echchlisis\])? was your movement (pursuits)? was your avoidance of things? He replies, No; but the wife of my brother was carried off. Was it not then a great gain to be deprived of an adulterous wife? Shall we be despised then by the Trojans? What kind of people are the Trojans, wise or foolish? If they are wise, why do you fight with them? If they are fools, why do you care about them?
@@ -879,15 +867,11 @@ The first and most necessary place (part, \[Greek: topos\]) in philosophy is the
 In every thing (circumstance) we should hold these maxims ready to hand:
 
 Lead me, O Zeus, and thou O Destiny,
-
 The way that I am bid by you to go:
-
 To follow I am ready. If I choose not,
-
 I make myself a wretch, and still must follow.
 
 But whoso nobly yields unto necessity,
-
 We hold him wise, and skill’d in things divine.
 
 And the third also: O Crito, if so it pleases the gods, so let it be; Anytus and Melitus are able indeed to kill me, but they cannot harm me.

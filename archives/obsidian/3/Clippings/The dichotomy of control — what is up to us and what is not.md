@@ -1,4 +1,4 @@
-﻿---
+---
 title: The dichotomy of control — what is up to us and what is not
 source: https://readaurelius.org/dogma/dichotomy-of-control
 author:

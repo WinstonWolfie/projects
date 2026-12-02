@@ -1,4 +1,4 @@
-﻿---
+---
 title:
 source: https://math.stackexchange.com/questions/3646677/is-complex-mathbbc-a-galois-extension-of-rationals-mathbbq
 author:

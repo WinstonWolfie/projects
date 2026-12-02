@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.3 — academic edition
 source: https://readaurelius.org/passage/2/3
 author:

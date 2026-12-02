@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.15 — academic edition
 source: https://readaurelius.org/passage/2/15
 author:

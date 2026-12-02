@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Civ5
 tags:

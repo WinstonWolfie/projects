@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations I.4 — academic edition"
 source: "https://readaurelius.org/passage/1/4"
 author:

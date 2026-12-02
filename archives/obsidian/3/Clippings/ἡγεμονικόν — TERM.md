@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - ruling part
 title: ἡγεμονικόν — TERM

@@ -1,4 +1,4 @@
-﻿---
+---
 description: A personal story
 published-url: https://opengarage.substack.com/p/why-i-moved-on-from-supermemo-after
 created: 2026-07-08

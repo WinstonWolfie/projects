@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Meditations V.17: "To seek what is impossible is madness: and it is impossible…"'
 source: https://readaurelius.org/passage/5/17
 author:

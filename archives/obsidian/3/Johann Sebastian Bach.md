@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Bach
   - J. S. Bach

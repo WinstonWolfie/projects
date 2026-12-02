@@ -1,4 +1,4 @@
-﻿---
+---
 title: πρόνοια — TERM
 source: https://readaurelius.org/term/pronoia
 author:

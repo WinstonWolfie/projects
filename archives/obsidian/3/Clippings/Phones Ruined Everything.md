@@ -1,4 +1,4 @@
-﻿---
+---
 title: Phones Ruined Everything
 source: https://www.youtube.com/watch?v=aZfPzKfiSOQ
 author:

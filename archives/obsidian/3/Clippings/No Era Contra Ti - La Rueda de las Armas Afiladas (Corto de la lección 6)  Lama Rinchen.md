@@ -1,4 +1,4 @@
-﻿---
+---
 title: No Era Contra Ti - La Rueda de las Armas Afiladas (Corto de la lección 6) | Lama Rinchen
 source: https://www.youtube.com/watch?v=nPiATkn6mmg
 author:
@@ -22,17 +22,11 @@ Comprender esta diferencia puede ayudarte a vivir con más paz interior, fortale
 ✨ En este video aprenderás:
 
 • Cómo dejar de tomarte las cosas de forma personal.
-
 • Qué significa realmente el karma y cómo influye en nuestra vida cotidiana.
-
 • La diferencia entre la ignorancia y la maldad según la filosofía budista.
-
 • Por qué el ego alimenta el sufrimiento y cómo empezar a transformarlo.
-
 • La enseñanza de Shantideva sobre el origen de la felicidad.
-
 • Cómo desarrollar una mente más serena mediante la compasión y la meditación.
-
 • Una forma práctica de responder a los conflictos con mayor claridad y equilibrio.
 
 🍃 El budismo tibetano nos recuerda que la mayoría de las personas no actúan movidas por el deseo consciente de hacer daño, sino por sus propios condicionamientos, heridas y estados de confusión. Cuando comprendemos esto, nuestra manera de vivir cambia profundamente.
@@ -52,21 +46,14 @@ Tu experiencia puede inspirar y ayudar a otros miembros de esta comunidad.
 Gracias por formar parte de esta comunidad. Que estas enseñanzas puedan ser de beneficio para ti y para todos los seres.
 
 📚 ACCEDE AL MATERIAL EXTRA DEL CURSO
-
 Este video es solo el comienzo. Para integrar realmente estas enseñanzas, te invitamos a nuestra plataforma de estudio. Al inscribirte gratis, tendrás acceso a:
-
 ✔️ El texto raíz y las estrofas.
-
 ✔️ Audios descargables (enseñanzas, Q&A y meditación guiada).
-
 ✔️ Un completo Cuaderno de Trabajo para aplicar la lección en tu día a día.
-
 👉 Únete a la Sangha y descarga tu material aquí: https://www.paramita.org/curso-rueda-...
 
 🌿 Recursos para tu práctica diaria
-
 🧘‍♂️ Más cursos gratuitos de filosofía y meditación: https://www.paramita.org/
-
 🔔 ¡Suscríbete al canal para no perderte la Lección #6!:
 
 ## Transcript

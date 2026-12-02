@@ -1,4 +1,4 @@
-﻿---
+---
 book-file:
   - "[[The Path to Nibbana.epub]]"
 full-title: "The Path to Nibbana: How Mindfulness of Loving-Kindness Progresses through the Tranquil Aware Jhanas to Awakening"

@@ -2,4 +2,4 @@ The set of [[real number]]s ordered by ≤ or ≥ is totally ordered. This means
 
 Also called linear order.
 
-Total order is a special case of [[Partial order]].
+Total order is a special case of [[partial order]].

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Homomorphism"
 source: "https://en.wikipedia.org/wiki/Homomorphism"
 author:
@@ -54,7 +54,6 @@ The notation for the operations does not need to be the same in the source and t
 $$
 {\displaystyle \ln(xy)=\ln(x)+\ln(y),}
 $$
-
  and is also a group homomorphism.
 
 ## Examples

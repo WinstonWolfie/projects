@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Subring"
 source: "https://en.wikipedia.org/wiki/Subring"
 author:
@@ -20,7 +20,6 @@ In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), a **s
 Some mathematicians define rings without requiring the existence of a multiplicative identity (see *[Ring (mathematics) § History](https://en.wikipedia.org/wiki/Ring_(mathematics)#History "Ring (mathematics)")*). In this case, a subring of R is a subset of R that is a ring for the operations of R (this does imply it contains the additive identity of R). This alternate definition gives a strictly weaker condition, even for rings that do have a multiplicative identity, in that all [ideals](https://en.wikipedia.org/wiki/Ideal_(ring_theory) "Ideal (ring theory)") become subrings, and they may have a multiplicative identity that differs from the one of R. With the definition requiring a multiplicative identity, which is used in the rest of this article, the only ideal of R that is a subring of R is R itself.
 
 [[subring]][^3]
-
 - Every ring has a unique smallest subring, isomorphic to some ring ${\displaystyle \mathbb {Z} /n\mathbb {Z} }$ with *n* a nonnegative integer (see *[Characteristic](https://en.wikipedia.org/wiki/Characteristic_(algebra) "Characteristic (algebra)")*). The integers ${\displaystyle \mathbb {Z} }$ correspond to *n* = 0 in this statement, since ${\displaystyle \mathbb {Z} }$ is isomorphic to ${\displaystyle \mathbb {Z} /0\mathbb {Z} }$.[^4]
 - The [center of a ring](https://en.wikipedia.org/wiki/Center_of_a_ring "Center of a ring") R is a subring of R, and R is an [associative algebra](https://en.wikipedia.org/wiki/Associative_algebra "Associative algebra") over its center.
 

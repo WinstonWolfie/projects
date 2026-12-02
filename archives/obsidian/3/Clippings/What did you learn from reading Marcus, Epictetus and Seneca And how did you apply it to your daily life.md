@@ -1,4 +1,4 @@
-﻿---
+---
 title: What did you learn from reading Marcus, Epictetus and Seneca? And how did you apply it to your daily life?
 source: https://www.reddit.com/r/Stoicism/comments/1ffsdwh/what_did_you_learn_from_reading_marcus_epictetus/
 author:
@@ -73,9 +73,7 @@ From Epictetus I’ve learned not to overthink things too much and just take the
 >
 > Epictetus said: ‘As we pity the blind and the lame, so should we pity those who are blinded and lamed in their most sovereign faculties. We must remember this clearly, that man measures his every action by his impressions; of course they may be good or bad: if good, he is free from reproach; if bad, he pays the penalty in his own person, for it is impossible for one to be deluded and another to suffer for it. The man who remembers this, I say, will be angry with no one, indignant with no one, revile none, blame none, hate none, offend none.’
 >
-
 [[someone must love them or nobody loves them]]
-
 >
 > Returning to Epictetus, Discourses is the last of the ‘main texts’ (after Letters, Meditations, the Enchiridion and Musonius’ wonderful lectures) for me to read and I’m enjoying it immensely so far.
 >

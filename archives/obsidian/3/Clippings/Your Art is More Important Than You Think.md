@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Your Art is More Important Than You Think"
 source: "https://www.youtube.com/watch?v=GLvx0EkiapA&t=242s"
 author:
@@ -17,31 +17,22 @@ An experimental essay/documentary investigating the relationship between artist 
 Artists mentioned:
 
 Godwin
-
 https://www.instagram.com/library\_of\_godwin/
 
 Elias Gold
-
 https://www.youtube.com/@nativemediatheory
 
 Slow Meadow
-
 https://www.slowmeadow.com/
 
 Chapter I - 0:00
-
 Chapter II - 01:35
-
 Chapter III - 04:01
-
 Chapter IV - 06:07
-
 Chapter V - 08:05
-
 Chapter VI - 09:45
 
 Watch one of my short films here:
-
 https://www.youtube.com/watch?v=RuDYIup1LPg
 
 ## Transcript

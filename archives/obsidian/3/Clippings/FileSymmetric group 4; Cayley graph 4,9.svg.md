@@ -1,4 +1,4 @@
-﻿---
+---
 title: "File:Symmetric group 4; Cayley graph 4,9.svg"
 source: "https://commons.wikimedia.org/wiki/File:Symmetric_group_4;_Cayley_graph_4,9.svg"
 author:
@@ -21,7 +21,6 @@ Description
 [Cayley graph](https://en.wikipedia.org/wiki/Cayley_graph "w:Cayley graph") of [S <sub>4</sub>](https://en.wikiversity.org/wiki/Symmetric_group_S4 "v:Symmetric group S4")
 
 [[symmetric group S4]]Date2011Source
-
 - [GrapheCayley-S4-Plan.svg](https://commons.wikimedia.org/wiki/File:GrapheCayley-S4-Plan.svg "File:GrapheCayley-S4-Plan.svg")
 Author
 - original: [Fool](https://commons.wikimedia.org/w/index.php?title=User:Fool~commonswiki&action=edit&redlink=1 "User:Fool~commonswiki (page does not exist)") ([talk](https://commons.wikimedia.org/wiki/User_talk:Fool~commonswiki "User talk:Fool~commonswiki"))
@@ -31,7 +30,6 @@ Author
 | --- | --- |
 
 Permission
-
 ([Reusing this file](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia "Commons:Reusing content outside Wikimedia"))
 
 I, the copyright holder of this work, hereby publish it under the following license:

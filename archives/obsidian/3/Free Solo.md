@@ -1,4 +1,4 @@
-﻿---
+---
 created: 2026-08-26
 tags:
   - documentary
@@ -8,5 +8,4 @@ sr-interval: 3
 sr-ease: 250
 ---
 https://popcornmovies.ac/watch/movie/515042
-
 00:38:10.954

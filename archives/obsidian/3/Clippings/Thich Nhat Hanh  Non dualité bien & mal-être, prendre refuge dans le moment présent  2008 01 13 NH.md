@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Thich Nhat Hanh : Non dualité bien & mal-être, prendre refuge dans le moment présent | 2008 01 13 NH"
 source: https://www.youtube.com/watch?v=bDf12ikDq40
 author:
@@ -19,23 +19,17 @@ sr-ease: 250
 ![](https://www.youtube.com/watch?v=bDf12ikDq40)
 
 Enseignement de Thay en français pendant la Retraite d'hiver 2008 :
-
 09:00 - Prendre refuge dans le moment présent,
-
 36:45 - Le bonheur - Comprendre la souffrance ...
 
 Vous pouvez nous soutenir :
-
 \- Dons : https://plumvillage.org/fr/donner
 
 Enseignements et pratiques du Village des Pruniers en français et traductions :
-
 \- https://www.youtube.com/@VillagedesPruniers/videos
-
 \- https://maisondelinspir.org/ (le blog)
 
 Toutes les Vidéos de Plum Village (on line) :
-
 \- https://www.youtube.com/user/plumvillageonline/videos
 
 ## Transcript

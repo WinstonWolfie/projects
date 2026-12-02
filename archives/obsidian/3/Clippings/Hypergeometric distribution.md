@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Hypergeometric distribution"
 source: "https://en.wikipedia.org/wiki/Hypergeometric_distribution"
 author:
@@ -49,7 +49,6 @@ For example, consider two rounds of drawing without replacement. In the first ro
 ## Properties
 
 [[hypergeometric distribution]]
-
 ### Symmetries
 
 Swapping the roles of green and red marbles:

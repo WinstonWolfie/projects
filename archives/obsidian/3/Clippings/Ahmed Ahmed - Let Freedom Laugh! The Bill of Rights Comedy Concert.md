@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Ahmed Ahmed - Let Freedom Laugh! The Bill of Rights Comedy Concert"
 source: "https://www.youtube.com/watch?v=0khcISM2FyM"
 author:

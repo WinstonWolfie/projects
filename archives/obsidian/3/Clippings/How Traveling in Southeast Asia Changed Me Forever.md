@@ -1,4 +1,4 @@
-﻿---
+---
 title: How Traveling in Southeast Asia Changed Me Forever
 source: https://www.thisamericangirl.com/2014/06/16/traveling-southeast-asia-changed-forever/
 author:

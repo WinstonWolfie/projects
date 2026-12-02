@@ -1,4 +1,4 @@
-﻿---
+---
 mathLink: $\mathrm{S}_2$
 ---
 This [[symmetric group]] consists of exactly two elements: the identity and the permutation swapping the two points. It is a [cyclic group](https://en.wikipedia.org/wiki/Cyclic_group "Cyclic group") and is thus [[abelian group]]. In [Galois theory](https://en.wikipedia.org/wiki/Galois_theory "Galois theory"), this corresponds to the fact that the [quadratic formula](https://en.wikipedia.org/wiki/Quadratic_formula "Quadratic formula") gives a direct solution to the general [quadratic polynomial](https://en.wikipedia.org/wiki/Quadratic_polynomial "Quadratic polynomial") after extracting only a single root.

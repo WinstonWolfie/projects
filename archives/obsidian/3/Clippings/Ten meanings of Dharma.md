@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Ten meanings of Dharma"
 source: "https://www.rigpawiki.org/index.php?title=Ten_meanings_of_Dharma"
 author:

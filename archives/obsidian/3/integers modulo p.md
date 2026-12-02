@@ -1,4 +1,4 @@
-﻿---
+---
 mathLink: $\mathbb Z/p\mathbb Z$
 ---
 $p$ is a [[prime number]].

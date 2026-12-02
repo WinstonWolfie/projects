@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Root of unity"
 source: "https://en.wikipedia.org/wiki/Root_of_unity"
 author:
@@ -26,7 +26,6 @@ Geometric representation of the 2nd to 6th root of a general complex number in p
 [[root of unity]]
 
  Unless otherwise specified, the roots of unity may be taken to be [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number") (including the number 1, and the number −1 if n is [even](https://en.wikipedia.org/wiki/Parity_(mathematics) "Parity (mathematics)"), which are complex with a zero [imaginary part](https://en.wikipedia.org/wiki/Complex_number "Complex number")), and in this case, the nth roots of unity are [^3]
-
 $$
 {\displaystyle \exp \left({\frac {2k\pi i}{n}}\right)=\cos {\frac {2k\pi }{n}}+i\sin {\frac {2k\pi }{n}},\qquad k=0,1,\dots ,n-1.}
 $$
@@ -182,9 +181,7 @@ The polynomial ${\displaystyle R_{n}}$ is an irreducible polynomial whose roots 
 	$$
 	{\displaystyle {\frac {\varepsilon {\sqrt {5}}-1}{4}}\pm i{\frac {\sqrt {10+2\varepsilon {\sqrt {5}}}}{4}},}
 	$$
-
 	 where ${\displaystyle \varepsilon }$ may take the two values 1 and −1 (the same value in the two occurrences).
-
 - As Φ <sub>6</sub> (*x*) = *x* <sup>2</sup> − *x* + 1, there are two primitive sixth roots of unity, which are the negatives (and also the square roots) of the two primitive cube roots:
 	$$
 	{\displaystyle {\frac {1+i{\sqrt {3}}}{2}},\ {\frac {1-i{\sqrt {3}}}{2}}.}
@@ -193,9 +190,7 @@ The polynomial ${\displaystyle R_{n}}$ is an irreducible polynomial whose roots 
 	$$
 	{\displaystyle {\frac {r}{2}}\pm i{\sqrt {1-{\frac {r^{2}}{4}}}},}
 	$$
-
 	 where r runs over the roots of the above polynomial. As for every cubic polynomial, these roots may be expressed in terms of square and cube roots. However, as these three roots are all real, this is [casus irreducibilis](https://en.wikipedia.org/wiki/Casus_irreducibilis "Casus irreducibilis"), and any such expression involves non-real cube roots.
-
 - As Φ <sub>8</sub> (*x*) = *x* <sup>4</sup> + 1, the four primitive eighth roots of unity are the square roots of the primitive fourth roots, ±  *i*. They are thus
 	$$
 	{\displaystyle \pm {\frac {\sqrt {2}}{2}}\pm i{\frac {\sqrt {2}}{2}}.}
@@ -333,11 +328,9 @@ where *μ* is the [Möbius function](https://en.wikipedia.org/wiki/M%C3%B6bius_f
 Φ <sub>8</sub> (*z*) = (*z* <sup>8</sup> − 1)⋅(*z* <sup>4</sup> − 1) <sup>−1</sup> = *z* <sup>4</sup> + 1
 
 If p is a [prime number](https://en.wikipedia.org/wiki/Prime_number "Prime number"), then all the pth roots of unity except 1 are primitive pth roots. Therefore,[^6]
-
 $$
 {\displaystyle \Phi _{p}(z)={\frac {z^{p}-1}{z-1}}=\sum _{k=0}^{p-1}z^{k}.}
 $$
-
  Substituting any positive integer ≥ 2 for z, this sum becomes a [base z](https://en.wikipedia.org/wiki/Radix "Radix") [repunit](https://en.wikipedia.org/wiki/Repunit "Repunit"). Thus a necessary (but not sufficient) condition for a repunit to be prime is that its length be prime.
 
 Note that, contrary to first appearances, *not* all coefficients of all cyclotomic polynomials are 0, 1, or −1. The first exception is Φ <sub><a href="https://en.wikipedia.org/wiki/105_(number)" title="105 (number)">105</a></sub>. It is not a surprise it takes this long to get an example, because the behavior of the coefficients depends not so much on n as on how many [odd](https://en.wikipedia.org/wiki/Parity_(mathematics) "Parity (mathematics)") prime factors appear in n. More precisely, it can be shown that if n has 1 or 2 odd prime factors (for example, *n* = 150) then the nth cyclotomic polynomial only has coefficients 0, 1 or −1. Thus the first conceivable n for which there could be a coefficient besides 0, 1, or −1 is a product of the three smallest odd primes, and that is 3 ⋅ 5 ⋅ 7 = 105. This by itself doesn't prove the 105th polynomial has another coefficient, but does show it is the first one which even has a chance of working (and then a computation of the coefficients shows it does). A theorem of Schur says that there are cyclotomic polynomials with coefficients arbitrarily large in [absolute value](https://en.wikipedia.org/wiki/Absolute_value "Absolute value"). In particular, if ${\displaystyle n=p_{1}p_{2}\cdots p_{t},}$ where ${\displaystyle p_{1}<p_{2}<\cdots <p_{t}}$ are odd primes, ${\displaystyle p_{1}+p_{2}>p_{t},}$ and *t* is odd, then 1 − *t* occurs as a coefficient in the nth cyclotomic polynomial.[^11]

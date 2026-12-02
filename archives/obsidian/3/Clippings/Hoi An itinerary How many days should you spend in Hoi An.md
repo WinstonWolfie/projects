@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Hoi An itinerary: How many days should you spend in Hoi An?"
 source: https://www.emmasdaydream.com/blog/how-many-days-should-you-spend-in-hoi-an
 author:

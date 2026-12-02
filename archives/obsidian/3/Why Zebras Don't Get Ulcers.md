@@ -1,4 +1,4 @@
-﻿---
+---
 book-file: "[[Why Zebras Don't Get Ulcers.epub]]"
 author:
   - "[[Robert Sapolsky]]"

@@ -1,4 +1,4 @@
-﻿---
+---
 published-url: https://opengarage.substack.com/p/a-productive-society-is-a-boring
 created: 2026-09-26
 tags:

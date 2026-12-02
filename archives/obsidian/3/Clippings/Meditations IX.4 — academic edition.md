@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations IX.4 — academic edition"
 source: "https://readaurelius.org/passage/9/4"
 author:

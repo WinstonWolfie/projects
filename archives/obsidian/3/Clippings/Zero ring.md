@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Zero ring"
 source: "https://en.wikipedia.org/wiki/Zero_ring"
 author:

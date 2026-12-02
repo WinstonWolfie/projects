@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Proofs of Fermat's little theorem"
 source: "https://en.wikipedia.org/wiki/Proofs_of_Fermat%27s_little_theorem"
 author:

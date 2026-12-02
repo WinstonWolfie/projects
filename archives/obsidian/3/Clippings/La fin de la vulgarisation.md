@@ -1,4 +1,4 @@
-﻿---
+---
 title: La fin de la vulgarisation.
 source: https://www.youtube.com/watch?v=jYRU7BYKpaw&t=921s
 author:
@@ -19,15 +19,12 @@ Ah oui au fait, les lifehacks : https://docs.google.com/document/d/1j1ruKAK1nDvm
 La boutique ! 👕 https://shop.dirtybiology.fr/ 👕
 
 ###
-
 Les sources : https://docs.google.com/document/d/1dLJg-uT79Cbe0awOsas1e8OgfqOaRYe2z6dBKWNL790/edit?usp=sharing
 
 ###
-
 Musiques : Epidemic Sounds
 
 ###
-
 Aide technique et montage : Raph
 
 ## Transcript

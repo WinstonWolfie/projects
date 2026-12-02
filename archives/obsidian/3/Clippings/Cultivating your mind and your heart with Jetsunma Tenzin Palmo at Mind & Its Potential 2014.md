@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Cultivating your mind and your heart with Jetsunma Tenzin Palmo at Mind & Its Potential 2014"
 source: "https://www.youtube.com/watch?v=w5pmbeGXc4k"
 author:
@@ -12,19 +12,14 @@ tags:
 ![](https://www.youtube.com/watch?v=w5pmbeGXc4k)
 
 LEARN TOOLS & TECHNIQUES FOR A HAPPIER LIFE
-
 24 - 25 June 2019, ICC Sydney
 
 Don't miss the world's largest conference on happiness and wellbeing!
-
 For more information visit https://happinessanditscauses.com.au/
 
 • Which mental habits cause us to suffer? How can we change them?
-
 • How can we cultivate positive mindsets?
-
 • How can we open our hearts and relate to the world in a more constructive way?
-
 • Meeting the challenges and upsets of life with love and equanimity
 
 Jetsunma Tenzin Palmo, India, a remarkable woman who spent 12 years alone meditating in the Himalayas as featured in the international best-selling book Cave in the Snow

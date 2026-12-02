@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Finite field"
 source: "https://en.wikipedia.org/wiki/Finite_field"
 author:
@@ -32,19 +32,15 @@ The elements of the prime field of order ${\displaystyle p}$ may be represented 
 Let ${\displaystyle F}$ be a finite field. For any element ${\displaystyle x}$ in ${\displaystyle F}$ and any [integer](https://en.wikipedia.org/wiki/Integer "Integer") ${\displaystyle n},$ denote by ${\displaystyle n\cdot x}$ the sum of ${\displaystyle n}$ copies of ${\displaystyle x}.$ The least positive ${\displaystyle n}$ such that ${\displaystyle n\cdot 1=0}$ is the characteristic ${\displaystyle p}$ of the field. This allows defining a multiplication ${\displaystyle (k,x)\mapsto k\cdot x}$ of an element ${\displaystyle k}$ of ${\displaystyle \mathrm {GF} (p)}$ by an element ${\displaystyle x}$ of ${\displaystyle F}$ by choosing an integer representative for ${\displaystyle k}.$ This multiplication makes ${\displaystyle F}$ into a ${\displaystyle \mathrm {GF} (p)}$ - [vector space](https://en.wikipedia.org/wiki/Vector_space "Vector space"). It follows that the number of elements of ${\displaystyle F}$ is ${\displaystyle p^{n}}$ for some integer ${\displaystyle n}.$[^1]
 
 The [identity](https://en.wikipedia.org/wiki/Identity_(mathematics) "Identity (mathematics)")
-
 $$
 {\displaystyle (x+y)^{p}=x^{p}+y^{p}}
 $$
-
  (sometimes called the [freshman's dream](https://en.wikipedia.org/wiki/Freshman's_dream "Freshman's dream") [^4]) is true in a field of characteristic ${\displaystyle p}.$ This follows from the [binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem "Binomial theorem"), as each [binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient "Binomial coefficient") of the expansion of ${\displaystyle (x+y)^{p}},$ except the first and the last, is a multiple of ${\displaystyle p}.$[^1]<sup><span title="Page / location: 548">: 548</span></sup>
 
 By [Fermat's little theorem](https://en.wikipedia.org/wiki/Fermat's_little_theorem "Fermat's little theorem"), if ${\displaystyle p}$ is a prime number and ${\displaystyle x}$ is in the field ${\displaystyle \mathrm {GF} (p)}$ then ${\displaystyle x^{p}=x}.$ This implies the equality
-
 $$
 {\displaystyle X^{p}-X=\prod _{a\in \mathrm {GF} (p)}(X-a)}
 $$
-
  for polynomials over ${\displaystyle \mathrm {GF} (p)}.$ More generally, every element in ${\displaystyle \mathrm {GF} (p^{n})}$ satisfies the polynomial equation ${\displaystyle x^{p^{n}}-x=0}.$[^5]
 
 Any finite [field extension](https://en.wikipedia.org/wiki/Field_extension "Field extension") of a finite field is [separable](https://en.wikipedia.org/wiki/Separable_extension "Separable extension") and simple. That is, if ${\displaystyle E}$ is a finite field and ${\displaystyle F}$ is a subfield of ${\displaystyle E},$ then ${\displaystyle E}$ is obtained from ${\displaystyle F}$ by adjoining a single element whose [minimal polynomial](https://en.wikipedia.org/wiki/Minimal_polynomial_(field_theory) "Minimal polynomial (field theory)") is [separable](https://en.wikipedia.org/wiki/Separable_polynomial "Separable polynomial"). To use a piece of jargon, finite fields are [perfect](https://en.wikipedia.org/wiki/Perfect_field "Perfect field").[^1]
@@ -54,11 +50,9 @@ Finite fields are [quasi-algebraically closed](https://en.wikipedia.org/wiki/Qua
 ## Existence and uniqueness
 
 Let ${\displaystyle q=p^{n}}$ be a [prime power](https://en.wikipedia.org/wiki/Prime_power "Prime power"), and ${\displaystyle F}$ be the [splitting field](https://en.wikipedia.org/wiki/Splitting_field "Splitting field") of the polynomial
-
 $$
 {\displaystyle P=X^{q}-X}
 $$
-
  over the prime field ${\displaystyle \mathrm {GF} (p)}.$ This means that ${\displaystyle F}$ is a finite field of lowest order, in which ${\displaystyle P}$ has ${\displaystyle q}$ distinct roots (the [formal derivative](https://en.wikipedia.org/wiki/Formal_derivative "Formal derivative") of ${\displaystyle P}$ is ${\displaystyle P'=-1},$ implying that ${\displaystyle \mathrm {gcd} (P,P')=1},$ which in general implies that the splitting field is a [separable extension](https://en.wikipedia.org/wiki/Separable_extension "Separable extension") of the original). The [above identity](#powersum) shows that the sum and the product of two roots of ${\displaystyle P}$ are roots of ${\displaystyle P},$ as well as the multiplicative inverse of a root of ${\displaystyle P}.$ In other words, the roots of ${\displaystyle P}$ form a field of order ${\displaystyle q},$ which is equal to ${\displaystyle F}$ by the minimality of the splitting field.
 
 The uniqueness up to isomorphism of splitting fields implies thus that all fields of order ${\displaystyle q}$ are isomorphic. Also, if a field ${\displaystyle F}$ has a field of order ${\displaystyle q=p^{k}}$ as a subfield, its elements are the ${\displaystyle q}$ roots of ${\displaystyle X^{q}-X},$ and ${\displaystyle F}$ cannot contain another subfield of order ${\displaystyle q}.$
@@ -81,11 +75,9 @@ It follows that ${\displaystyle \mathrm {GF} (p^{n})}$ contains a subfield isomo
 ### Non-prime fields
 
 Given a prime power ${\displaystyle q=p^{n}}$ with ${\displaystyle p}$ prime and ${\displaystyle n>1},$ the field ${\displaystyle \mathrm {GF} (q)}$ may be explicitly constructed in the following way. One first chooses an [irreducible polynomial](https://en.wikipedia.org/wiki/Irreducible_polynomial "Irreducible polynomial") ${\displaystyle P}$ in ${\displaystyle \mathrm {GF} (p)[X]}$ of degree ${\displaystyle n}$ (such an irreducible polynomial always exists). Then the [quotient ring](https://en.wikipedia.org/wiki/Quotient_ring "Quotient ring")
-
 $$
 {\displaystyle \mathrm {GF} (q)=\mathrm {GF} (p)[X]/(P)}
 $$
-
  of the polynomial ring ${\displaystyle \mathrm {GF} (p)[X]}$ by the [principal ideal](https://en.wikipedia.org/wiki/Principal_ideal "Principal ideal") generated by ${\displaystyle P}$ is a field of order ${\displaystyle q}.$
 
 More explicitly, the elements of ${\displaystyle \mathrm {GF} (q)}$ are the polynomials over ${\displaystyle \mathrm {GF} (p)}$ whose degree is strictly less than ${\displaystyle n}.$ The addition and the subtraction are those of polynomials over ${\displaystyle \mathrm {GF} (p)}.$ The product of two elements is the remainder of the [Euclidean division](https://en.wikipedia.org/wiki/Euclidean_division_of_polynomials "Euclidean division of polynomials") by ${\displaystyle P}$ of the product in ${\displaystyle \mathrm {GF} (p)[X]}.$ The multiplicative inverse of a non-zero element may be computed with the extended Euclidean algorithm; see *[Extended Euclidean algorithm § Simple algebraic field extensions](https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm#Simple_algebraic_field_extensions "Extended Euclidean algorithm")*.
@@ -93,11 +85,9 @@ More explicitly, the elements of ${\displaystyle \mathrm {GF} (q)}$ are the poly
 However, with this representation, elements of ${\displaystyle \mathrm {GF} (q)}$ may be difficult to distinguish from the corresponding polynomials. Therefore, it is common to give a name, commonly ${\displaystyle \alpha }$ to the element of ${\displaystyle \mathrm {GF} (q)}$ that corresponds to the polynomial ${\displaystyle X}.$ So, the elements of ${\displaystyle \mathrm {GF} (q)}$ become polynomials in ${\displaystyle \alpha },$ where ${\displaystyle P(\alpha )=0},$ and, when one encounters a polynomial in ${\displaystyle \alpha }$ of degree greater or equal to ${\displaystyle n}$ (for example after a multiplication), one knows that one has to use the relation ${\displaystyle P(\alpha )=0}$ to reduce its degree (it is what Euclidean division is doing).
 
 Except in the construction of ${\displaystyle \mathrm {GF} (4)},$ there are several possible choices for ${\displaystyle P},$ which produce isomorphic results. To simplify the Euclidean division, one commonly chooses for ${\displaystyle P}$ a polynomial of the form
-
 $$
 {\displaystyle X^{n}+aX+b,}
 $$
-
  which make the needed Euclidean divisions very efficient. However, for some fields, typically in characteristic ${\displaystyle 2},$ irreducible polynomials of the form ${\displaystyle X^{n}+aX+b}$ may not exist. In characteristic ${\displaystyle 2},$ if the polynomial ${\displaystyle X^{n}+X+1}$ is reducible, it is recommended to choose ${\displaystyle X^{n}+X^{k}+1}$ with the lowest possible ${\displaystyle k}$ that makes the polynomial irreducible. If all these [trinomials](https://en.wikipedia.org/wiki/Trinomial "Trinomial") are reducible, one chooses "pentanomials" ${\displaystyle X^{n}+X^{a}+X^{b}+X^{c}+1},$ as polynomials of degree greater than ${\displaystyle 1},$ with an even number of terms, are never irreducible in characteristic ${\displaystyle 2},$ having ${\displaystyle 1}$ as a root.[^6]
 
 A possible choice for such a polynomial is given by [Conway polynomials](https://en.wikipedia.org/wiki/Conway_polynomial_(finite_fields) "Conway polynomial (finite fields)"). They ensure a certain compatibility between the representation of a field and the representations of its subfields.
@@ -136,11 +126,9 @@ This may be deduced as follows from the results of the preceding section.
 A table for subtraction is not given, because subtraction is identical to addition, as is the case for every field of characteristic 2. To divide, multiply by the reciprocal: ⁠ ${\displaystyle x/y=x\cdot (1/y)}$ ⁠. As in any field, [division by zero](https://en.wikipedia.org/wiki/Division_by_zero "Division by zero") is undefined. From the tables, it can be seen that the additive structure of ${\displaystyle \mathrm {GF} (4)}$ is isomorphic to the [Klein four-group](https://en.wikipedia.org/wiki/Klein_four-group "Klein four-group"), while the non-zero multiplicative structure is isomorphic to the group ${\displaystyle Z_{3}}.$
 
 The map
-
 $$
 {\displaystyle \varphi :x\mapsto x^{2}}
 $$
-
  is the non-trivial field automorphism, called the [Frobenius automorphism](#Frobenius_automorphism_and_Galois_theory), which sends ${\displaystyle \alpha }$ into the second root ${\displaystyle 1+\alpha }$ of the above-mentioned irreducible polynomial ${\displaystyle X^{2}+X+1}.$
 
 ### GF(p2) for an odd prime p
@@ -150,13 +138,10 @@ For applying the [above general construction](#Non-prime_fields) of finite field
 More precisely, the polynomial ${\displaystyle X^{2}-r}$ is irreducible over ${\displaystyle \mathrm {GF} (p)}$ if and only if ${\displaystyle r}$ is a [quadratic non-residue](https://en.wikipedia.org/wiki/Quadratic_non-residue "Quadratic non-residue") modulo ${\displaystyle p}$ (this is almost the definition of a quadratic non-residue). There are ${\displaystyle {\frac {p-1}{2}}}$ quadratic non-residues modulo ${\displaystyle p}.$ For example, ${\displaystyle 2}$ is a quadratic non-residue for ${\displaystyle p=3,5,11,13,\ldots },$ and ${\displaystyle 3}$ is a quadratic non-residue for ${\displaystyle p=5,7,17,\ldots }.$ If ${\displaystyle p\equiv 3\mod 4},$ that is ${\displaystyle p=3,7,11,19,\ldots },$ one may choose ${\displaystyle -1\equiv p-1}$ as a quadratic non-residue, which allows us to have a very simple irreducible polynomial ${\displaystyle X^{2}+1}.$
 
 Having chosen a quadratic non-residue ${\displaystyle r},$ let ${\displaystyle \alpha }$ be a symbolic square root of ${\displaystyle r},$ that is, a symbol that has the property ${\displaystyle \alpha ^{2}=r},$ in the same way that the complex number ${\displaystyle i}$ is a symbolic square root of ${\displaystyle -1}.$ Then, the elements of ${\displaystyle \mathrm {GF} (p^{2})}$ are all the linear expressions
-
 $$
 {\displaystyle a+b\alpha ,}
 $$
-
  with ${\displaystyle a}$ and ${\displaystyle b}$ in ${\displaystyle \mathrm {GF} (p)}.$ The operations on ${\displaystyle \mathrm {GF} (p^{2})}$ are defined as follows (the operations between elements of ${\displaystyle \mathrm {GF} (p)}$ represented by Latin letters are the operations in ${\displaystyle \mathrm {GF} (p)}$):
-
 $$
 {\displaystyle {\begin{aligned}-(a+b\alpha )&=-a+(-b)\alpha \\(a+b\alpha )+(c+d\alpha )&=(a+c)+(b+d)\alpha \\(a+b\alpha )(c+d\alpha )&=(ac+rbd)+(ad+bc)\alpha \\(a+b\alpha )^{-1}&=a(a^{2}-rb^{2})^{-1}+(-b)(a^{2}-rb^{2})^{-1}\alpha \end{aligned}}}
 $$
@@ -164,25 +149,19 @@ $$
 ### GF(8) and GF(27)
 
 The polynomial
-
 $$
 {\displaystyle X^{3}-X-1}
 $$
-
  is irreducible over ${\displaystyle \mathrm {GF} (2)}$ and ${\displaystyle \mathrm {GF} (3)},$ that is, it is irreducible [modulo](https://en.wikipedia.org/wiki/Modulo "Modulo") ${\displaystyle 2}$ and ${\displaystyle 3}$ (to show this, it suffices to show that it has no root in ${\displaystyle \mathrm {GF} (2)}$ nor in ${\displaystyle \mathrm {GF} (3)},$ as if a cubic factors then it must contain a linear factor). It follows that the elements of ${\displaystyle \mathrm {GF} (8)}$ and ${\displaystyle \mathrm {GF} (27)}$ may be represented by [expressions](https://en.wikipedia.org/wiki/Expression_(mathematics) "Expression (mathematics)")
-
 $$
 {\displaystyle a+b\alpha +c\alpha ^{2},}
 $$
-
  where ${\displaystyle a,b,c}$ are elements of ${\displaystyle \mathrm {GF} (2)}$ or ${\displaystyle \mathrm {GF} (3)}$ (respectively), and ${\displaystyle \alpha }$ is a symbol such that
-
 $$
 {\displaystyle \alpha ^{3}=\alpha +1.}
 $$
 
 The addition, additive inverse and multiplication on ${\displaystyle \mathrm {GF} (8)}$ and ${\displaystyle \mathrm {GF} (27)}$ may thus be defined as follows; in following formulas, the operations between elements of ${\displaystyle \mathrm {GF} (2)}$ or ${\displaystyle \mathrm {GF} (3)},$ represented by Latin letters, are the operations in ${\displaystyle \mathrm {GF} (2)}$ or ${\displaystyle \mathrm {GF} (3)},$ respectively:
-
 $$
 {\displaystyle {\begin{aligned}-(a+b\alpha +c\alpha ^{2})&=-a+(-b)\alpha +(-c)\alpha ^{2}\qquad {\text{(for }}\mathrm {GF} (8),{\text{this operation is the identity)}}\\(a+b\alpha +c\alpha ^{2})+(d+e\alpha +f\alpha ^{2})&=(a+d)+(b+e)\alpha +(c+f)\alpha ^{2}\\(a+b\alpha +c\alpha ^{2})(d+e\alpha +f\alpha ^{2})&=(ad+bf+ce)+(ae+bd+bf+ce+cf)\alpha +(af+be+cd+cf)\alpha ^{2}\end{aligned}}}
 $$
@@ -190,25 +169,18 @@ $$
 ### GF(16)
 
 The polynomial
-
 $$
 {\displaystyle X^{4}+X+1}
 $$
-
  is irreducible over ${\displaystyle \mathrm {GF} (2)},$ that is, it is irreducible modulo ${\displaystyle 2}.$ It follows that the elements of ${\displaystyle \mathrm {GF} (16)}$ may be represented by [expressions](https://en.wikipedia.org/wiki/Expression_(mathematics) "Expression (mathematics)")
-
 $$
 {\displaystyle a+b\alpha +c\alpha ^{2}+d\alpha ^{3},}
 $$
-
  where ${\displaystyle a,b,c,d}$ are either ${\displaystyle 0}$ or ${\displaystyle 1}$ (elements of ${\displaystyle \mathrm {GF} (2)}$), and ${\displaystyle \alpha }$ is a symbol such that
-
 $$
 {\displaystyle \alpha ^{4}=\alpha +1}
 $$
-
  (that is, ${\displaystyle \alpha }$ is defined as a root of the given irreducible polynomial). As the characteristic of ${\displaystyle \mathrm {GF} (2)}$ is ${\displaystyle 2},$ each element is its additive inverse in ${\displaystyle \mathrm {GF} (16)}.$ The addition and multiplication on ${\displaystyle \mathrm {GF} (16)}$ may be defined as follows; in following formulas, the operations between elements of ${\displaystyle \mathrm {GF} (2)},$ represented by Latin letters are the operations in ${\displaystyle \mathrm {GF} (2)}.$
-
 $$
 {\displaystyle {\begin{aligned}(a+b\alpha +c\alpha ^{2}+d\alpha ^{3})+(e+f\alpha +g\alpha ^{2}+h\alpha ^{3})&=(a+e)+(b+f)\alpha +(c+g)\alpha ^{2}+(d+h)\alpha ^{3}\\(a+b\alpha +c\alpha ^{2}+d\alpha ^{3})(e+f\alpha +g\alpha ^{2}+h\alpha ^{3})&=(ae+bh+cg+df)+(af+be+bh+cg+df+ch+dg)\alpha \;+\\&\quad \;(ag+bf+ce+ch+dg+dh)\alpha ^{2}+(ah+bg+cf+de+dh)\alpha ^{3}\end{aligned}}}
 $$
@@ -232,11 +204,9 @@ If ${\displaystyle a}$ is a primitive element in ${\displaystyle \mathrm {GF} (q
 While ${\displaystyle a^{n}}$ can be computed very quickly, for example using [exponentiation by squaring](https://en.wikipedia.org/wiki/Exponentiation_by_squaring "Exponentiation by squaring"), there is no known efficient algorithm for computing the inverse operation, the discrete logarithm. This has been used in various [cryptographic protocols](https://en.wikipedia.org/wiki/Cryptographic_protocol "Cryptographic protocol"), see *[Discrete logarithm](https://en.wikipedia.org/wiki/Discrete_logarithm "Discrete logarithm")* for details.
 
 When the nonzero elements of ${\displaystyle \mathrm {GF} (q)}$ are represented by their discrete logarithms, multiplication and division are easy, as they reduce to addition and subtraction modulo ${\displaystyle q-1}.$ However, addition amounts to computing the discrete logarithm of ${\displaystyle a^{m}+a^{n}}.$ The identity
-
 $$
 {\displaystyle a^{m}+a^{n}=a^{n}\left(a^{m-n}+1\right)}
 $$
-
  allows one to solve this problem by constructing the table of the discrete logarithms of ${\displaystyle a^{n}+1},$ called [Zech's logarithms](https://en.wikipedia.org/wiki/Zech's_logarithm "Zech's logarithm"), for ${\displaystyle n=0,\ldots ,q-2}$ (it is convenient to define the discrete logarithm of zero as being ${\displaystyle -\infty }$).
 
 Zech's logarithms are useful for large computations, such as [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra "Linear algebra") over medium-sized fields, that is, fields that are sufficiently large for making natural algorithms inefficient, but not too large, as one has to pre-compute a table of the same size as the order of the field.
@@ -275,21 +245,16 @@ By factoring the [cyclotomic polynomials](https://en.wikipedia.org/wiki/Cyclotom
 	$$
 	{\displaystyle X^{6}+X^{3}+1,}
 	$$
-
 	 and are all conjugate under the action of the Galois group.
-
 - The twelve primitive ${\displaystyle 21}$ st roots of unity are roots of
 	$$
 	{\displaystyle (X^{6}+X^{4}+X^{2}+X+1)(X^{6}+X^{5}+X^{4}+X^{2}+1).}
 	$$
-
 	 They form two orbits under the action of the Galois group. As the two factors are [reciprocal](https://en.wikipedia.org/wiki/Reciprocal_polynomial "Reciprocal polynomial") to each other, a root and its (multiplicative) inverse do not belong to the same orbit.
-
 - The ${\displaystyle 36}$ primitive elements of ${\displaystyle \mathrm {GF} (64)}$ are the roots of
 	$$
 	{\displaystyle {\begin{aligned}&(X^{6}+X^{4}+X^{3}+X+1)(X^{6}+X+1)(X^{6}+X^{5}+1)\cdot {}\\&\qquad (X^{6}+X^{5}+X^{3}+X^{2}+1)(X^{6}+X^{5}+X^{2}+X+1)(X^{6}+X^{5}+X^{4}+X+1).\end{aligned}}}
 	$$
-
 	 They split into six orbits of six elements each under the action of the Galois group.
 
 This shows that the best choice to construct ${\displaystyle \mathrm {GF} (64)}$ is to define it as GF(2)\[*X*\] / (*X* <sup>6</sup> + *X* + 1). In fact, this generator is a primitive element, and this polynomial is the irreducible polynomial that produces the easiest Euclidean division.
@@ -299,29 +264,22 @@ This shows that the best choice to construct ${\displaystyle \mathrm {GF} (64)}$
 In this section, ${\displaystyle p}$ is a prime number, and ${\displaystyle q=p^{n}}$ is a power of ${\displaystyle p}.$
 
 In ${\displaystyle \mathrm {GF} (q)},$ the identity (*x* + *y*) <sup><i>p</i></sup> = *x <sup>p</sup>* + *y <sup>p</sup>* implies that the map
-
 $$
 {\displaystyle \varphi :x\mapsto x^{p}}
 $$
-
  is a ${\displaystyle \mathrm {GF} (p)}$ - [linear endomorphism](https://en.wikipedia.org/wiki/Linear_map "Linear map") and a [field automorphism](https://en.wikipedia.org/wiki/Field_automorphism "Field automorphism") of ${\displaystyle \mathrm {GF} (q)},$ which fixes every element of the subfield ${\displaystyle \mathrm {GF} (p)}.$ It is called the [Frobenius automorphism](https://en.wikipedia.org/wiki/Frobenius_automorphism "Frobenius automorphism"), after [Ferdinand Georg Frobenius](https://en.wikipedia.org/wiki/Ferdinand_Georg_Frobenius "Ferdinand Georg Frobenius").
 
 Denoting by *φ <sup>k</sup>* the [composition](https://en.wikipedia.org/wiki/Function_composition "Function composition") of *φ* with itself *k* times, we have
-
 $$
 {\displaystyle \varphi ^{k}:x\mapsto x^{p^{k}}.}
 $$
-
  It has been shown in the preceding section that *φ* <sup><i>n</i></sup> is the identity. For 0 < *k* < *n*, the automorphism *φ* <sup><i>k</i></sup> is not the identity, as, otherwise, the polynomial
-
 $$
 {\displaystyle X^{p^{k}}-X}
 $$
-
  would have more than *p <sup>k</sup>* roots.
 
 There are no other GF(*p*)-automorphisms of GF(*q*). In other words, GF(*p <sup>n</sup>*) has exactly *n* GF(*p*)-automorphisms, which are
-
 $$
 {\displaystyle \mathrm {Id} =\varphi ^{0},\varphi ,\varphi ^{2},\ldots ,\varphi ^{n-1}.}
 $$
@@ -341,11 +299,9 @@ There are efficient algorithms for testing polynomial irreducibility and factori
 ### Irreducible polynomials of a given degree
 
 The polynomial
-
 $$
 {\displaystyle X^{q}-X}
 $$
-
  factors into linear factors over a field of order *q*. More precisely, this polynomial is the product of all monic polynomials of degree one over a field of order *q*.
 
 This implies that, if *q* = *p <sup>n</sup>* then *X <sup>q</sup>* − *X* is the product of all monic irreducible polynomials over GF(*p*), whose degree divides *n*. In fact, if *P* is an irreducible factor over GF(*p*) of *X <sup>q</sup>* − *X*, its degree divides *n*, as its [splitting field](https://en.wikipedia.org/wiki/Splitting_field "Splitting field") is contained in GF(*p* <sup><i>n</i></sup>). Conversely, if *P* is an irreducible monic polynomial over GF(*p*) of degree *d* dividing *n*, it defines a field extension of degree *d*, which is contained in GF(*p* <sup><i>n</i></sup>), and all roots of *P* belong to GF(*p* <sup><i>n</i></sup>), and are roots of *X <sup>q</sup>* − *X*; thus *P* divides *X <sup>q</sup>* − *X*. As *X <sup>q</sup>* − *X* does not have any multiple factor, it is thus the product of all the irreducible monic polynomials that divide it.
@@ -355,31 +311,25 @@ This property is used to compute the product of the irreducible factors of each 
 ### Number of monic irreducible polynomials of a given degree over a finite field
 
 The number *N* (*q*, *n*) of monic irreducible polynomials of degree *n* over GF(*q*) is given by [^7]
-
 $$
 {\displaystyle N(q,n)={\frac {1}{n}}\sum _{d\mid n}\mu (d)q^{n/d},}
 $$
-
  where *μ* is the [Möbius function](https://en.wikipedia.org/wiki/M%C3%B6bius_function "Möbius function"). This formula is an immediate consequence of the property of *X* <sup><i>q</i></sup> − *X* above and the [Möbius inversion formula](https://en.wikipedia.org/wiki/M%C3%B6bius_inversion_formula "Möbius inversion formula").
 
 By the above formula, the number of irreducible (not necessarily monic) polynomials of degree *n* over GF(*q*) is (*q* − 1) *N* (*q*, *n*).
 
 The exact formula implies the inequality
-
 $$
 {\displaystyle N(q,n)\geq {\frac {1}{n}}{\biggl (}q^{n}-\sum _{\ell \mid n,\ \ell {\text{ prime}}}q^{n/\ell }{\biggr )};}
 $$
-
  this is sharp if and only if *n* is a power of some prime. For every *q* and every *n*, the right hand side is positive, so there is at least one irreducible polynomial of degree *n* over GF(*q*).
 
 ## Algebraic closure
 
 A finite field ${\displaystyle F}$ is not algebraically closed: the polynomial
-
 $$
 {\displaystyle f(T)=1+\prod _{\alpha \in F}(T-\alpha ),}
 $$
-
  has no roots in ${\displaystyle F},$ since *f*  (*α*) = 1 for all ${\displaystyle \alpha }$ in ${\displaystyle F}.$
 
 Given a prime number p, let ${\displaystyle {\overline {\mathbb {F} }}_{p}}$ be an [algebraic closure](https://en.wikipedia.org/wiki/Algebraic_closure "Algebraic closure") of ${\displaystyle \mathbb {F} _{p}}.$ It is unique [up to](https://en.wikipedia.org/wiki/Up_to "Up to") isomorphism, as holds for an algebraic closure of any given field. [Conway polynomials](https://en.wikipedia.org/wiki/Conway_polynomial_(finite_fields) "Conway polynomial (finite fields)") can be used to construct an explicit algebraic closure of ${\displaystyle \mathbb {F} _{p}}.$
@@ -387,11 +337,9 @@ Given a prime number p, let ${\displaystyle {\overline {\mathbb {F} }}_{p}}$ be 
 For ${\displaystyle n\geq 1},$ let ${\displaystyle \mathbb {F} _{p^{n}}}$ be the set of roots of ${\displaystyle x^{p^{n}}-x}$ in ${\displaystyle {\overline {\mathbb {F} }}_{p}};$ it is the unique degree n extension of ${\displaystyle \mathbb {F} _{p}}$ contained in ${\displaystyle {\overline {\mathbb {F} }}_{p}}.$ Any finite field of characteristic p is isomorphic to ${\displaystyle \mathbb {F} _{p^{n}}}$ for some ${\displaystyle n\geq 1}.$
 
 Any algebraic extension is the union of its finite subextensions, so
-
 $$
 {\displaystyle {\overline {\mathbb {F} }}_{p}=\bigcup _{n\geq 1}\mathbb {F} _{p^{n}}.}
 $$
-
  One has ${\displaystyle \mathbb {F} _{p^{m}}\subseteq \mathbb {F} _{p^{n}}}$ if and only if ${\displaystyle m|n},$ so this union may also be viewed as a [direct limit](https://en.wikipedia.org/wiki/Direct_limit "Direct limit") of fields indexed by the set of positive integers [partially ordered](https://en.wikipedia.org/wiki/Partially_ordered_set "Partially ordered set") by divisibility.
 
 An algebraic closure of a field serves also as an algebraic closure of any finite subextension, so ${\displaystyle {\overline {\mathbb {F} }}_{p}}$ is also an algebraic closure of ${\displaystyle \mathbb {F} _{p^{n}}}$ for each ${\displaystyle n\geq 1}.$ The extension ${\displaystyle \mathbb {F} _{p^{n}}/\mathbb {F} _{p}}$ is normal (even Galois, even cyclic), so it is preserved by any element of the Galois group ${\displaystyle \operatorname {Gal} ({\overline {\mathbb {F} }}_{p}/\mathbb {F} _{p})}.$

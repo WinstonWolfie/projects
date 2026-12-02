@@ -1,4 +1,4 @@
-﻿---
+---
 title: Etre libre, le grand chantier de l'existence (Avec C. André, A. Jollien et M. Ricard)
 source: https://www.youtube.com/watch?v=o7-D4iagd5k&list=WL&index=1&t=1174s
 author:
@@ -16,7 +16,6 @@ tags:
 « Être libre, le grand chantier de l’existence », une conférence de Matthieu Ricard, Alexandre Jollien et Christophe André enregistrée au Palais des Congrès de Paris le 1er février 2019.
 
 Un événement organisé dans le cadre des Rencontres Perspectives www.rencontres-perspectives.fr
-
 Avec les moyens techniques de Aquila Audiovisuel et du Palais des Congrès de Paris et la participation de Catherine Meyer.
 
 Merci à tous pour vos partages et surtout faisons tout ce qui est nécessaire et possible pour améliorer les conditions extérieures.
@@ -24,9 +23,7 @@ Merci à tous pour vos partages et surtout faisons tout ce qui est nécessaire e
 Suivez-nous également sur :
 
 Facebook : https://www.facebook.com/matthieu.ric...
-
 Instagram : https://www.instagram.com/matthieu\_ri...
-
 Ou rendez-vous sur notre site internet : https://www.matthieuricard.org
 
 Site internet de Karuna-Shechen, l'association fondée par Matthieu Ricard : https://karuna-shechen.org/fr/

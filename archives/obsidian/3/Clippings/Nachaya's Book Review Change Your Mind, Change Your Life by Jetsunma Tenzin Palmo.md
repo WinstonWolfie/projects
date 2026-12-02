@@ -58,9 +58,7 @@ It is a book, and a journey; one that we would be wise to walk.
 ### Related features from BDG
 
 [Book Review:](https://www.buddhistdoor.net/features/book-review-the-mango-dancer/) *[The Mango Dancer](https://www.buddhistdoor.net/features/book-review-the-mango-dancer/)*
-
 [Book Review:](https://www.buddhistdoor.net/features/book-review-how-not-to-miss-the-point-by-jetsun-khandro-rinpoche/) *[How Not to Miss the Point](https://www.buddhistdoor.net/features/book-review-how-not-to-miss-the-point-by-jetsun-khandro-rinpoche/)* [by Jetsun Khandro Rinpoche](https://www.buddhistdoor.net/features/book-review-how-not-to-miss-the-point-by-jetsun-khandro-rinpoche/)
-
 [Book Review: Eihei Dogen Zenji’s](https://www.buddhistdoor.net/features/book-review-eihei-dogen-zenjis-the-roots-of-goodness/) *[The Roots of Goodness](https://www.buddhistdoor.net/features/book-review-eihei-dogen-zenjis-the-roots-of-goodness/)*
 
 ### More from Nachaya’s Book Corner by Nachaya Campbell-Allen

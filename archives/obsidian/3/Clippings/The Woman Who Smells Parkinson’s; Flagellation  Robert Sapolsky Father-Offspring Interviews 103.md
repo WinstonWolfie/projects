@@ -1,4 +1,4 @@
-﻿---
+---
 title: "The Woman Who Smells Parkinson’s; Flagellation | Robert Sapolsky Father-Offspring Interviews #103"
 source: "https://www.youtube.com/watch?v=tKZ2owmV638&t=1045s"
 author:
@@ -12,25 +12,17 @@ tags:
 ![](https://www.youtube.com/watch?v=tKZ2owmV638)
 
 Episode 103 of Father-Offspring Interviews. Topics in this episode include the woman who is able to smell Parkinson’s, the ratio of brain to body mass, and the role of ritualistic physical harm in religion.
-
 NOTE this episode contains semi-graphic discussion of acts of physical harm.
 
 Social & Websites
-
 Question Submission: https://ha66meqrpqz.typeform.com/sapolsky
-
 Instagram: https://www.instagram.com/robert.sapolsky
-
 Spotify: https://spoti.fi/3OuG4UD
-
 Apple Podcasts: https://apple.co/4ibqCdF
 
 00:00 Intro
-
 00:00:14 Question 1 (The Woman Who Smells Parkinson’s)
-
 00:14:25 Question 2 (Brain body ratios)
-
 00:19:38 Question 3 (Ritualistic harm in religion)
 
 ## Transcript

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Euler's totient function"
 source: "https://en.wikipedia.org/wiki/Euler's_totient_function"
 author:
@@ -76,7 +76,6 @@ ${\displaystyle \varphi (20)=\varphi (2^{2}5)=20\,(1-{\tfrac {1}{2}})\,(1-{\tfra
 In words: the distinct prime factors of 20 are 2 and 5; half of the twenty integers from 1 to 20 are divisible by 2, leaving ten; a fifth of those are divisible by 5, leaving eight numbers coprime to 20; these are: 1, 3, 7, 9, 11, 13, 17, 19.
 
 The alternative formula uses only integers:
-
 $$
 {\displaystyle \varphi (20)=\varphi (2^{2}5^{1})=2^{2-1}(2{-}1)\,5^{1-1}(5{-}1)=2\cdot 1\cdot 1\cdot 4=8.}
 $$
@@ -96,11 +95,9 @@ The real part of this formula is
 ${\displaystyle \varphi (n)=\sum \limits _{k=1}^{n}\gcd(k,n)\cos {\tfrac {2\pi k}{n}}.}$
 
 For example, using ${\displaystyle \cos {\tfrac {\pi }{5}}={\tfrac {{\sqrt {5}}+1}{4}}}$ and ${\displaystyle \cos {\tfrac {2\pi }{5}}={\tfrac {{\sqrt {5}}-1}{4}}}$:
-
 $$
 {\displaystyle {\begin{array}{rcl}\varphi (10)&=&\gcd(1,10)\cos {\tfrac {2\pi }{10}}+\gcd(2,10)\cos {\tfrac {4\pi }{10}}+\gcd(3,10)\cos {\tfrac {6\pi }{10}}+\cdots +\gcd(10,10)\cos {\tfrac {20\pi }{10}}\\&=&1\cdot ({\tfrac {{\sqrt {5}}+1}{4}})+2\cdot ({\tfrac {{\sqrt {5}}-1}{4}})+1\cdot (-{\tfrac {{\sqrt {5}}-1}{4}})+2\cdot (-{\tfrac {{\sqrt {5}}+1}{4}})+5\cdot (-1)\\&&+\ 2\cdot (-{\tfrac {{\sqrt {5}}+1}{4}})+1\cdot (-{\tfrac {{\sqrt {5}}-1}{4}})+2\cdot ({\tfrac {{\sqrt {5}}-1}{4}})+1\cdot ({\tfrac {{\sqrt {5}}+1}{4}})+10\cdot (1)\\&=&4.\end{array}}}
 $$
-
  Unlike the [Euler product](https://en.wikipedia.org/wiki/Euler_product "Euler product") and the divisor sum formula, this one does not require knowing the factors of n. However, it does involve the calculation of the greatest common divisor of n and every positive integer less than n, which suffices to provide the factorization anyway.
 
 ### Divisor sum
@@ -130,7 +127,6 @@ ${\displaystyle \varphi (n)=\sum _{d\mid n}\mu \left(d\right)\cdot {\frac {n}{d}
 where μ is the [Möbius function](https://en.wikipedia.org/wiki/M%C3%B6bius_function "Möbius function"), the [multiplicative function](https://en.wikipedia.org/wiki/Multiplicative_function "Multiplicative function") defined by ${\displaystyle \mu (p)=-1}$ and ${\displaystyle \mu (p^{k})=0}$ for each prime *p* and *k* ≥ 2. This formula may also be derived from the product formula by multiplying out ${\textstyle \prod _{p\mid n}(1-{\frac {1}{p}})}$ to get ${\textstyle \sum _{d\mid n}{\frac {\mu (d)}{d}}.}$
 
 An example:
-
 $$
 {\displaystyle {\begin{aligned}\varphi (20)&=\mu (1)\cdot 20+\mu (2)\cdot 10+\mu (4)\cdot 5+\mu (5)\cdot 4+\mu (10)\cdot 2+\mu (20)\cdot 1\\[.5em]&=1\cdot 20-1\cdot 10+0\cdot 5-1\cdot 4+1\cdot 2+0\cdot 1=8.\end{aligned}}}
 $$

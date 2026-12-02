@@ -1,4 +1,4 @@
-﻿---
+---
 title: Spaced Repetition for Efficient Learning
 source: https://gwern.net/spaced-repetition
 author:

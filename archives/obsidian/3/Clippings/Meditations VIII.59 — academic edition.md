@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations VIII.59 — academic edition
 source: https://readaurelius.org/passage/8/59
 author:

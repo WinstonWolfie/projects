@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Irreducible polynomial"
 source: "https://en.wikipedia.org/wiki/Irreducible_polynomial"
 author:

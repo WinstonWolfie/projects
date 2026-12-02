@@ -1,4 +1,4 @@
-﻿---
+---
 title: Would You Live in This Toxic, Closed-Off City?
 source: https://www.youtube.com/watch?v=ks9E9XQp_2k
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: Moral letters to Lucilius/Letter 90 - Wikisource, the free online library
 source: https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_90
 author:
@@ -30,7 +30,6 @@ For they were not preparing a roof for a future banquet-ball; for no such use di
 <sup><b>11.</b></sup> On another point also I differ from Posidonius, when he holds that mechanical tools were the invention of wise men. For on that basis one might maintain that those were wise who taught the arts
 
 Of setting traps for game, and liming twigs
-
 For birds, and girdling mighty woods with dogs.[^9]
 
 It was man’s ingenuity, not his wisdom, that discovered all these devices. <sup><b>12.</b></sup> And I also differ from him when he says that wise men discovered our mines of iron and copper, “when the earth, scorched by forest fires, melted the veins of ore which lay near the surface and caused the metal to gush forth.” [^10] Nay, the sort of men who discover such things are the sort of men who are busied with them. <sup><b>13.</b></sup> Nor do I consider this question so subtle as Posidonius thinks, namely, whether the hammer or the tongs came first into use. They were both invented by some man whose mind was nimble and keen, but not great or exalted; and the same holds true of any other discovery which can only be made by means of a bent body and of a mind whose gaze is upon the ground.
@@ -44,11 +43,8 @@ Nature did not wish us to be harassed. For whatever she forced upon us, she equi
 <sup><b>20.</b></sup> It is hard to believe, my dear Lucilius, how easily the charm of eloquence wins even great men away from the truth. Take, for example, Posidonius—who, in my estimation, is of the number of those who have contributed most to philosophy—when he wishes to describe the art of weaving. He tells how, first, some threads are twisted and some drawn out from the soft, loose mass of wool; next, how the upright warp keeps the threads stretched by means of hanging weights; then, how the inserted thread of the woof, which softens the hard texture of the web which holds it fast on either side, is forced by the batten to make a compact union with the warp. He maintains that even the weaver’s art was discovered by wise men, forgetting that the more complicated art which he describes was invented in later days—the art wherein
 
 The web is bound to frame; asunder now
-
 The reed doth part the warp. Between the threads
-
 Is shot the woof by pointed shuttles borne;
-
 The broad comb’s well-notched teeth then drive it home.[^14]
 
 Suppose he had had the opportunity of seeing the weaving of our own day, which produces the clothing that will conceal nothing, the clothing which affords—I will not say no protection to the body, but none even to modesty!
@@ -74,11 +70,8 @@ Such are wisdom’s rites of initiation, by means of which is unlocked, not a vi
 <sup><b>36.</b></sup> Next there came the fortune-favoured period when the bounties of nature lay open to all, for men’s indiscriminate use, before avarice and luxury had broken the bonds which held mortals together, and they, abandoning their communal existence, had separated and turned to plunder. The men of the second age were not wise men, even though they did what wise men should do.[^25] <sup><b>37.</b></sup> Indeed, there is no other condition of the human race that anyone would regard more highly; and if God should commission a man to fashion earthly creatures and to bestow institutions upon peoples, this man would approve of no other system than that which obtained among the men of that age, when
 
 No ploughman tilled the soil, nor was it right
-
 To portion off or bound one’s property.
-
 Men shared their gains, and earth more freely gave
-
 Her riches to her sons who sought them not.[^26]
 
 <sup><b>38.</b></sup> What race of men was ever more blest than that race? They enjoyed all nature in partnership. Nature sufficed for them, now the guardian, as before she was the parent, of all; and this her gift consisted of the assured possession by each man of the common resources. Why should I not even call that race the richest among mortals, since you could not find a poor person among them?

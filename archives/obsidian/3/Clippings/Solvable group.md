@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Solvable group"
 source: "https://en.wikipedia.org/wiki/Solvable_group"
 author:

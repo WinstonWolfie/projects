@@ -1,4 +1,4 @@
-﻿---
+---
 title: "20 YouTube Videos to Watch Before You Die"
 source: "https://thefeedfilter.substack.com/p/20-youtube-videos-to-watch-before"
 author:

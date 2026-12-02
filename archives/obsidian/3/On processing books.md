@@ -1,4 +1,4 @@
-﻿---
+---
 published-url: https://opengarage.substack.com/p/on-processing-books
 created: 2026-08-12
 ---

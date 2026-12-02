@@ -1,4 +1,4 @@
-﻿---
+---
 title: A Greek Street Magazine Sold by Homeless People
 source: https://www.youtube.com/watch?v=z44AhSFer-g
 author:
@@ -17,35 +17,22 @@ BECOME A MEMBER OF EASY GREEK: https://bit.ly/EG262\_Members
 Easy Greek 262: Dimitris and Marilena visit the offices of Shedia Magazine ( @shedia8389 ) the Greek street magazine that gives employment to homeless people in Athens and Thessaloniki...
 
 \---
-
 SUBSCRIBE TO EASY GREEK: http://bit.ly/EasyGreekSub
-
 FOLLOW EASY GREEK ON FACEBOOK: https://www.facebook.com/easygreekvideos/
-
 FOLLOW EASY GREEK ON INSTAGRAM: https://www.instagram.com/easygreekvideos/
-
 ALL EASY GREEK STREET INTERVIEWS: http://bit.ly/EasyGreekPlaylist
-
 ALL SUPER EASY GREEK VIDEOS: http://bit.ly/SuperEasyGreekPlaylist
 
 \---
-
 Easy Languages is an international video project aiming at supporting people worldwide to learn languages through authentic street interviews and expose the street culture of participating partner countries abroad. Episodes are produced in local languages and contain subtitles in both the original language as well as in English.
-
 BECOME A CO-PRODUCER: https://bit.ly/2kyB9nM
-
 SUBSCRIBE TO EASY LANGUAGES: http://bit.ly/elsub
-
 WEBSITE: http://www.easy-languages.org/
-
 FACEBOOK: https://www.facebook.com/easylanguagesstreetinterviews/
 
 \---
-
 Hostess: Marilena Salamanou
-
 Subtitles: Artemis Sakorafa & Dimitris Hall
-
 Production: Dimitris Hall
 
 ## Transcript

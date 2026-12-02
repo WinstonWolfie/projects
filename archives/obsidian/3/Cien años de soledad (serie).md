@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Cien años de soledad
 related: "[[Cien años de soledad (libro)]]"

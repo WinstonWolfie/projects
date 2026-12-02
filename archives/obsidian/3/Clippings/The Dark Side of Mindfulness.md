@@ -1,4 +1,4 @@
-﻿---
+---
 title: The Dark Side of Mindfulness
 source: https://www.theatlantic.com/ideas/2026/09/meditation-willoughby-britton-downsides/688474/
 author:

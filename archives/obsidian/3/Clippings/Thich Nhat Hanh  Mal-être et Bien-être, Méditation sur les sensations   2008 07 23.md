@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Thich Nhat Hanh : Mal-être et Bien-être, Méditation sur les sensations  | 2008 07 23"
 source: https://www.youtube.com/watch?v=vxU-ti4LiQw
 author:
@@ -15,27 +15,18 @@ tags:
 ![](https://www.youtube.com/watch?v=vxU-ti4LiQw)
 
 Enseignement offert par Thay pendant la Retraite d'été 2008 du Village des Pruniers.
-
 Thay aborde les 4 nobles vérités, et les respirations essentielles portant sur les sensations (exercices 5 à 8).
 
 Enseignements et pratiques du Village des Pruniers, traductions en français :
-
 \- https://www.youtube.com/channel/UCSYpD8G-wWfw4NJpp3veptw/videos (chaîne "Village des Pruniers")
-
 \- https://www.youtube.com/channel/UCSYpD8G-wWfw4NJpp3veptw/playlists (enseignements classés)
-
 \- http://maisondelinspir.org/enseignements-de-thay.html (Liens vers des Enseignements de Thay en français)
-
 Toutes les Vidéos de PlumVillageOnLine :
-
 \- https://www.youtube.com/user/plumvillageonline/videos?view=0&sort=dd&shelf\_id=3
 
 Vous pouvez nous soutenir :
-
 \- Dons : https://dana.plumvillage.org/?lang=fr
-
 \- Aider à sous-titrer, traduire - https://amara.org/en/profiles/videos/plumvillage/ , ou
-
 http://www.youtube.com/timedtext\_cs\_panel?tab=2&c=UCcv7KJIAsiddB2YRegvrF7g
 
 ## Transcription

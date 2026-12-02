@@ -1,4 +1,4 @@
-﻿---
+---
 description: Some thoughts on the games I liked
 published-url: https://opengarage.substack.com/p/theory-of-fun
 created: 2026-10-20

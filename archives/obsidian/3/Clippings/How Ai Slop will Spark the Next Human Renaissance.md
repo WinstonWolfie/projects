@@ -1,4 +1,4 @@
-﻿---
+---
 title: "How Ai Slop will Spark the Next Human Renaissance"
 source: "https://www.youtube.com/watch?v=0iT9HbaRwfM"
 author:
@@ -26,11 +26,8 @@ The Renaissance (French for “rebirth”) was a transformative cultural, intell
 We could be accelerating out of a dark age into a renaissance - The dawning of a new age where we shake off the fog in our minds and rediscover why we are here. The beginning is near.
 
 Thank you for watching!
-
 Please support After Skool on Patreon https://www.patreon.com/c/AfterSkool
-
 Or check our After Skool merch https://shop.afterskool.net/
-
 Hire After Skool to create a custom animation - https://www.afterskool.net/
 
 Check out Medieval Mindset, a wonderful source of inspiration for this episode - https://www.youtube.com/@UCwS7tk2pxX\_PZQ5NtmnHgTA

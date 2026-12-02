@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Power of two"
 source: "https://en.wikipedia.org/wiki/Power_of_two"
 author:

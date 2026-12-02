@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Eternal recurrence — the cosmos passes through cycles of the same forms"
 source: "https://readaurelius.org/dogma/eternal-recurrence"
 author:

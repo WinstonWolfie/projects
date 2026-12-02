@@ -1,4 +1,4 @@
-﻿---
+---
 title: Cómo vivir a solas con uno mismo
 source: https://www.youtube.com/watch?v=Q0rsdXZTBx0
 author:
@@ -16,11 +16,9 @@ tags:
 La soledad es una poderosa herramienta, por eso es tan peligrosa. Mal empleada, te puede destruir; pero si logras dominarla, es el camino a convertirte en quien realmente eres.
 
 Si te interesa donar a esta locura, entra aquí:
-
 https://www.patreon.com/MIGALA
 
 O puedes suscribirte a Bookmate con nuestro código. Tendrás 30 días de libros gratis y te amaremos mucho por hacerlo:
-
 https://es.bookmate.com/code?promo=Migala
 
 ## Transcript

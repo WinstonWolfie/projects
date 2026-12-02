@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Zero-product property"
 source: "https://en.wikipedia.org/wiki/Zero-product_property"
 author:
@@ -29,15 +29,11 @@ Note that if ${\displaystyle A}$ satisfies the zero-product property, and if ${\
 	$$
 	{\displaystyle M={\begin{pmatrix}1&-1\\0&0\end{pmatrix}}}
 	$$
-
 	 and ${\displaystyle N={\begin{pmatrix}0&1\\0&1\end{pmatrix}},}$ then
-
 	$$
 	{\displaystyle MN={\begin{pmatrix}1&-1\\0&0\end{pmatrix}}{\begin{pmatrix}0&1\\0&1\end{pmatrix}}={\begin{pmatrix}0&0\\0&0\end{pmatrix}}=0,}
 	$$
-
 	 yet neither ${\displaystyle M}$ nor ${\displaystyle N}$ is zero.
-
 - The ring of all [functions](https://en.wikipedia.org/wiki/Function_(mathematics) "Function (mathematics)") ${\displaystyle f:[0,1]\to \mathbb {R} }$, from the [unit interval](https://en.wikipedia.org/wiki/Unit_interval "Unit interval") to the [real numbers](https://en.wikipedia.org/wiki/Real_number "Real number"), has nontrivial zero divisors: there are pairs of functions which are not identically equal to zero yet whose product is the zero function. In fact, it is not hard to construct, for any *n* ≥ 2, functions ${\displaystyle f_{1},\ldots ,f_{n}}$, none of which is identically zero, such that ${\displaystyle f_{i}\,f_{j}}$ is identically zero whenever ${\displaystyle i\neq j}$.
 - The same is true even if we consider only continuous functions, or only even infinitely [smooth functions](https://en.wikipedia.org/wiki/Smooth_function "Smooth function"). On the other hand, [analytic functions](https://en.wikipedia.org/wiki/Analytic_function "Analytic function") have the zero-product property.
 
@@ -54,11 +50,9 @@ If however ${\displaystyle R}$ is not an integral domain, then the conclusion ne
 ## More properties
 
 In a [ring](https://en.wikipedia.org/wiki/Ring_(mathematics) "Ring (mathematics)") or, more generally, in a [rng](https://en.wikipedia.org/wiki/Rng_(algebra) "Rng (algebra)") (ring without [multiplicative identity](https://en.wikipedia.org/wiki/Multiplicative_identity "Multiplicative identity")) ⁠ ${\displaystyle R}$ ⁠, the multiplication has the (left) [cancellation property](https://en.wikipedia.org/wiki/Cancellation_property "Cancellation property") if, for every nonzero element ⁠ ${\displaystyle a\in R}$ ⁠ one has
-
 $$
 {\displaystyle ab=ac\implies b=c}
 $$
-
  for every ⁠ ${\displaystyle b\in R}$ ⁠ and ⁠ ${\displaystyle c\in R}$ ⁠. The [distributive property](https://en.wikipedia.org/wiki/Distributive_property "Distributive property") ⁠ ${\displaystyle a(b-c)=ab-ac}$ ⁠ implies that a ring or rng has the zero product property [if and only if](https://en.wikipedia.org/wiki/If_and_only_if "If and only if") its multiplication has the left cancellation.
 
 If ⁠ ${\displaystyle R}$ ⁠ is a [commutative ring](https://en.wikipedia.org/wiki/Commutative_ring "Commutative ring") or a commutative rng with the zero-product property, one can define *fractions* similarly as for the [definition of rational number](https://en.wikipedia.org/wiki/Rational_number#Formal_construction "Rational number"). These fractions form a [field](https://en.wikipedia.org/wiki/Field_(mathematics) "Field (mathematics)") called the [field of fractions](https://en.wikipedia.org/wiki/Field_of_fractions "Field of fractions") of ⁠ ${\displaystyle R}$ ⁠.

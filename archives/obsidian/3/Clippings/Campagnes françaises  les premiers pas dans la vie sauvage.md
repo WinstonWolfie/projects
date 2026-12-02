@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Campagnes françaises : les premiers pas dans la vie sauvage"
 source: https://www.youtube.com/watch?v=c7KTdTh7sLI
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 gutenberg: "[[A Selection from the Discourses of Epictetus with the Encheiridion]]"
 book-file:
   - "[[The Complete Works - Handbook, Discourses, and Fragments (Epictetus, Waterfield).epub]]"

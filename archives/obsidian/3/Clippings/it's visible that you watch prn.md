@@ -1,4 +1,4 @@
-﻿---
+---
 title: it's visible that you watch p*rn
 source: https://www.youtube.com/watch?v=HYrRYCSRxdE
 author:
@@ -14,13 +14,10 @@ tags:
 ![](https://www.youtube.com/watch?v=HYrRYCSRxdE)
 
 What is the price are you willing to pay for your addiction?
-
 Everything that consumes you without your conscious permission, is a form of abuse.
-
 No shame will set you free but understanding what causes you to pay with your life and abilities in exchange for fake worth and temporary happiness will be the only way to get out of it.
 
 No judgment here, just love, care and awareness.
-
 Hanni
 
 ## Transcript

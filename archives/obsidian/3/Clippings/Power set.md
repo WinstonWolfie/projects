@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Power set"
 source: "https://en.wikipedia.org/wiki/Power_set"
 author:
@@ -73,13 +73,11 @@ For example, the power set of a set with three elements, has:
 - C(3, 3) = 1 subset with 3 elements (the original set itself).
 
 Using this relationship, we can compute |2 <sup><i>S</i></sup> | using the formula:
-
 $$
 {\displaystyle \left|2^{S}\right|=\sum _{k=0}^{|S|}{\binom {|S|}{k}}}
 $$
 
 Therefore, one can deduce the following identity, assuming | *S* | = *n*:
-
 $$
 {\displaystyle \left|2^{S}\right|=2^{n}=\sum _{k=0}^{n}{\binom {n}{k}}}
 $$

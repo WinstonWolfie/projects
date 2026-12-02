@@ -1,4 +1,4 @@
-﻿---
+---
 title: Interview with Matthieu Ricard
 source: https://www.takingcharge.csh.umn.edu/interview-matthieu-ricard
 author:

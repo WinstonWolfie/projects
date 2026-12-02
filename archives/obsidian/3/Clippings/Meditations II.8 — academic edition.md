@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.8 — academic edition
 source: https://readaurelius.org/passage/2/8
 author:

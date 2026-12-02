@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditation Through Masturbation? Osho Destroys the Biggest Taboo
 source: https://www.youtube.com/watch?v=hO8coD5Zzkc
 author:

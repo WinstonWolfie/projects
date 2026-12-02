@@ -1,4 +1,4 @@
-﻿---
+---
 title: video games are literature now (and they have been for ages)
 source: https://www.youtube.com/watch?v=Q_wVDpTyHIs
 author:

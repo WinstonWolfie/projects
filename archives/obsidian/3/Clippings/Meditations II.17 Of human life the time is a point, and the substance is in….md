@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Meditations II.17: "Of human life the time is a point, and the substance is in…"'
 source: https://readaurelius.org/passage/2/17
 author:

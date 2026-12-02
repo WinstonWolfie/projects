@@ -1,4 +1,4 @@
-﻿---
+---
 wikipedia: https://en.wikipedia.org/wiki/Leonhard_Euler
 created: 2026-09-09
 tags:

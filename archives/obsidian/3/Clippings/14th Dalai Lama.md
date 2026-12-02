@@ -1,4 +1,4 @@
-﻿---
+---
 title: 14th Dalai Lama
 source: https://en.wikipedia.org/wiki/14th_Dalai_Lama
 author:

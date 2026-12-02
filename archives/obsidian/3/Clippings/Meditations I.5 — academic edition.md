@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations I.5 — academic edition"
 source: "https://readaurelius.org/passage/1/5"
 author:

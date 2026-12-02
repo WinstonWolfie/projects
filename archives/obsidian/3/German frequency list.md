@@ -1,4 +1,4 @@
-﻿---
+---
 tags:
   - de
   - frequency-list

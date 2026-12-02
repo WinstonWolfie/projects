@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations II.6 — academic edition
 source: https://readaurelius.org/passage/2/6
 author:

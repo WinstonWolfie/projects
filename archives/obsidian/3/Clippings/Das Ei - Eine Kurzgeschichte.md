@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Das Ei - Eine Kurzgeschichte"
 source: "https://www.youtube.com/watch?v=VmHAuMGJwe4"
 author:
@@ -13,15 +13,11 @@ tags:
 ![](https://www.youtube.com/watch?v=VmHAuMGJwe4)
 
 Das Ei
-
 Eine Kurzgeschichte von Andy Weir
-
 Animiert von Kurzgesagt
 
 Vielen Dank an Andy Weir, dass wir seine Kurzgeschichte "Das Ei" animieren durften.
-
 Das Original wurde hier veröffentlicht:
-
 http://www.galactanet.com/oneoff/theegg\_de\_mod.html
 
 Dinge erklärt – Kurzgesagt ist ein Wissenschaftskanal der komplexe Themen aus Weltraumforschung, Physik, Biologie, Politik, Philosophie und Technik einfach und verständlich in animierter Form erklärt.

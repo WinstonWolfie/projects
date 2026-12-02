@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Sally Clark"
 source: "https://en.wikipedia.org/wiki/Sally_Clark"
 author:

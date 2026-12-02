@@ -1,4 +1,4 @@
-﻿---
+---
 title: Parakolouthēsis — tracking the movements of one's own soul
 source: https://readaurelius.org/exercise/parakolouthesis
 author:

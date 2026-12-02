@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Ench. 33
 source: "[[Enchiridion of Epictetus]]"

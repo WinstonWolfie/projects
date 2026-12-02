@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Buffett
 created: 2026-10-19

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Permutation"
 source: "https://en.wikipedia.org/wiki/Permutation"
 author:
@@ -40,19 +40,15 @@ Permutations played an important role in the [cryptanalysis of the Enigma machin
 In mathematics texts it is customary to denote permutations using lowercase Greek letters.[^19]
 
 A permutation can be defined as a [bijection](https://en.wikipedia.org/wiki/Bijection "Bijection") (an invertible mapping, a one-to-one and onto function) from a set *S* to itself:
-
 $$
 {\displaystyle \sigma :S\ {\stackrel {\sim }{\longrightarrow }}\ S.}
 $$
-
  The [identity permutation](https://en.wikipedia.org/wiki/Identity_permutation "Identity permutation") is defined by ${\displaystyle \sigma (x)=x}$ for all elements ${\displaystyle x\in S},$ and can be denoted by the number ${\displaystyle 1},$[^1] by ${\displaystyle {\text{id}}={\text{id}}_{S}},$ or by a single 1-cycle (x).[^20] [^21]
 
 The set of all permutations of a set with *n* elements forms the [symmetric group](https://en.wikipedia.org/wiki/Symmetric_group "Symmetric group") ${\displaystyle S_{n}},$ where the [group operation](https://en.wikipedia.org/wiki/Group_operation "Group operation") is [composition of functions](https://en.wikipedia.org/wiki/Composition_of_functions "Composition of functions"). Thus for two permutations ${\displaystyle \sigma }$ and ${\displaystyle \tau }$ in the group ${\displaystyle S_{n}},$ their product ${\displaystyle \pi =\sigma \tau }$ is defined by
-
 $$
 {\displaystyle \pi (i)=\sigma (\tau (i)).}
 $$
-
  Composition is usually written without a dot or other sign. In general, composition of two permutations is not [commutative](https://en.wikipedia.org/wiki/Commutative "Commutative"); that is, typically the permutations ${\displaystyle \tau \sigma }$ and ${\displaystyle \sigma \tau }$ are not equal.
 
 As a bijection from a set to itself, a permutation is a function that *performs* a rearrangement of a set, termed an *active permutation* or *substitution*. An older viewpoint sees a permutation as an ordered arrangement or list of all the elements of *S*, called a *passive permutation*.[^22] According to this definition, all permutations in [§ One-line notation](#One-line_notation) are passive. This meaning is subtly distinct from how passive (i.e. *alias*) is used in [Active and passive transformation](https://en.wikipedia.org/wiki/Active_and_passive_transformation "Active and passive transformation") and elsewhere,[^23] [^24] which would consider all permutations open to passive interpretation (regardless of whether they are in one-line notation, two-line notation, etc.).
@@ -118,33 +114,24 @@ To write down the permutation ${\displaystyle \sigma }$ in cycle notation, one p
 Also, it is common to omit 1-cycles, since these can be inferred: for any element *x* in *S* not appearing in any cycle, one implicitly assumes ${\displaystyle \sigma (x)=x}.$[^31]
 
 Following the convention of omitting 1-cycles, one may interpret an individual cycle as a permutation which fixes all the elements not in the cycle (a [cyclic permutation](https://en.wikipedia.org/wiki/Cyclic_permutation "Cyclic permutation") having only one cycle of length greater than 1). Then the list of disjoint cycles can be seen as the composition of these cyclic permutations. For example, the one-line permutation ${\displaystyle \sigma =265431}$ can be written in cycle notation as:
-
 $$
 {\displaystyle \sigma =(126)(35)(4)=(126)(35).}
 $$
-
  This may be seen as the composition ${\displaystyle \sigma =\kappa _{1}\kappa _{2}}$ of cyclic permutations
-
 $$
 {\displaystyle \kappa _{1}=(126)=(126)(3)(4)(5),\quad \kappa _{2}=(35)=(35)(1)(2)(4)(6).}
 $$
-
  While permutations in general do not commute, disjoint cycles do; for example:
-
 $$
 {\displaystyle \sigma =(126)(35)=(35)(126).}
 $$
-
  Also, each cycle can be rewritten from a different starting point; for example,
-
 $$
 {\displaystyle \sigma =(126)(35)=(261)(53).}
 $$
-
  Thus one may write the disjoint cycles of a given permutation in many different ways.
 
 A convenient feature of cycle notation is that inverting the permutation is given by reversing the order of the elements in each cycle. For example,
-
 $$
 {\displaystyle \sigma ^{-1}=\left({\vphantom {A^{2}}}(126)(35)\right)^{-1}=(621)(53).}
 $$
@@ -157,11 +144,9 @@ Any permutation has a particular choice of cycle notation which is useful in man
 - the cycles are sorted in *increasing* order of their first element, not omitting 1-cycles.
 
 For example,
-
 $$
 {\displaystyle (513)(6)(827)(94)}
 $$
-
  is a permutation of ${\displaystyle S=\{1,2,\ldots ,9\}}$ in canonical cycle notation ([Miklós Bóna](https://en.wikipedia.org/wiki/Mikl%C3%B3s_B%C3%B3na "Miklós Bóna") 's terminology).[^26] [Richard Stanley](https://en.wikipedia.org/wiki/Richard_P._Stanley "Richard P. Stanley") calls this the *standard representation*,[^33] and Martin Aigner uses *standard form*.[^30] [Sergey Kitaev](https://en.wikipedia.org/wiki/Sergey_Kitaev "Sergey Kitaev") also uses the "standard form" terminology, but reverses both choices; that is, each cycle lists its minimal element first, and the cycles are sorted in decreasing order of their minimal elements.[^34]
 
 ### Composition of permutations
@@ -241,13 +226,10 @@ The sign of a permutation is equal to the determinant of its [permutation matrix
 ### Matrix representation
 
 A *permutation matrix* is an [*n* × *n* matrix](https://en.wikipedia.org/wiki/Square_matrix "Square matrix") that has exactly one entry 1 in each column and in each row, and all other entries are 0. There are several ways to assign a permutation matrix to a permutation of {1, 2,..., *n* }. One natural approach is to define ${\displaystyle L_{\sigma }}$ to be the [linear transformation](https://en.wikipedia.org/wiki/Linear_map "Linear map") of ${\displaystyle \mathbb {R} ^{n}}$ which permutes the [standard basis](https://en.wikipedia.org/wiki/Standard_basis "Standard basis") ${\displaystyle \{\mathbf {e} _{1},\ldots ,\mathbf {e} _{n}\}}$ by ${\displaystyle L_{\sigma }(\mathbf {e} _{j})=\mathbf {e} _{\sigma (j)}},$ and define ${\displaystyle M_{\sigma }}$ to be its matrix. That is, ${\displaystyle M_{\sigma }}$ has its *j* <sup>th</sup> column equal to the n × 1 column vector ${\displaystyle \mathbf {e} _{\sigma (j)}}:$ its (*i*, *j*) entry is 1 if *i* = *σ* (*j*), and 0 otherwise. Since composition of linear mappings is described by [matrix multiplication](https://en.wikipedia.org/wiki/Matrix_multiplication "Matrix multiplication"), it follows that this construction is compatible with composition of permutations:
-
 $$
 {\displaystyle M_{\sigma }M_{\tau }=M_{\sigma \tau }.}
 $$
-
  For example, the one-line permutations ${\displaystyle \sigma =213,\ \tau =231}$ have product ${\displaystyle \sigma \tau =132},$ and the corresponding matrices are:
-
 $$
 {\displaystyle M_{\sigma }M_{\tau }={\begin{pmatrix}0&1&0\\1&0&0\\0&0&1\end{pmatrix}}{\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix}}={\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}}=M_{\sigma \tau }.}
 $$
@@ -285,7 +267,6 @@ A *record* or *left-to-right maximum* of a permutation *σ* is an element *i* su
 ### Foata's transition lemma
 
 [Foata](https://en.wikipedia.org/wiki/Dominique_Foata "Dominique Foata") 's *fundamental bijection* transforms a permutation σ with a given canonical cycle form into the permutation ${\displaystyle f(\sigma )={\hat {\sigma }}}$ whose one-line notation has the same sequence of elements with parentheses removed.[^33] [^54] For example:
-
 $$
 {\displaystyle \sigma =(513)(6)(827)(94)={\begin{pmatrix}1&2&3&4&5&6&7&8&9\\3&7&5&9&1&6&8&2&4\end{pmatrix}},}
 $$
@@ -301,7 +282,6 @@ The following table shows ${\displaystyle {\hat {\sigma }}}$ and σ for the six 
 $$
 {\displaystyle {\begin{array}{l|l}{\hat {\sigma }}=f(\sigma )&\sigma =f^{-1}({\hat {\sigma }})\\\hline \mathbf {123} =(\,1\,)(\,2\,)(\,3\,)&123=\mathbf {(\,1\,)(\,2\,)(\,3\,)} \\\mathbf {132} =(\,1\,)(\,3\,2\,)&132=\mathbf {(\,1\,)(\,3\,2\,)} \\\mathbf {213} =(\,2\,1\,)(\,3\,)&213=\mathbf {(\,2\,1\,)(\,3\,)} \\\mathbf {231} =(\,3\,1\,2\,)&321=\mathbf {(\,2\,)(\,3\,1\,)} \\\mathbf {312} =(\,3\,2\,1\,)&231=\mathbf {(\,3\,1\,2\,)} \\\mathbf {321} =(\,2\,)(\,3\,1\,)&312=\mathbf {(\,3\,2\,1\,)} \end{array}}}
 $$
-
  As a first corollary, the number of *n* -permutations with exactly *k* records is equal to the number of *n* -permutations with exactly *k* cycles: this last number is the signless [Stirling number of the first kind](https://en.wikipedia.org/wiki/Stirling_number_of_the_first_kind "Stirling number of the first kind"), ${\displaystyle c(n,k)}.$ Furthermore, Foata's mapping takes an *n* -permutation with *k* weak exceedances to an *n* -permutation with *k* − 1 ascents.[^54] For example, (2)(31) = 321 has *k =* 2 weak exceedances (at index 1 and 2), whereas *f* (321) = 231 has *k* − 1 = 1 ascent (at index 1; that is, from 2 to 3).
 
 ### Inversions
@@ -325,7 +305,6 @@ $$
 The notation ${\displaystyle [n]_{q}!}$ denotes the [q-factorial](https://en.wikipedia.org/wiki/Q-factorial "Q-factorial"). This expansion commonly appears in the study of [necklaces](https://en.wikipedia.org/wiki/Necklace_(combinatorics) "Necklace (combinatorics)").
 
 Let ${\displaystyle \sigma \in S_{n},i,j\in \{1,2,\dots ,n\}}$ such that ${\displaystyle i<j}$ and ${\displaystyle \sigma (i)>\sigma (j)}.$ In this case, say the weight of the inversion ${\displaystyle (i,j)}$ is ${\displaystyle \sigma (i)-\sigma (j)}.$ Kobayashi (2011) proved the enumeration formula
-
 $$
 {\displaystyle \sum _{i<j,\sigma (i)>\sigma (j)}(\sigma (i)-\sigma (j))=|\{\tau \in S_{n}\mid \tau \leq \sigma ,\tau {\text{ is bigrassmannian}}\}}
 $$

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Polynomial ring"
 source: "https://en.wikipedia.org/wiki/Polynomial_ring"
 author:
@@ -309,11 +309,9 @@ These formal partial derivatives are important for defining the [Jacobian matrix
 ## Graded structure
 
 Every polynomial ring is a [graded ring](https://en.wikipedia.org/wiki/Graded_ring "Graded ring"): one can write the polynomial ring ${\displaystyle R=K[X_{1},\ldots ,X_{n}]}$ as a [direct sum](https://en.wikipedia.org/wiki/Direct_sum "Direct sum")
-
 $$
 {\displaystyle R=\bigoplus _{i=0}^{\infty }R_{i}}
 $$
-
  where ${\displaystyle R_{i}}$ is the subspace consisting of all [homogeneous polynomials](https://en.wikipedia.org/wiki/Homogeneous_polynomial "Homogeneous polynomial") of degree ${\displaystyle i}$ (along with the zero polynomial); then for any elements ${\displaystyle f\in R_{i}}$ and ${\displaystyle g\in R_{j}}$, their product ${\displaystyle fg}$ belongs to ${\displaystyle R_{i+j}}$.
 
 ## Univariate over a ring vs. multivariate
@@ -350,9 +348,7 @@ In this section, R is a commutative ring, K is a field, X denotes a single indet
 	$$
 	{\displaystyle \operatorname {gl} \,\dim R[X]=\dim R[X]=1+\operatorname {gl} \,\dim R=1+\dim R,}
 	$$
-
 	 where " ${\displaystyle \operatorname {gl} \,\dim }$ " denotes the [global dimension](https://en.wikipedia.org/wiki/Global_dimension "Global dimension").
-
 	- In particular, ${\displaystyle K[X_{1},\ldots ,X_{n}]}$ and ${\displaystyle \mathbb {Z} [X_{1},\ldots ,X_{n}]}$ are regular rings, ${\displaystyle \operatorname {gl} \,\dim \mathbb {Z} [X_{1},\ldots ,X_{n}]=n+1,}$ and ${\displaystyle \operatorname {gl} \,\dim K[X_{1},\ldots ,X_{n}]=n.}$ The latter equality is [Hilbert's syzygy theorem](https://en.wikipedia.org/wiki/Hilbert's_syzygy_theorem "Hilbert's syzygy theorem").
 
 ## Several indeterminates over a field
@@ -384,7 +380,6 @@ Then, Bézout's theorem states: Given n homogeneous polynomials of degrees ${\di
 ### Jacobian conjecture
 
 Let ${\displaystyle n>1}$ be a fixed integer and consider polynomials ${\displaystyle f_{1},\dots ,f_{n}}$ in variables ${\displaystyle X_{1},\dots ,X_{n}}$ with [coefficients](https://en.wikipedia.org/wiki/Coefficient "Coefficient") in a field ${\displaystyle K}$. Then we define a vector-valued function ${\displaystyle F:K^{n}\to K^{n}}$ by setting:
-
 $$
 {\displaystyle F(X_{1},\dots ,X_{n})=(f_{1}(X_{1},\dots ,X_{n}),\dots ,f_{n}(X_{1},\dots ,X_{n}))}
 $$

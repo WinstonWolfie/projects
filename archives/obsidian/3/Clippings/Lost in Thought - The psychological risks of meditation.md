@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Lost in Thought: The psychological risks of meditation"
 source: https://harpers.org/archive/2021/04/lost-in-thought-psychological-risks-of-meditation/
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Quaternion"
 source: "https://en.wikipedia.org/wiki/Quaternion"
 author:
@@ -18,11 +18,9 @@ Cayley graph of the quaternion group Q 8 showing the six cycles of multiplicatio
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), the **quaternions** form a [number system](https://en.wikipedia.org/wiki/Number_system "Number system") similar to the [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number"), with the usual [arithmetical operations](https://en.wikipedia.org/wiki/Arithmetical_operations "Arithmetical operations") of [addition](https://en.wikipedia.org/wiki/Addition "Addition"), [subtraction](https://en.wikipedia.org/wiki/Subtraction "Subtraction"), [multiplication](https://en.wikipedia.org/wiki/Multiplication "Multiplication"), and [division](https://en.wikipedia.org/wiki/Division_(mathematics) "Division (mathematics)"), but with four [real-number](https://en.wikipedia.org/wiki/Real_number "Real number") components instead of two. Unlike with the complex numbers, quaternion multiplication is not [commutative](https://en.wikipedia.org/wiki/Commutative "Commutative"), meaning that the result of multiplying two quaternions depends on their order. Quaternions can be used to represent [vectors](https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics) "Vector (mathematics and physics)") in [three-dimensional space](https://en.wikipedia.org/wiki/Three-dimensional_space "Three-dimensional space"), which provides a definition of the quotient of two vectors.[^9] [^10]
 
 Quaternions were first described by the Irish mathematician and physicist [William Rowan Hamilton](https://en.wikipedia.org/wiki/William_Rowan_Hamilton "William Rowan Hamilton") in 1843,[^11] [^12] and in his honor the set of all quaternions is conventionally denoted by ${\displaystyle \mathbb {H} }$ or **H**. A generic quaternion is usually represented in the form
-
 $$
 {\displaystyle a+b\,\mathbf {i} +c\,\mathbf {j} +d\,\mathbf {k} ,}
 $$
-
  where the coefficients a, b, c, d are real numbers, and 1, **i**, **j**, **k** are the *basis vectors* or *basis elements*.[^13]
 
 Quaternions are used in [pure mathematics](https://en.wikipedia.org/wiki/Pure_mathematics "Pure mathematics"), but also have practical uses in [applied mathematics](https://en.wikipedia.org/wiki/Applied_mathematics "Applied mathematics"), particularly for [calculations involving three-dimensional rotations](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation "Quaternions and spatial rotation"), such as in [three-dimensional computer graphics](https://en.wikipedia.org/wiki/3D_computer_graphics "3D computer graphics"), [computer vision](https://en.wikipedia.org/wiki/Computer_vision "Computer vision"), robotics, [magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging "Magnetic resonance imaging") [^14] and [crystallographic texture](https://en.wikipedia.org/wiki/Texture_(crystalline) "Texture (crystalline)") analysis.[^15] They can be used alongside other methods of rotation, such as [Euler angles](https://en.wikipedia.org/wiki/Euler_angles "Euler angles") and [rotation matrices](https://en.wikipedia.org/wiki/Rotation_matrix "Rotation matrix"), or as an alternative to them, depending on the application.
@@ -120,19 +118,16 @@ Thus the quaternions form a [division algebra](https://en.wikipedia.org/wiki/Div
 <table align="right"><caption><a href="https://en.wikipedia.org/wiki/Multiplication_table">Multiplication table</a></caption><tbody><tr><td width="15">↓ × →</td><th width="15">1</th><th width="15"><b>i</b></th><th width="15"><b>j</b></th><th width="15"><b>k</b></th></tr><tr><th>1</th><td>1</td><td><b>i</b></td><td><b>j</b></td><td><b>k</b></td></tr><tr><th><b>i</b></th><td><b>i</b></td><td>−1</td><td><b>k</b></td><td>− <b>j</b></td></tr><tr><th><b>j</b></th><td><b>j</b></td><td>− <b>k</b></td><td>−1</td><td><b>i</b></td></tr><tr><th><b>k</b></th><td><b>k</b></td><td><b>j</b></td><td>− <b>i</b></td><td>−1</td></tr><tr><td colspan="5">Non-commutativity is emphasized by colored squares</td></tr></tbody></table>
 
 The multiplication of the basis elements, **i**, **j**, and **k**, with 1 is defined by the fact that 1 is a [multiplicative identity](https://en.wikipedia.org/wiki/Multiplicative_identity "Multiplicative identity"). That is,
-
 $$
 {\displaystyle \mathbf {i} \,1=1\,\mathbf {i} =\mathbf {i} ,\qquad \mathbf {j} \,1=1\,\mathbf {j} =\mathbf {j} ,\qquad \mathbf {k} \,1=1\,\mathbf {k} =\mathbf {k} .}
 $$
 
 The remaining products that Hamilton used to define multiplication are:
-
 $$
 {\displaystyle \mathbf {i} ^{2}=\mathbf {j} ^{2}=\mathbf {k} ^{2}=\mathbf {i\;j\;k} =-1.}
 $$
 
 From these, the additional rules can be derived:
-
 $$
 {\displaystyle {\begin{aligned}\mathbf {i\,j} &=-\mathbf {j\,i} =\mathbf {k} ,\qquad \mathbf {j\,k} =-\mathbf {k\,j} =\mathbf {i} ,\qquad \mathbf {k\,i} =-\mathbf {i\,k} =\mathbf {j} .\end{aligned}}}
 $$
@@ -140,7 +135,6 @@ $$
 ### Center
 
 The [*center*](https://en.wikipedia.org/wiki/Center_(ring_theory) "Center (ring theory)") of a [noncommutative ring](https://en.wikipedia.org/wiki/Noncommutative_ring "Noncommutative ring") is the subring of elements c such that *cx* = *xc* for every x. The center of the quaternion algebra is the subfield of scalar quaternions. In fact, it is a part of the definition that the scalar quaternions belong to the center. Conversely, if *q* = *a* + *b* **i** + *c* **j** + *d* **k** belongs to the center, then
-
 $$
 {\displaystyle 0=\mathbf {i} \,q-q\,\mathbf {i} =2c\,\mathbf {i} \mathbf {j} +2d\,\mathbf {i} \mathbf {k} =2c\,\mathbf {k} -2d\,\mathbf {j} ,}
 $$
@@ -350,7 +344,6 @@ This representation has the following properties:
 	$$
 
 The representation in M(2,**C**) is not unique: A different convention, that preserves the direction of cyclic ordering between the quaternions and the Pauli matrices, is to choose
-
 $$
 {\displaystyle 1\mapsto \mathbf {I} ,\quad \mathbf {i} \mapsto -i\,\sigma _{1}=-\sigma _{2}\,\sigma _{3},\quad \mathbf {j} \mapsto -i\,\sigma _{2}=-\sigma _{3}\,\sigma _{1},\quad \mathbf {k} \mapsto -i\,\sigma _{3}=-\sigma _{1}\,\sigma _{2},}
 $$
@@ -442,23 +435,19 @@ $$
 This is an [injective](https://en.wikipedia.org/wiki/Injective_function "Injective function") [ring homomorphism](https://en.wikipedia.org/wiki/Ring_homomorphism "Ring homomorphism") from ${\displaystyle \mathbb {C} }$ to ${\displaystyle \mathbb {H} ,}$ which defines a field [isomorphism](https://en.wikipedia.org/wiki/Isomorphism "Isomorphism") from ${\displaystyle \mathbb {C} }$ onto its [image](https://en.wikipedia.org/wiki/Image_(mathematics) "Image (mathematics)"). The images of the embeddings corresponding to +q and −q are identical.
 
 Every non-real quaternion generates a [subalgebra](https://en.wikipedia.org/wiki/Subalgebra "Subalgebra") of the quaternions that is isomorphic to ${\displaystyle \mathbb {C} }$, and is thus a planar subspace of ${\displaystyle \mathbb {H} }$: write q as the sum of its scalar part and its vector part:
-
 $$
 {\displaystyle q=q_{s}+{\vec {q}}_{v}.}
 $$
 
 Decompose the vector part further as the product of its norm and its [versor](https://en.wikipedia.org/wiki/Versor "Versor"):
-
 $$
 {\displaystyle q=q_{s}+\lVert {\vec {q}}_{v}\rVert \cdot \mathbf {U} \,{\vec {q}}_{v}=q_{s}+\|{\vec {q}}_{v}\|\,{\frac {{\vec {q}}_{v}}{\|{\vec {q}}_{v}\|}}.}
 $$
 
 (This is not the same as ${\displaystyle q_{s}+\lVert q\rVert \cdot \mathbf {U} q.}$) The versor of the vector part of q, ${\displaystyle \mathbf {U} {\vec {q}}_{v},}$ is a right versor with –1 as its square. A straightforward verification shows that
-
 $$
 {\displaystyle a+bi\mapsto a+b\mathbf {U} {\vec {q}}_{v}}
 $$
-
  defines an injective [homomorphism](https://en.wikipedia.org/wiki/Algebra_homomorphism "Algebra homomorphism") of [normed algebras](https://en.wikipedia.org/wiki/Normed_algebra "Normed algebra") from ${\displaystyle \mathbb {C} }$ into the quaternions. Under this homomorphism, q is the image of the complex number ${\displaystyle q_{s}+\lVert {\vec {q}}_{v}\rVert i.}$
 
 As ${\displaystyle \mathbb {H} }$ is the [union](https://en.wikipedia.org/wiki/Union_(set_theory)#Arbitrary_unions "Union (set theory)") of the images of all these homomorphisms, one can view the quaternions as a [pencil of planes](https://en.wikipedia.org/wiki/Pencil_of_planes "Pencil of planes") intersecting on the [real line](https://en.wikipedia.org/wiki/Real_line "Real line"). Each of these [complex planes](https://en.wikipedia.org/wiki/Complex_plane "Complex plane") contains exactly one pair of [antipodal points](https://en.wikipedia.org/wiki/Antipodal_points "Antipodal points") of the sphere of square roots of minus one.

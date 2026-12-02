@@ -1,1 +1,1 @@
-Abbreviated ZFC. See [[Zermelo–Fraenkel set theory|ZF]] and [[Axiom of choice]].
+Abbreviated ZFC. See [[Zermelo–Fraenkel set theory|ZF]] and [[axiom of choice]].

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Simple group"
 source: "https://en.wikipedia.org/wiki/Simple_group"
 author:

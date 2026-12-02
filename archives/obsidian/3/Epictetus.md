@@ -1,4 +1,4 @@
-﻿---
+---
 book-file:
   - "[[The Complete Works - Handbook, Discourses, and Fragments (Epictetus, Waterfield).epub]]"
 z-lib: "[Complete Works (Waterfield)](https://reader.z-library.sk/read/7efac5cab980c149e42044b982f24e780af3393eec336cfa39798aa2bca4cffe/book/LvyZ0eWWOW/the-complete-works-handbook-discourses-and-fragments.html/the-complete-works-handbook-discourses-and-fragments.html?client_key=1fFLi67gBrNRP1j1iPy1&extension=epub&signature=350f3916d47aeb87711e5e0433fe22a36f6b1e4d77e6bdb8d5029e98ea005f06&download_location=https%3A%2F%2Fz-library.sk%2Fdl%2FaBbzdpbbB8&file_access_token=eyJleHAiOjE3ODk1MjYwMzcsInZlciI6IjEuMCIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJmaWxlX2FjY2VzcyIsImZpbGVfc2hhMjU2IjoiN2VmYWM1Y2FiOTgwYzE0OWU0MjA0NGI5ODJmMjRlNzgwYWYzMzkzZWVjMzM2Y2ZhMzk3OThhYTJiY2E0Y2ZmZSIsImFjY2Vzc19sZXZlbCI6ImZ1bGwiLCJpc19wdWJsaWMiOmZhbHNlLCJsaW5rX293bmVyIjozNDgyNzE3MH0.8JAw1zrSDjhvqRVeuSO9cbUlq42xYbObBBSkrNxPj0M)"

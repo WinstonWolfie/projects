@@ -1,4 +1,4 @@
-﻿---
+---
 title: Meditations of Marcus Aurelius, Book 2
 source: https://web.archive.org/web/20021126210346/http://www.slu.edu/colleges/AS/languages/classical/latin/tchmat/pedagogy/latinitas/ma/ma2.htm
 author:

@@ -1,4 +1,4 @@
-﻿---
+---
 aliases:
   - Civ3
 tags:

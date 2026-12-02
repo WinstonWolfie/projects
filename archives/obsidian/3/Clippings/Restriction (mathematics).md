@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Restriction (mathematics)"
 source: "https://en.wikipedia.org/wiki/Restriction_(mathematics)"
 author:
@@ -16,11 +16,9 @@ In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), [[res
 ## Formal definition
 
 Let ${\displaystyle f:E\to F}$ be a function from a [set](https://en.wikipedia.org/wiki/Set_(mathematics) "Set (mathematics)") ${\displaystyle E}$ to a set ${\displaystyle F.}$ If a set ${\displaystyle A}$ is a [subset](https://en.wikipedia.org/wiki/Subset "Subset") of ${\displaystyle E,}$ then the **restriction of** ${\displaystyle f}$ **to** ${\displaystyle A}$ is the function [^1]
-
 $$
 {\displaystyle {f|}_{A}:A\to F}
 $$
-
  given by ${\displaystyle {f|}_{A}(x)=f(x)}$ for ${\displaystyle x\in A.}$ Informally, the restriction of ${\displaystyle f}$ to ${\displaystyle A}$ is the same function as ${\displaystyle f,}$ but is only defined on ${\displaystyle A}$.
 
 If the function ${\displaystyle f}$ is thought of as a [relation](https://en.wikipedia.org/wiki/Relation_(mathematics) "Relation (mathematics)") ${\displaystyle (x,f(x))}$ on the [Cartesian product](https://en.wikipedia.org/wiki/Cartesian_product "Cartesian product") ${\displaystyle E\times F,}$ then the restriction of ${\displaystyle f}$ to ${\displaystyle A}$ can be represented by its [graph](https://en.wikipedia.org/wiki/Graph_of_a_function "Graph of a function"),
@@ -52,13 +50,10 @@ A *[linear extension](https://en.wikipedia.org/wiki/Linear_extension_of_a_functi
 ### Inverse functions
 
 For a function to have an inverse, it must be [one-to-one](https://en.wikipedia.org/wiki/Injective_function "Injective function"). If a function ${\displaystyle f}$ is not one-to-one, it may be possible to define a **partial inverse** of ${\displaystyle f}$ by restricting the domain. For example, the function
-
 $$
 {\displaystyle f(x)=x^{2}}
 $$
-
  defined on the whole of ${\displaystyle \mathbb {R} }$ is not one-to-one since ${\displaystyle x^{2}=(-x)^{2}}$ for any ${\displaystyle x\in \mathbb {R} .}$ However, the function becomes one-to-one if we restrict to the domain ${\displaystyle \mathbb {R} _{\geq 0}=[0,\infty ),}$ in which case
-
 $$
 {\displaystyle f^{-1}(y)={\sqrt {y}}.}
 $$

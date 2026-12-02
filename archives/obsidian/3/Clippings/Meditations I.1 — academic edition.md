@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Meditations I.1 — academic edition"
 source: "https://readaurelius.org/passage/1/1"
 author:

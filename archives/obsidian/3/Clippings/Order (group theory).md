@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Order (group theory)"
 source: "https://en.wikipedia.org/wiki/Order_(group_theory)"
 author:

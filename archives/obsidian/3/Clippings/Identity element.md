@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Identity element"
 source: "https://en.wikipedia.org/wiki/Identity_element"
 author:

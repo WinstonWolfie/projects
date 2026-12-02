@@ -1,4 +1,4 @@
-﻿---
+---
 title: συγγενής — TERM
 source: https://readaurelius.org/term/syngenes
 author:
