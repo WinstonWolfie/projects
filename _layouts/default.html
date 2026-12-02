@@ -122,7 +122,19 @@
           return;
         }
 
-        frontmatterBlock.textContent = frontmatter[1];
+        const urlPattern = /https?:\/\/[^\s"'<>]+/g;
+        const frontmatterText = frontmatter[1];
+        let cursor = 0;
+        let match;
+        while ((match = urlPattern.exec(frontmatterText)) !== null) {
+          frontmatterBlock.append(document.createTextNode(frontmatterText.slice(cursor, match.index)));
+          const link = document.createElement("a");
+          link.href = match[0];
+          link.textContent = match[0];
+          frontmatterBlock.append(link);
+          cursor = match.index + match[0].length;
+        }
+        frontmatterBlock.append(document.createTextNode(frontmatterText.slice(cursor)));
         frontmatterBlock.hidden = false;
       })
       .catch((error) => {
