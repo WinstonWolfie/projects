@@ -9,6 +9,7 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Pascal%27s_triangle%3B_binomial_distribution.svg/330px-Pascal%27s_triangle%3B_binomial_distribution.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
@@ -619,3 +620,4 @@ This distribution was derived by [Jacob Bernoulli](https://en.wikipedia.org/wiki
 [^45]: [Katz, Victor](https://en.wikipedia.org/wiki/Victor_J._Katz "Victor J. Katz") (2009). "14.3: Elementary Probability". *A History of Mathematics: An Introduction*. Addison-Wesley. p. 491. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-0-321-38700-4](https://en.wikipedia.org/wiki/Special:BookSources/978-0-321-38700-4 "Special:BookSources/978-0-321-38700-4").
 
 [^46]: [Mandelbrot, B. B.](https://en.wikipedia.org/wiki/Benoit_Mandelbrot "Benoit Mandelbrot"), Fisher, A. J., & Calvet, L. E. (1997). A multifractal model of asset returns. *3.2 The Binomial Measure is the Simplest Example of a Multifractal*
+{% endraw %}

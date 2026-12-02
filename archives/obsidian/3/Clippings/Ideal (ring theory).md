@@ -9,6 +9,7 @@ description:
 tags:
   - "clippings"
 ---
+{% raw %}
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), and more specifically in [ring theory](https://en.wikipedia.org/wiki/Ring_theory "Ring theory"), [[ideal]] Addition and subtraction of even numbers preserves evenness, and multiplying an even number by any integer (even or odd) results in an even number; these [closure](https://en.wikipedia.org/wiki/Closure_(mathematics) "Closure (mathematics)") and [absorption](https://en.wikipedia.org/wiki/Absorbing_element "Absorbing element") properties are the defining properties of an ideal. An ideal can be used to construct a [quotient ring](https://en.wikipedia.org/wiki/Quotient_ring "Quotient ring") in a way similar to how, in [group theory](https://en.wikipedia.org/wiki/Group_theory "Group theory"), a [normal subgroup](https://en.wikipedia.org/wiki/Normal_subgroup "Normal subgroup") can be used to construct a [quotient group](https://en.wikipedia.org/wiki/Quotient_group "Quotient group").
 
@@ -283,3 +284,4 @@ A **right ideal** is defined with the condition "⁠ ${\displaystyle r\otimes x\
 [^23]: ["intersection of ideals"](https://web.archive.org/web/20170116185829/http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.9.2/share/doc/Macaulay2/Macaulay2Doc/html/_intersection_spof_spideals.html). *www.math.uiuc.edu*. Archived from [the original](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.9.2/share/doc/Macaulay2/Macaulay2Doc/html/_intersection_spof_spideals.html) on 2017-01-16. Retrieved 2017-01-14.
 
 [^24]: [Atiyah & Macdonald (1969)](#CITEREFAtiyahMacdonald1969), Proposition 3.16.
+{% endraw %}
