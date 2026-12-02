@@ -1,7 +1,9 @@
 {% assign all_files = site.pages | concat: site.static_files %}
 {% assign paths = "" %}
 {% for file in all_files %}
-  {% assign path = file.path | remove_first: "/" %}
+  {% assign path = file.path %}
+  {% assign first_character = path | slice: 0 %}
+  {% if first_character == "/" %}{% assign path = path | remove_first: "/" %}{% endif %}
   {% unless path contains "assets/css/" %}
     {% assign paths = paths | append: path | append: "|" %}
   {% endunless %}
