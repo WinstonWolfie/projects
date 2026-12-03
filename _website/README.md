@@ -1,4 +1,4 @@
-The GitHub Pages workflow copies the configuration, pages and includes from
+The GitHub Pages workflow copies the configuration, pages, includes and layouts from
 this folder into a temporary build source. It also protects Markdown notes from
 Liquid in that copy, so notes do not need Liquid escape tags. Set the
 repository's Pages source to **GitHub Actions**. Notes in non-hidden

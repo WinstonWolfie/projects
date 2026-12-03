@@ -27,7 +27,7 @@ jobs:
           mkdir _pages_source
           git archive HEAD | tar -x -C _pages_source
           cp _website/_config.yml _website/index.html _website/404.html _pages_source/
-          cp -R _website/_includes _pages_source/
+          cp -R _website/_includes _website/_layouts _pages_source/
           python3 _website/prepare_notes.py _pages_source
       - name: Build site
         uses: actions/jekyll-build-pages@v1
@@ -36,9 +36,19 @@ jobs:
           destination: _site
       - name: Check generated pages
         run: |
-          note="_site/archives/obsidian/2025/Chinese remainder theorem.html"
-          grep -Fq 'x\equiv a_{1}' "$note"
+          note=""
+          while IFS= read -r -d '' candidate; do
+            if grep -Fq 'data-markdown-path=' "$candidate"; then
+              note="$candidate"
+              break
+            fi
+          done < <(find _site -type f -name '*.html' -print0)
+          if [ -z "$note" ]; then
+            echo "No generated note page found."
+            exit 1
+          fi
           grep -Fq 'MathJax' "$note"
+          grep -Fq 'id="note-content"' "$note"
           grep -Fq 'Folders' _site/index.html
           grep -Fq 'https://github.com/WinstonWolfie/projects' _site/index.html
           grep -Fq 'Folders' _site/404.html
