@@ -1,6 +1,6 @@
 ---
 title: "The Effects of Open-World and Fun, Accessible Games on Perceived Loneliness and Stoicism in Adults: Cross-Sectional Survey Study"
-source: https://games.jmir.org/2026/1/e89304#ref47
+source: https://games.jmir.org/2026/1/e89304
 author:
 published: 2026-06-17
 created: 2026-10-31
