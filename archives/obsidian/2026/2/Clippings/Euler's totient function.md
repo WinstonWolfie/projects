@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-{% raw %}
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/EulerPhi.svg/250px-EulerPhi.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
 
 The first thousand values of φ ( n ). The points on the top line represent p when is a prime number, which is − 1. 1
@@ -487,4 +486,3 @@ is true for all ${\displaystyle n\geq p_{120569}\#}$ where ${\displaystyle \gamm
 [^58]: Guy (2004) p.142
 
 [^59]: Broughan, Kevin (2017). *Equivalents of the Riemann Hypothesis, Volume One: Arithmetic Equivalents* (First ed.). Cambridge University Press. [ISBN](https://en.wikipedia.org/wiki/ISBN_(identifier) "ISBN (identifier)") [978-1-107-19704-6](https://en.wikipedia.org/wiki/Special:BookSources/978-1-107-19704-6 "Special:BookSources/978-1-107-19704-6"). Corollary 5.35
-{% endraw %}

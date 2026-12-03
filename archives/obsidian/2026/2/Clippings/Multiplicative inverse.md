@@ -9,7 +9,6 @@ description:
 tags:
   - "clippings"
 ---
-{% raw %}
 ![Graph showing the diagrammatic representation of limits approaching infinity](https://en.wikipedia.org/wiki/File:Reciprocal_function.png)
 
 The reciprocal function, {\\displaystyle y={\\tfrac {1}{x}}.} For every non-zero x coordinate, the corresponding y coordinate on the graph represents its multiplicative inverse. The graph forms a rectangular hyperbola.
@@ -165,4 +164,3 @@ The expansion of the reciprocal ${\displaystyle {\tfrac {1}{q}}}$ in any base ca
 [^2]: Anthony, Dr. ["Proof that INT(1/x)dx = lnx"](http://mathforum.org/library/drmath/view/53562.html). *Ask Dr. Math*. Drexel University. Retrieved 22 March 2013.
 
 [^3]: Mitchell, Douglas W., "A nonlinear random number generator with known, long cycle length", *[Cryptologia](https://en.wikipedia.org/wiki/Cryptologia "Cryptologia")* 17, January 1993, 55–62.
-{% endraw %}

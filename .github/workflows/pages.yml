@@ -1,0 +1,56 @@
+name: Build and deploy Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Test note preparation
+        run: python3 -m unittest discover -s _website
+      - name: Prepare build copy
+        run: |
+          mkdir _pages_source
+          git archive HEAD | tar -x -C _pages_source
+          cp _website/_config.yml _website/index.html _website/404.html _pages_source/
+          cp -R _website/_includes _pages_source/
+          python3 _website/prepare_notes.py _pages_source
+      - name: Build site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: _pages_source
+          destination: _site
+      - name: Check generated pages
+        run: |
+          note="_site/archives/obsidian/2025/Chinese remainder theorem.html"
+          grep -Fq 'x\equiv a_{1}' "$note"
+          grep -Fq 'MathJax' "$note"
+          grep -Fq 'Folders' _site/index.html
+          grep -Fq 'https://github.com/WinstonWolfie/projects' _site/index.html
+          grep -Fq 'Folders' _site/404.html
+          grep -Fq 'location.replace' _site/404.html
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -9,7 +9,6 @@ description:
 tags:
   - clippings
 ---
-{% raw %}
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics "Mathematics"), a **ring** is an [algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure "Algebraic structure") consisting of a set with two [binary operations](https://en.wikipedia.org/wiki/Binary_operation "Binary operation") typically called *addition* and *multiplication* and denoted like [addition](https://en.wikipedia.org/wiki/Addition "Addition") and [multiplication](https://en.wikipedia.org/wiki/Multiplication "Multiplication") of integers. They work similarly to integer addition and multiplication, except that multiplication in a ring does not need to be [commutative](https://en.wikipedia.org/wiki/Commutative "Commutative"). Ring [elements](https://en.wikipedia.org/wiki/Element_(mathematics) "Element (mathematics)") may be numbers such as integers or [complex numbers](https://en.wikipedia.org/wiki/Complex_number "Complex number"), but they may also be non-numerical objects such as [polynomials](https://en.wikipedia.org/wiki/Polynomial "Polynomial"), [square matrices](https://en.wikipedia.org/wiki/Square_matrices "Square matrices"), [functions](https://en.wikipedia.org/wiki/Function_(mathematics) "Function (mathematics)"), and [power series](https://en.wikipedia.org/wiki/Power_series "Power series").
 
 More formally, a ring is a set that is endowed with two binary operations (*addition* and *multiplication*) such that the ring is an [abelian group](https://en.wikipedia.org/wiki/Abelian_group "Abelian group") with respect to addition. The multiplication is [associative](https://en.wikipedia.org/wiki/Associative_property "Associative property"), is [distributive](https://en.wikipedia.org/wiki/Distributive_property "Distributive property") over the addition operation, and has a multiplicative [identity element](https://en.wikipedia.org/wiki/Identity_element "Identity element"). Some authors apply the term *ring* to a further generalization, often called a *[rng](https://en.wikipedia.org/wiki/Rng_(algebra) "Rng (algebra)")*, that omits the requirement for a multiplicative identity, and instead call the structure defined above a *ring with identity*.
@@ -682,4 +681,3 @@ In [algebraic topology](https://en.wikipedia.org/wiki/Algebraic_topology "Algebr
 [^57]: [Jacobson (2009)](#CITEREFJacobson2009)
 
 [^58]: Serre, p. 44
-{% endraw %}
