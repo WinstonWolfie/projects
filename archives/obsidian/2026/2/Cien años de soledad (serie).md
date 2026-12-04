@@ -8,5 +8,3 @@ tags:
   - tv-series
 ---
 S2E3
-
-![[árbol-genealógico-cien-años-de-soledad-netflix.png]]
