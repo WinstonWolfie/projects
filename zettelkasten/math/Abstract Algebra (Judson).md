@@ -4,6 +4,8 @@ src: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abst
 ---
 Outline:
 
+- [[group]]
 - [[homomorphism]]
+  - [[group homomorphism]]
 - [[Galois theory]]
   - [[field automorphism]]
