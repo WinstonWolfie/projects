@@ -5,6 +5,7 @@ src: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abst
 Outline:
 
 - [[group]]
+  - [[group of units of Zn]]
 - [[homomorphism]]
   - [[group homomorphism]]
 - [[Galois theory]]
