@@ -49,9 +49,9 @@ jobs:
           fi
           grep -Fq 'MathJax' "$note"
           grep -Fq 'id="note-content"' "$note"
-          grep -Fq 'Folders' _site/index.html
+          grep -Fq 'projects' _site/index.html
           grep -Fq 'https://github.com/WinstonWolfie/projects' _site/index.html
-          grep -Fq 'Folders' _site/404.html
+          grep -Fq 'projects' _site/404.html
           grep -Fq 'location.replace' _site/404.html
       - uses: actions/upload-pages-artifact@v3
 
