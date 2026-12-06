@@ -51,3 +51,9 @@ Ancient [[external]]s and modern externals aren't that different. In ancient tim
 AI may give an illusion of not wasting time. In ancient times our perceptions were skewed by other people. We lost our sense of the world and judgements with the hodge-podge of the crowd. In the modern world, our percetions are skewed by authorties. Textbooks, teachers, experts, professors, researchers, influencers, you name it. AI keeps the air of authority with ease.
 
 Build your [[inner citadel]], but keep your muscles relaxed.
+
+# 2026-12-06
+
+In modern times a very important skill is knowing what to ignore. So if an impression came up, ask yourself, can you do without it?
+
+In terms of note-taking and flashcard-making, what's not taken is more important.

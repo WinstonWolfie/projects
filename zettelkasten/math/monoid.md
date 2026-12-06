@@ -6,4 +6,6 @@ A monoid:
 - is associative
 - has an identity element
 
-Compare [[group]]: monoid lacks group's third requirement.
+Compare [[group]]: monoid lacks group's third requirement, invertibility.
+
+Natural numbers with addition form a monoid, not a group.

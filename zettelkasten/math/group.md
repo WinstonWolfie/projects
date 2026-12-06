@@ -10,7 +10,7 @@ A group:
 
 Examples:
 
-- [[integers mod n]] under addition modulo $n$
+- [[integers mod n]] with addition
 - symmetries of a triangle
   - [[symmetries of an equilateral triangle]]
 - symmetries of a rectangle
