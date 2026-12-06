@@ -6,6 +6,7 @@ Outline:
 
 - [[group]]
   - [[group of units of Zn]]
+  - [[subgroup]]
 - [[homomorphism]]
   - [[group homomorphism]]
 - [[Galois theory]]
