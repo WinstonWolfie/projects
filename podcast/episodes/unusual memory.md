@@ -7,4 +7,4 @@ about [[hyperthymesia]], and memory in general
 Inspiration:
 - [[The Woman Who Can't Forget]]
 - [[Moonwalking with Einstein]]
-  - one of my first sources about memory techniques, especially memory palace (the method of loci); I realised that I have been unconsciously using this technique
+  - a book about memory techniques. One of the first books I read in college. Quite an enjoyable book, has many stories.
