@@ -1,8 +1,8 @@
 ---
 date: 2026-12-05
 ---
-A ring:
+Ring axioms:
 
-- is an abelian [[group]] under addition
-- is a [[monoid]] under multiplication
-- multiplication distributes over addition
+- abelian [[group]] under addition
+- [[monoid]] under multiplication
+- distributivity

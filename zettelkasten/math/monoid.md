@@ -1,10 +1,10 @@
 ---
 date: 2026-12-06
 ---
-A monoid:
+Monoid axioms:
 
-- is associative
-- has an identity element
+- associativity
+- identity element
 
 Compare [[group]]: monoid lacks group's third requirement, invertibility.
 

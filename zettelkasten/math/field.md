@@ -1,25 +1,26 @@
 ---
 date: 2026-12-07
 ---
-A field:
+Field axioms:
 
-- is associative under addition and multiplication
-- is commutative under addition and multiplication
-- has additive identity 0 and multiplicative identity 1, and they are distinct
-- every element has an additive inverse
-- every nonzero element has a multiplicative inverse
-- multiplication distributes over addition
+1. associativity
+2. commutativity
+3. additive identity 0
+4. multiplicative identity 1 ($1 \neq 0$)
+5. additive inverse
+6. multiplicative inverse for each nonzero element
+7. distributivity
 
-More succinctly, a field:
+More succinctly:
 
-- is commutative under addition and multiplication
-- is a [[group]] under addition
-- nonzero elements form a group under multiplication
-- multiplication distributes over addition
+1. commutativity
+2. [[group]] under addition
+3. group under multiplication for nonzero elements
+4. distributivity
 
-Even more succinctly, a field:
+Even more succinctly:
 
-- is a [[zero ring|nonzero]] [[commutative ring]]
-- nonzero elements are invertible under multiplication
+1. [[zero ring|nonzero]] [[commutative ring]]
+2. multiplicative inverse for each nonzero element
 
-See: [[notes on field definition]]
+See: [[notes on field definitions]]

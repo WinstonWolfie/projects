@@ -9,13 +9,13 @@ In the note [[field]], we define a field in three ways:
   - associativity is not needed because group implies associativity
   - same goes for invertibility, also implied by group
 3. from a [[ring]]
-  - nonzero because in a zero ring, additive identity and multiplicative identity are not distinct 
-  - ring definition covers:
+  - nonzero because in a zero ring 0 = 1
+  - ring axioms cover:
     - abelian group:
-      - commutativity for addition
-      - associativity for addition
+      - commutativity for addition (*abelian* group)
+      - associativity for addition (group axiom)
     - [[monoid]]:
       - associativity for multiplication
   - [[commutative ring]] definition covers:
     - commutativity for multiplication
-  - finally, add invertibility, which is missing from monoid
+  - multiplicative inverse (not covered by any of the above, notably monoid)

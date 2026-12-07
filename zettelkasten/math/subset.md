@@ -2,9 +2,9 @@
 date: 2026-12-07
 src: https://en.wikipedia.org/wiki/Subset
 ---
-$A$ is a subset of $B$ is denoted by $A \subseteq B.$
+child: [[proper subset]]
 
-Formally, $(A\subseteq B)\iff \forall x\,(x\in A\implies x\in B).$
+$(A\subseteq B)\iff \forall x\,(x\in A\implies x\in B)$
 
 Properties:
 

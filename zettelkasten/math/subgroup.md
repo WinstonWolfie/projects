@@ -6,15 +6,16 @@ src:
 ---
 parent: [[group]]
 
-Suppose $H$ is a [[subset]] of $G.$
+$(H, \ast)$ is a subgroup of $(G, \ast)$ iff:
 
-$(H, \ast)$ is a subgroup of $(G, \ast)$ iff $(H, \ast)$ is a group.
+- $H$ is a [[subset]] of $G$
+- $(H, \ast)$ is a group
 
-Equivalently: $(H, \ast)$ is a subgroup of $(G, \ast)$ iff $H$ is:
+equivalently, $H$ is:
 
 - nonempty
 - closed under products and inverses
-  - equivalently: for every $a$ and $b$ in $H,$ $ab^{-1}$ is also in $H.$
+  - equivalently: for every $a$ and $b$ in $H,$ $ab^{-1}$ is also in $H$
 
 $H=\{e\}$ is the trivial subgroup.
 
