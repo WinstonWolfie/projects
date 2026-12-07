@@ -5,3 +5,4 @@ Resources:
 
 - number theory: [[Proof of Fermat Last Theorem FROM SCRATCH]]
 - abstract algebra: [[Abstract Algebra (Judson)]]
+- lean: [[Lean Game]]
