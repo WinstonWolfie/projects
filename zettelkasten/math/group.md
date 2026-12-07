@@ -34,4 +34,4 @@ Examples:
 
 Non-examples:
 
-- [[Z6]] with modular multiplication (2 has no multiplicative inverse)
+- [[Z6]] with multiplication (2 has no multiplicative inverse)

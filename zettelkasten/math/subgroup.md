@@ -1,6 +1,8 @@
 ---
 date: 2026-12-07
-src: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/03%3A_Groups/3.09%3A_Subgroups
+src:
+  - https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/03%3A_Groups/3.09%3A_Subgroups
+  - https://en.wikipedia.org/wiki/Subgroup
 ---
 parent: [[group]]
 
@@ -33,6 +35,6 @@ A subset $H$ of $G$ is a subgroup iff:
   - proof: by definition $H$ is a group
 3. if $h \in H,$ then $h^{-1} \in H$
   - proof:
-    - $\exists h' \in H$ such that $hh'=h'h=e$ by definition $H$ is a group
+    - $\exists h' \in H$ such that $hh'=h'h=e$ since $H$ is a group
     - $h' \in G$ by definition $H \subseteq G$
     - $h'=h^{-1}$ by uniqueness of inverses (see [[group]])
