@@ -57,3 +57,7 @@ Build your [[inner citadel]], but keep your muscles relaxed.
 In modern times a very important skill is knowing what to ignore. So if an impression came up, ask yourself, can you do without it?
 
 In terms of note-taking and flashcard-making, what's not taken is more important.
+
+# 2026-12-08
+
+What you have is what's in front of you—your breath, the current moment, and your action. Anything else was never yours and never will be. Your reputation, your accounts on the internet, your money, all externals.
