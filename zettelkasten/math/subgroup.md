@@ -21,7 +21,7 @@ $H=\{e\}$ is the trivial subgroup.
 
 If $H$ is a [[proper subset]], it's a proper subgroup.
 
-# Proposition
+## Proposition
 
 A subset $H$ of $G$ is a subgroup iff:
 

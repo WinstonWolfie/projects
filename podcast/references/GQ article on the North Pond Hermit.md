@@ -2,7 +2,7 @@
 date: 2026-11-25
 src: https://www.gq.com/story/the-last-true-hermit
 ---
-# Annotations  
+## Annotations  
 (24/11/2026 11:12:38)
 
 « Many victims of Knight’s thefts reported that their books were often stolen—from Tom Clancy potboilers to dense military histories to James Joyce’s Ulysses.  

@@ -2,9 +2,9 @@
 date: 2026-11-28
 doi: 10.1163/9789004217089
 ---
-# [[On Leisure|De Otio]]
+## [[On Leisure|De Otio]]
 
-## Annotations  
+### Annotations  
 (28/11/2026 08:16:35)
 
 « An overview of the work follows:

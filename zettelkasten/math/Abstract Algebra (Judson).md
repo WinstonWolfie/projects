@@ -7,6 +7,8 @@ Outline:
 - [[group]]
   - [[group of units of Zn]]
   - [[subgroup]]
+- [[cyclic group]]
+  - [[cyclic subgroup]]
 - [[homomorphism]]
   - [[group homomorphism]]
 - [[Galois theory]]

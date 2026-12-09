@@ -4,7 +4,7 @@ src: https://www.theguardian.com/science/2017/feb/08/total-recall-the-people-who
 ---
 about [[Jill Price]] and more people like her
 
-# Annotations  
+## Annotations  
 (29/11/2026 20:50:38)
 
 « “Whenever I see a date flash on the television (or anywhere else for that matter), I automatically go back to that day and remember where I was, what I was doing, what day it fell on and on and on and on and on. It is non-stop, uncontrollable and totally exhausting … Most have called it a gift but I call it a burden. I run my entire life through my head every day and it drives me crazy!!!” » ([McRobbie, 2017](zotero://select/library/items/H5W6Y4TV)) ([snapshot](zotero://open-pdf/library/items/X9RVT9E7?sel=p%3Anth-child(19)&annotation=ZJTWDFXA))

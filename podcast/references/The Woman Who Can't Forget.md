@@ -4,7 +4,7 @@ src: https://www.wired.com/2009/03/ff-perfectmemory/
 ---
 about [[Jill Price]]
 
-# Annotations  
+## Annotations  
 (29/11/2026 20:19:20)
 
 « She struggled in school, is no good at history before 1965, and seems genuinely miffed that she was once asked when the Magna Carta was signed ("Do I look like I'm 500 years old?"). » ([Marcus](zotero://select/library/items/3TUXYADZ)) ([snapshot](zotero://open-pdf/library/items/GXL3LFA6?sel=%23article_text%20%3E%20p%3Anth-child(6)&annotation=9TBNL5JM))

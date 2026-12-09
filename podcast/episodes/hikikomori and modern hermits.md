@@ -20,7 +20,7 @@ Sources:
     - Winston: This video feels distinctively Chinese—no detailed stories, just labels. Luckily there are more videos. In author's defence, the topic is highly personal, but nouns of psychology are incredibly boring. When you look into individual cases and get to know different people, they are so vastly different, each traumatised person is bound to have long and detailed stories. Alas, most memories are painful, and therapists are costly/hard to access.
   - https://www.bilibili.com/video/BV1bRWB6pEyh/?spm_id_from=333.1387.homepage.video_card.click&vd_source=0b76a612ee56b4efe0e4843970dd2a99
 
-# Notes
+## Notes
 
 This topic is quite personal for me. I have long had a tendency to withdrawl from people and had spent three years staying at home before college. The life stories of hermits, monks and nuns also fascinate me.
 

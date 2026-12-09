@@ -22,7 +22,7 @@ Additional ideas:
 
 Buddhism part could be extended in a potential new episode: [[dark side of meditation]].
 
-# Notes
+## Notes
 
 The "big three" Stoic philosophers has meanings for me personally:
 
