@@ -58,7 +58,7 @@
   <main>
     <header>
       <a href="{{ site.baseurl }}/">projects</a>
-      <h1>{{ note_name | escape }}</h1>
+      <pre>{{ page.path | escape }}</pre>
     </header>
     <pre id="frontmatter" hidden></pre>
     <article id="note-content">{{ content }}</article>
