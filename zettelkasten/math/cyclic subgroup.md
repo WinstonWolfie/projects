@@ -13,7 +13,7 @@ For any element $g$ in any group $G,$ one can form the subgroup that consists of
 
 ## Theorem
 
-$\langle g \rangle = \{ g^k \mid k \in {\mathbb Z} \}$ is a subgroup of $G.$
+$\langle g \rangle = \{ g^k \mid k \in {\mathbb Z} \}$ is a [[subgroup]] of $G.$
 
 ### Proof
 
