@@ -57,12 +57,22 @@
 <body data-markdown-path="{{ page.path | escape }}" data-baseurl="{{ site.baseurl | escape }}" data-revision="{{ site.github.build_revision | escape }}">
   <main>
     <header>
-      <a href="{{ site.baseurl }}/">projects</a>
-      <pre>{{ page.path | escape }}</pre>
+      <nav class="breadcrumbs">
+        <a href="{{ site.baseurl }}/">projects</a>
+        {%- assign parts = page.path | split: "/" -%}
+        {%- assign crumb = site.baseurl -%}
+        {%- for part in parts -%}
+          {%- assign crumb = crumb | append: "/" | append: part -%}
+          {%- if forloop.last -%}
+            /<span aria-current="page">{{ part | escape }}</span>
+          {%- else -%}
+            /<a href="{{ crumb }}/">{{ part | escape }}</a>
+          {%- endif -%}
+        {%- endfor -%}
+      </nav>
     </header>
     <pre id="frontmatter" hidden></pre>
     <article id="note-content">{{ content }}</article>
-    <p id="wiki-warning" role="status" hidden></p>
   </main>
   {% assign markdown_paths = "" %}
   {% for note in site.pages %}
@@ -74,7 +84,6 @@
   <script id="markdown-paths" type="application/json">{{ markdown_paths | split: "|" | jsonify }}</script>
   <script>
     const noteContent = document.getElementById("note-content");
-    const wikiWarning = document.getElementById("wiki-warning");
     const markdownPaths = JSON.parse(document.getElementById("markdown-paths").textContent).filter(Boolean);
     const normalizeTarget = (path) => path.toLowerCase().replace(/[‘’]/g, "'");
     const pathsByLowercase = new Map(markdownPaths.map((path) => [normalizeTarget(path), path]));
