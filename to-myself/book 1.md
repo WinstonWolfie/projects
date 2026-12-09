@@ -61,3 +61,7 @@ In terms of note-taking and flashcard-making, what's not taken is more important
 ## 2026-12-08
 
 What you have is what's in front of you—your breath, the current moment, and your action. Anything else was never yours and never will be. Your reputation, your accounts on the internet, your money, all externals.
+
+# 2026-12-09
+
+Learn what you love, learn it well. Just never expect you can beat AI.

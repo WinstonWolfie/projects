@@ -6,5 +6,7 @@ Outline:
 
 - [[FLT n3]]
 - [[FLT n4]]
-- [[calculus]]
-- complex analysis
+- [[calculus]] and [[complex analysis]]
+  - [[Taylor series]]
+  - [[Euler's formula]]
+  - [[n-th roots of unity]]
