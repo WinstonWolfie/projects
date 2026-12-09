@@ -25,7 +25,7 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
 ## [Chapter 2](https://www.poly-ed.com/wp-content/uploads/2020/09/Campbell-Biology-Chapter-2-The-Chemical-Context-of-Life.pdf)
 
 - [[chemistry]]
-  - [[elements-in-the-human-body]]
+  - [[elements-in-human-body]]
   - atom
     - isotope
       - [[radioactive-isotope]]
