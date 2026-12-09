@@ -26,16 +26,16 @@ If $H$ is a [[proper-subset]], it's a proper subgroup.
 A subset $H$ of $G$ is a subgroup iff:
 
 1. the identity $e$ of $G$ is in $H$
-  - goal: $e_H=e$ ($e$ is the identity of $G$)
-    - proof:
-      - $e_H e_H = e_H$
-      - $ee_H = e_H e = e_H$ by definition $e_H \in G$
-      - $ee_H = e_H e_H$
-      - $e =e_H$ by right hand cancellation
+    - goal: $e_H=e$ ($e$ is the identity of $G$)
+      - proof:
+        - $e_H e_H = e_H$
+        - $ee_H = e_H e = e_H$ by definition $e_H \in G$
+        - $ee_H = e_H e_H$
+        - $e =e_H$ by right hand cancellation
 2. if $h_1, h_2 \in H,$ then $h_1h_2 \in H$
-  - proof: by definition $H$ is a group
+    - proof: by definition $H$ is a group
 3. if $h \in H,$ then $h^{-1} \in H$
-  - proof:
-    - $\exists h' \in H$ such that $hh'=h'h=e$ since $H$ is a group
-    - $h' \in G$ by definition $H \subseteq G$
-    - $h'=h^{-1}$ by uniqueness of inverses (see [[group]])
+    - proof:
+      - $\exists h' \in H$ such that $hh'=h'h=e$ since $H$ is a group
+      - $h' \in G$ by definition $H \subseteq G$
+      - $h'=h^{-1}$ by uniqueness of inverses (see [[group]])

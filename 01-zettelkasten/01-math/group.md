@@ -8,12 +8,12 @@ Group axioms:
 
 1. associativity
 2. identity element
-  - consequences:
-    - the identity element is unique
-    - every group is nonempty (at least has one element)
-    - trivial group: singleton ${e}$ (cf. [[zero-ring]])
+    - consequences:
+      - the identity element is unique
+      - every group is nonempty (at least has one element)
+      - trivial group: singleton ${e}$ (cf. [[zero-ring]])
 3. inverse element
-  - consequence: for each $a,$ $a^{-1}$ is unique
+    - consequence: for each $a,$ $a^{-1}$ is unique
       - hypothesis: $a$ has both $b$ and $c$ as inverses
       - goal: $b=c$
       - proof:
