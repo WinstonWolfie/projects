@@ -4,9 +4,9 @@
 
 I have been journalling for a really long time. Like most journallers, I didn't publish them. Although, my journals were filled with reminders to myself, inspired by Marcus Aurelius' *Meditations*, which is a collection of thoughts and reminders throughout the last ten years of his life. I first read *Meditations* in around 2021, fell in love with its prose, metaphors, imageries and brutal openness. Of course, he did not intend them to be published, so the rare honesty isn't that much of a surprise.
 
-My past journals almost recorded no daily events, so not much privacy is involved, but the writings aren't good, in my opinion, and it does involve events with other people. Despite most people from the past years are out of my life now, I still need to protect their privacy, so that archive will not go online. This, however, will include my writings from now on (starting from Nov 2026). I'm not sure if writing this publically will affect my wording; I surely hope not. But if I notice thoughts of hiding myself arise, I shall always choose to be open and honest.
+My past journals almost recorded no daily events, so not much privacy is involved, but the writings aren't good, in my opinion, and it does involve events with other people. Despite most people from the past years are out of my life now, I still need to protect their privacy, so that archive will not go online. This, however, will include my writings from now on (starting from Nov 2026). I'm not sure if writing this publicly will affect my wording; I surely hope not. But if I notice thoughts of hiding myself arise, I shall always choose to be open and honest.
 
-I may edit them later, but I may just leave them as they are. Either way, they are my companions, my efforts and struggles to fulfill my duties and be a kinder person. My personal *Meditations*, so to speak.
+I might edit them later, but I might also just leave them as they are. Either way, they are my companions, my efforts and struggles to fulfill my duties and be a kinder person. My personal *Meditations*, so to speak.
 
 ## 2026-11-22
 
