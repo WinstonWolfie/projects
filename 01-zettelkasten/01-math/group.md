@@ -25,13 +25,13 @@ Group axioms:
 
 Examples:
 
-- [[zn]] with addition
+- [$\mathbb{Z}_n$](zn.md) with addition
 - symmetries of a triangle
   - [[symmetries-equilateral-triangle]]
 - symmetries of a rectangle
-- [[z5]]
-- [[u8]]
+- [$\mathbb{Z}_5$](z5.md)
+- [$U(n)$](u8.md)
 
 Non-examples:
 
-- $\mathbb Z_6$ with multiplication (2 has no multiplicative inverse)
+- $\mathbb{Z}_6$ with multiplication (2 has no multiplicative inverse)

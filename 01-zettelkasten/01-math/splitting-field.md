@@ -13,4 +13,4 @@ This is splitting field's first purpose.
 
 ## Example
 
-Let $\omega=e^{2\pi i/n}$ be a [primitive $n$th root of unity](root-of-unity.md). Then its powers $1,\omega,\omega^2,\dots,\omega^{n-1}$ are exactly all the $n$th roots of unity. The polynomial $x^n-1$ has roots exactly the $n$th roots of unity. $\mathbb Q (\omega)$ is the smallest field over $\mathbb Q$ in which $x^n-1$ splits.
+Let $\omega=e^{2\pi i/n}$ be a [primitive $n$th root of unity](root-of-unity.md#primitive-nth-roots-of-unity). Then its powers $1,\omega,\omega^2,\dots,\omega^{n-1}$ are exactly all the $n$th roots of unity. The polynomial $x^n-1$ has roots exactly the $n$th roots of unity. $\mathbb Q (\omega)$ is the smallest field over $\mathbb Q$ in which $x^n-1$ splits.
