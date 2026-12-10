@@ -34,4 +34,4 @@ Examples:
 
 Non-examples:
 
-- [[z6]] with multiplication (2 has no multiplicative inverse)
+- $\mathbb Z_6$ with multiplication (2 has no multiplicative inverse)

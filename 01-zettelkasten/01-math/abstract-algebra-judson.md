@@ -9,6 +9,8 @@ Outline:
   - [[subgroup]]
 - [[cyclic-group]]
   - [[cyclic-subgroup]]
+  - multiplicative group of complex numbers
+    - [[root-of-unity]]
 - [[homomorphism]]
   - [[group-homomorphism]]
 - [[galois-theory]]

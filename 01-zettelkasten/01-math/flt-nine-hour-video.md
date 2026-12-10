@@ -9,4 +9,4 @@ src: https://www.youtube.com/watch?v=9f-hGSh8lF0
 - [[calculus]] and [[complex-analysis]]
   - [[taylor-series]]
   - [[euler-formula]]
-  - [[nth-roots-of-unity]]
+  - [[root-of-unity]]

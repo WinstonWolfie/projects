@@ -1,6 +1,8 @@
 ---
 date: 2026-12-07
 ---
+child: [[subfield]]
+
 Field axioms:
 
 1. associativity
