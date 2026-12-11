@@ -45,7 +45,9 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
     - [[hydrocarbon]]s
       - [[methane]] (CH<sub>4</sub>)
       - [[ethane]] (C<sub>2</sub>H<sub>6</sub>)
-      - [[ethylene|ethene (ethylene)]] (C<sub>2</sub>H<sub>4</sub>) (two carbon atoms are joined by a double bond; the molecule is flat)
+      - [[ethylene|ethene (ethylene)]] (C<sub>2</sub>H<sub>4</sub>)
+        - two carbon atoms are joined by a double bond
+        - all atoms attached to the two carbons are in the same plane; so ethene is flat, unlike methane and ethane
       - [[propane]] (one more carbon than ethane)
       - branching
         - [[butane]] (unbranched)
