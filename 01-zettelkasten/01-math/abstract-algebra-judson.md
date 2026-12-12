@@ -11,6 +11,8 @@ Outline:
   - [[cyclic-subgroup]]
   - multiplicative group of complex numbers
     - [[root-of-unity]]
+  - method of repeated squares
+- [[permutation-group]]
 - [[homomorphism]]
   - [[group-homomorphism]]
 - [[galois-theory]]
