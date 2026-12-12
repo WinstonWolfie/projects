@@ -77,8 +77,8 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
         - [[ribose]]: a component of RNA
         - [[ribulose]]: an intermediate in photosynthesis
       - hexoses: six-carbon sugars (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>)
-        - [[glucose]] aknd [[galactose]]: energy sources for organisms
-          - only differ
+        - [[glucose]] and [[galactose]]: energy sources for organisms
+          - only differ in the position of the hydroxyl group
         - [[fructose]]: an energy source for organisms
     - [[polysaccharide]]s
       - storage polysaccharides
