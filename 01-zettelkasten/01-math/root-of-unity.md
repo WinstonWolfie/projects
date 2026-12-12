@@ -8,6 +8,8 @@ $$
 \exp\left(\frac{2k\pi i}{n}\right)=\cos\frac{2k\pi}{n}+i\sin\frac{2k\pi}{n},\qquad k=0,1,\dots, n-1.
 $$
 
+Finite [[cyclic-group|cyclic groups]] consisting of $n$th roots of unity are the only proper [[closed-set|closed]] subgroups of the [[circle-group]].
+
 ## Primitive $n$th roots of unity
 
 A [[generator]] for the group of the $n$th root of unity is called a primitive $n$th root of unity. Equivalently, $n$ is primitive if

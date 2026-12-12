@@ -13,7 +13,7 @@ A cyclic group is a group [[generator|generated]] by a single element $G= \langl
 
 ![[6th-roots-of-unity.webp]]
 
-Figure: 6th complex roots of unity form a cyclic group under multiplication. Note that $z$ is a generator but $z^2$ is not.
+Figure: 6th [[root-of-unity|roots of unity]] form a cyclic group under multiplication. Note that $z$ is a generator but $z^2$ is not.
 
 ## Theorem
 
