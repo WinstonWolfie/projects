@@ -62,13 +62,16 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
 ## [Ch. 5](https://www.poly-ed.com/wp-content/uploads/2020/09/Campbell-Biology-Chapter-5-The-Structure-and-Function-of-Large-Biological-Molecules.pdf)
 
 - macromolecules
+  - polymers
+    - connecting monomers: [[dehyration-reaction]]
+    - diassembling monomers: [[hydrolysis]]
   - [[sugar]]s
     - trademarks of a sugar
       - has a [[carbonyl-group]] (C=O)
         - depending on the location of the carbonyl group, a sugar is either
           - an [[aldose]] (eg, [[glucose]]), or
           - a [[ketose]] (eg, [[fructose]])
-      - has multiple [[hydroxy-group|hydroxyl groups]] (−OH)
+      - has multiple [[hydroxyl-group|hydroxyl groups]] (−OH)
     - [[monosaccharide]]s
       - trioses: three-carbon sugars (C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>)
         - [[glyceraldehyde]]: an initial breakdown product of glucose
@@ -89,12 +92,21 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
         - chitin: the carbohydrate used by arthropods to build their exoskeletons
   - [[lipid]]s
     - [[fat]]s
+      - constructed from:
+        - [[glycerol]]
+        - [[fatty-acid|fatty acids]]
+      - in making fat, three fatty acids molecules are joined to glycerol by an ester linkage, a bond formed by a dehydration reaction between a [[hydroxyl-group]] and a [[carboxyl-group]]
+        - result: [[triacylglycerol]]
     - [[phospholipid]]s
+      - similar to fat, but has only two fatty acids attached to glycerol rather than three
+      - the third hydroxyl group of glycerol is joined to a phosphate group
+        - phosphate group is hydrophilic
     - [[steroid]]s
       - [[cholesterol]]
   - [[protein]]s
     - [[amino-acid]]
     - [[polypeptide]]s
+      - when two amino acids are positioned so that the [[carboxyl-group]] of one is adjacent to the [[amino-group]] of the other, they can be joined by a dehydration reaction
   - [[nucleic-acid]]s
     - two types
       - [[DNA]]
