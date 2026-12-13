@@ -95,7 +95,7 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
       - constructed from:
         - [[glycerol]]
         - [[fatty-acid|fatty acids]]
-      - in making fat, three fatty acids molecules are joined to glycerol by an ester linkage, a bond formed by a dehydration reaction between a [[hydroxyl-group]] and a [[carboxyl-group]]
+      - in making fat, three fatty acids molecules are joined to glycerol by an ester linkage, a bond formed by a dehydration reaction between a [[hydroxyl-group]] and a [[carboxyl-group]] (see [[glycerol-fatty-acids-triglyceride-dehydration.jpg]])
         - result: [[triacylglycerol]]
     - [[phospholipid]]s
       - similar to fat, but has only two fatty acids attached to glycerol rather than three
@@ -107,7 +107,7 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
     - [[amino-acid]]
     - [[polypeptide]]s
       - when two amino acids are positioned so that the [[carboxyl-group]] of one is adjacent to the [[amino-group]] of the other, they can be joined by a dehydration reaction
-  - [[nucleic-acid]]s
+  - [[nucleic-acid|nucleic acids]]
     - two types
       - [[DNA]]
       - [[RNA]]
