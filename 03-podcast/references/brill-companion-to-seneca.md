@@ -13,13 +13,13 @@ Ch. 1 (exordium): Seneca urges withdrawal from the vicious crowd into otium (1.1
 
 Ch. 2 (divisio): After asserting his independence from his Stoic predecessors (1.5), Seneca sets out to prove his position is in fact orthodox, dividing his discussion into two probationes: one may choose otium
 
-  1) from an early age before entering public life (a prima aetate: 2.1), or
-  2) after a long career of public service (emeritis stipendiis, pro ligatae aetatis: 2.2).
+    1) from an early age before entering public life (a prima aetate: 2.1), or
+    2) after a long career of public service (emeritis stipendiis, pro ligatae aetatis: 2.2).
 
 Ch. 3f.: Seneca first sets out a summary of the reasons (causae) why a Stoic might opt out of public service (ch. 3; cf. 6.1–4, 8.1–end), then seeks to establish positive arguments for withdrawal (ch. 4 f.):
 
-  first, there are two res publicae, the local (minor) and the cosmic (maior), the latter of which is served better in otio (4.2);
-  second, Nature has fashioned us for contemplation in addition to action (ch. 5).
+    first, there are two res publicae, the local (minor) and the cosmic (maior), the latter of which is served better in otio (4.2);
+    second, Nature has fashioned us for contemplation in addition to action (ch. 5).
 
 Ch. 6f.: Contemplation is not inactive: the exempla of the three Stoic scholarchs, Zeno, Cleanthes and Chrysippus, prove that one can better benefit humankind in otio than by participating in government (6.4f.). In fact, all philosophical schools involve contemplation to some degree (ch. 7).
 

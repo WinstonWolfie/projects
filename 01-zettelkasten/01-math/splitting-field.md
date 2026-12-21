@@ -5,9 +5,9 @@ A splitting field of a polynomial in a field $K$ is the smallest [[field-extensi
 
 Simply put, we can use it to find the smallest field that contain roots of a polynomial. For example, the splitting field of $x^2-2$ is $\mathbb Q (\sqrt 2).$ Key points are:
 
-- $x^2-2$ does not have roots in $\mathbb Q$
-- in $\mathbb R,$ its roots are $\sqrt 2$ and $-\sqrt 2$
-- the smallest field that contains $\sqrt 2$ and $-\sqrt 2$ is $\mathbb Q (\sqrt 2).$ See [[why-smallest-field-containing-sqrt2-is-q-sqrt2]].
+*   $x^2-2$ does not have roots in $\mathbb Q$
+*   in $\mathbb R,$ its roots are $\sqrt 2$ and $-\sqrt 2$
+*   the smallest field that contains $\sqrt 2$ and $-\sqrt 2$ is $\mathbb Q (\sqrt 2).$ See [[why-smallest-field-containing-sqrt2-is-q-sqrt2]].
 
 This is splitting field's first purpose.
 

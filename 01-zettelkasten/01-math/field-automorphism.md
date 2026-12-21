@@ -2,8 +2,8 @@
 date: 2026-12-05
 ---
 parents:
-- [[field]]
-- [[automorphism]]
+*   [[field]]
+*   [[automorphism]]
 
 Simply put, a field automorphism is a bijective map $\sigma$ that preserves addition and multiplication:
 
@@ -18,8 +18,8 @@ So it's a *symmetry* of the field: it rearranges its elements without breaking i
 
 Define $\sigma(a+b\sqrt 2)=a-b\sqrt 2.$ It can be proved that $\sigma$ preserves addition and multiplication by letting $x=a+b\sqrt2$ and $y=c+d\sqrt2.$ Automorphisms of $\mathbb Q (\sqrt 2)$ that fix $\mathbb Q$ are:
 
-1. the identity map $\mathrm {id}(a+b\sqrt 2)=a+b\sqrt 2$
-2. $\sigma.$
+1.  the identity map $\mathrm {id}(a+b\sqrt 2)=a+b\sqrt 2$
+2.  $\sigma.$
 
 Fixing $\mathbb Q$ means the rational part $a$ would not change in $\sigma:$
 

@@ -3,8 +3,8 @@ date: 2026-12-06
 ---
 Monoid axioms:
 
-- associativity
-- identity element
+*   associativity
+*   identity element
 
 Compare [[group]]: monoid lacks group's third requirement, invertibility.
 

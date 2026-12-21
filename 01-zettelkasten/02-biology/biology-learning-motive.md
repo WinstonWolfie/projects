@@ -1,7 +1,7 @@
 ---
 date: 2026-12-08
 tags:
-  - personal-thought
+    -   personal-thought
 ---
 # Why I wanted to learn biology
 

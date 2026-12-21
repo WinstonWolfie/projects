@@ -4,5 +4,5 @@ status: not discussed
 ---
 Sources/inspiration:
 
-- [[dark-side-of-mindfulness-atlantic-article]]
-- [[lost-in-thought-story-of-megan-vogt]]
+*   [[dark-side-of-mindfulness-atlantic-article]]
+*   [[lost-in-thought-story-of-megan-vogt]]

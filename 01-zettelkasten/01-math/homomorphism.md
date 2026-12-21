@@ -9,11 +9,11 @@ for every pair $x, y$ of elements of $A.$
 
 Examples (see https://en.wikipedia.org/wiki/Homomorphism#Definition):
 
-- [[semigroup-homomorphism]]
-- [[monoid-homomorphism]]
-- [[group-homomorphism]]
-- [[ring-homomorphism]]
-- [[linear-map]] (homomorphism for vector spaces)
-- [[module-homomorphism]]
-- [[algebra-homomorphism]]
-- exponential function $x\mapsto e^x$ which satisfies $e^{x+y} = e^xe^y$ (also an isomorphism since the inverse function natural logarithm satisfies $\ln(xy)=\ln(x)+\ln(y)$)
+*   [[semigroup-homomorphism]]
+*   [[monoid-homomorphism]]
+*   [[group-homomorphism]]
+*   [[ring-homomorphism]]
+*   [[linear-map]] (homomorphism for vector spaces)
+*   [[module-homomorphism]]
+*   [[algebra-homomorphism]]
+*   exponential function $x\mapsto e^x$ which satisfies $e^{x+y} = e^xe^y$ (also an isomorphism since the inverse function natural logarithm satisfies $\ln(xy)=\ln(x)+\ln(y)$)

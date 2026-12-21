@@ -1,4 +1,4 @@
 ---
 date: 2026-12-04
 ---
-- [[partial-derivative]]
+*   [[partial-derivative]]

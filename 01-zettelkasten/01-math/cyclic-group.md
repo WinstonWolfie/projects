@@ -1,8 +1,8 @@
 ---
 date: 2026-12-09
 src:
-  - https://en.wikipedia.org/wiki/Cyclic_group
-  - https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/04%3A_Cyclic_Groups/4.01%3A_Cyclic_Subgroups
+    -   https://en.wikipedia.org/wiki/Cyclic_group
+    -   https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/04%3A_Cyclic_Groups/4.01%3A_Cyclic_Subgroups
 ---
 parent: [[group]]  
 child: [[cyclic-subgroup]]

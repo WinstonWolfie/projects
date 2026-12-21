@@ -8,4 +8,4 @@ Every nonzero $k$ has an inverse in [$\mathbb{Z}_n$](zn.md), if $k$ is relativel
 
 Examples:
 
-- [$U(8)$](u8.md)
+*   [$U(8)$](u8.md)

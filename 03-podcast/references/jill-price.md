@@ -8,7 +8,7 @@ Her brain resembled those with OCD.
 
 Newspaper articles about her:
 
-- [[jill-price-wired-article]]
-- [[jill-price-and-hyperthymesiacs-guardian-article]]
+*   [[jill-price-wired-article]]
+*   [[jill-price-and-hyperthymesiacs-guardian-article]]
 
 A book about her is The Woman Who Can't Forget: The Extraordinary Story of Living with the Most Remarkable Memory Known to Science.

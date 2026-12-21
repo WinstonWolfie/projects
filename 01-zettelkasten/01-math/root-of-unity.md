@@ -22,7 +22,7 @@ If $n$ is a prime number, then all $n$th roots of unity except 1 are primitive. 
 
 ## Examples
 
-- [[3rd-roots-of-unity]]
-- [[4th-roots-of-unity]]
-- [[5th-roots-of-unity]]
-- [[6th-roots-of-unity]]
+*   [[3rd-roots-of-unity]]
+*   [[4th-roots-of-unity]]
+*   [[5th-roots-of-unity]]
+*   [[6th-roots-of-unity]]

@@ -4,16 +4,16 @@ src: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abst
 ---
 Outline:
 
-- [[group]]
-  - [[group-of-units-of-zn]]
-  - [[subgroup]]
-- [[cyclic-group]]
-  - [[cyclic-subgroup]]
-  - multiplicative group of complex numbers
-    - [[root-of-unity]]
-  - method of repeated squares (algorithm for computing large exponents in modular arithmetic)
-- [[permutation-group]]
-- [[homomorphism]]
-  - [[group-homomorphism]]
-- [[galois-theory]]
-  - [[field-automorphism]]
+*   [[group]]
+    *   [[group-of-units-of-zn]]
+    *   [[subgroup]]
+*   [[cyclic-group]]
+    *   [[cyclic-subgroup]]
+    *   multiplicative group of complex numbers
+        *   [[root-of-unity]]
+    *   method of repeated squares (algorithm for computing large exponents in modular arithmetic)
+*   [[permutation-group]]
+*   [[homomorphism]]
+    *   [[group-homomorphism]]
+*   [[galois-theory]]
+    *   [[field-automorphism]]

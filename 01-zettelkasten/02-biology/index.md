@@ -5,4 +5,4 @@ also see: [[biology-learning-motive]]
 
 Resource:
 
-- [[campbell-biology]]
+*   [[campbell-biology]]
