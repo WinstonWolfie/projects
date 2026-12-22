@@ -75,3 +75,7 @@ What you have is what's in front of you—your breath, the current moment, and y
 # 2026-12-09
 
 Learn what you love, learn it well. Just never expect you can beat AI.
+
+# 2026-12-22
+
+I started telling myself stop running away since college, yet it's still my instinct. Giving yourself orders never works.
