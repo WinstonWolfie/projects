@@ -18,3 +18,4 @@ Outline:
     *   multiplication
         *   `mul_zero : a * 0 = 0`
         *   `mul_succ : a * succ b = a * b + a`
+    *   implication
