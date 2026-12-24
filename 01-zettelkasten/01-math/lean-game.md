@@ -4,7 +4,7 @@ src: https://adam.math.hhu.de/
 ---
 Outline:
 
-*   natural number game
+*   [natural number game](https://adam.math.hhu.de/g/leanprover-community/nng4)
     *   natural number
         *   0 : ℕ
         *   succ (n : ℕ) : ℕ

@@ -11,7 +11,7 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
         *   [[butterfly-nectar]]
     *   themes
         *   [[emergence|emergent properties]]
-            *   eg, photosynthesis occurs in an intact [[chloroplast]], it will not take place in a disorganized test-tube mixture of [[chlorophyll]] and other chloroplast molecules
+            *   eg, [[photosynthesis]] occurs in an intact [[chloroplast]], it will not take place in a disorganized test-tube mixture of [[chlorophyll]] and other chloroplast molecules
             *   [[system-biology]]: the exploration of biological system by analysing the interactions among its parts
         *   [[genetics]]
         *   transfer and transformation of energy and matter
@@ -32,7 +32,7 @@ src: https://faculty.ksu.edu.sa/sites/default/files/reference%20Campbell%20Biolo
                 *   [[pet-scan]]
     *   molecule
 
-## Ch. 3: water
+## [Ch. 3](https://www.poly-ed.com/wp-content/uploads/2020/09/Campbell-Biology-Chapter-3-Water-and-Life.pdf): water
 
 ## [Ch. 4](https://www.poly-ed.com/wp-content/uploads/2020/09/Campbell-Biology-Chapter-4-Carbon-and-the-Molecular-Diversity-of-Life.pdf)
 
