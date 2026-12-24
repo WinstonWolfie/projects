@@ -79,3 +79,7 @@ Learn what you love, learn it well. Just never expect you can beat AI.
 # 2026-12-22
 
 I started telling myself stop running away since college, yet it's still my instinct. Giving yourself orders never works.
+
+# 2026-12-24
+
+Singing is his nature. Being loud is their nature. People's nature isn't that different from physics, say gravity or momentum. So being angry at their noise is the same as yelling at the sun for rising from the east each day.
