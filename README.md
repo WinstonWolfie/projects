@@ -2,4 +2,4 @@ Things I intend to work in public.
 
 Now mostly working on the podcast on [my YouTube channel](http://www.youtube.com/@winston-opengarage).
 
-My [Stoic style](https://en.wikipedia.org/wiki/Meditations) journals and related notes are in *to-myself*; currently writing [[book-1|To myself, book 1]].
+My [Stoic style](https://en.wikipedia.org/wiki/Meditations) journals and related notes are in *to-myself*; currently writing [[book-1|book 1]].
