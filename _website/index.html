@@ -18,9 +18,10 @@ layout: null
     }
   </style>
 </head>
-<body>
+<body data-baseurl="{{ site.baseurl | escape }}" data-revision="{{ site.github.build_revision | escape }}">
   {% capture readme_content %}{% include_relative README.md %}{% endcapture %}
-  {{ readme_content | markdownify }}
+  <article id="note-content">{{ readme_content | markdownify }}</article>
+  {% include note-links.html %}
 
   {% include folder-tree.html %}
   <p><a class="source-button" href="https://github.com/WinstonWolfie/projects">View source on GitHub</a></p>
