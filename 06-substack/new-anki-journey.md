@@ -6,7 +6,7 @@ I stopped using Anki in the beginning of 2021, making a full switch to SuperMemo
 
 In the end of 2026, I restart using Anki, with a mindful mindset, and having fun with exploration. I'm focusing on building a solid foundation of certain fields of study, namely languages and math. I also intend to type out many cards myself, unlike in SuperMemo, where I pretty much always did cloze deletion.
 
-Yomitan was really helpful. I got started with switching to Firefox, since I always used Language Reactor and Google Translator extensions to learn languages, and these two do not work on Firefox. Tinkering with Yomitan, I thought clipping words to Anki might be fun. It was. The algorithm was completely different than six years ago, dictionaries are great, and I just reignited my love for reading in different languages.
+Yomitan was really helpful. I got started with switching to Firefox, since I always used Language Reactor and Google Translator extensions to learn languages, and these two do not work on Firefox. Tinkering with Yomitan, I thought clipping words to Anki might be fun. It was. The algorithm was completely different than six years ago, dictionaries are great, and I just reignited my love for reading in different languages. I find it's kind of humourous that I started trying Anki again simply because I got tired of Chromium browsers.
 
 I also started learning Lean, properly. Previously I just read codes. For people who don't know, it's essentially automated math proving, so no human verification is needed; that was how Riemann hypothesis was proved, and that's why as of now, no human understands it. Anyway, playing Lean games was fun, and I made some notes, simply with cloze deletion of proofs.
 
