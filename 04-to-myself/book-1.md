@@ -83,3 +83,7 @@ I started telling myself stop running away since college, yet it's still my inst
 # 2026-12-24
 
 Singing is his nature. Being loud is their nature. People's nature isn't that different from physics, say gravity or momentum. So being angry at their noise is the same as yelling at the sun for rising from the east each day.
+
+# 2026-12-27
+
+All rotten people are motivated by pleasure, and all great people are motivated by various things, maybe include pleasure, but definitely not exhaustive. This proves pleasure is simply an [[indifferent]].
