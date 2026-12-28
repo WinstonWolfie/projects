@@ -1,7 +1,7 @@
 ---
 date: 2026-12-20
 ---
-GregTech is addictive. I think the core is tier-based progression. That's probably why GT5 is the most popular version (two major community fork is based on it).
+GregTech is addictive. I think the core is tier-based progression. That's probably why [[gt-5]] is the most popular version (two major community fork is based on it).
 
 Yet it took the sandbox elements out of it. Instead of having multiple choices, you have few. Real-life industrial revolution had few breakthroughs, yet many inventions, in economy, chemistry, engineering, you name it.
 
