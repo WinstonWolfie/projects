@@ -87,3 +87,7 @@ Singing is his nature. Being loud is their nature. People's nature isn't that di
 # 2026-12-27
 
 All rotten people are motivated by pleasure, and all great people are motivated by various things, maybe include pleasure, but definitely not exhaustive. This proves pleasure is simply an [[indifferent]].
+
+# 2026-12-28
+
+Friction helps you be a better man.
