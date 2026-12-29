@@ -31,7 +31,7 @@ A subset $H$ of $G$ is a subgroup iff:
             *   $e_H e_H = e_H$
             *   $ee_H = e_H e = e_H$ by definition $e_H \in G$
             *   $ee_H = e_H e_H$
-            *   $e =e_H$ by right hand cancellation
+            *   $e = e_H$ by right hand cancellation[^1]
 2.  if $h_1, h_2 \in H,$ then $h_1h_2 \in H$
     *   proof: by definition $H$ is a group
 3.  if $h \in H,$ then $h^{-1} \in H$
@@ -39,3 +39,5 @@ A subset $H$ of $G$ is a subgroup iff:
         *   $\exists h' \in H$ such that $hh'=h'h=e$ since $H$ is a group
         *   $h' \in G$ by definition $H \subseteq G$
         *   $h'=h^{-1}$ by uniqueness of inverses (see [[group]])
+
+[^1]: Left/right hand cancellation works in groups because every element has an inverse. See: [[mul-cancel-proof-lean]].
