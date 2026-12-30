@@ -11,3 +11,5 @@ Books:
 
 *   [[history-of-technology-1]]
 *   [[cambridge-history-of-science-1]]
+*   [[cambridge-history-of-science-6]]
+*   [[uses-of-life-history-of-biotechnology]]
