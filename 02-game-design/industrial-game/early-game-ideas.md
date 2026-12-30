@@ -5,4 +5,6 @@ Ancient people had limited ways to observe biological systems, but they sure did
 
 Players can start making new stuff rather early in this way, but the quantity must be miserable, so they have motivation to explore new "magic systems" or progress technology.
 
+A useful source of inspiration could be the modpack [SevTech: Ages](https://github.com/DarkPacks/SevTech-Ages).
+
 See [[list-of-useful-early-philsophies]].

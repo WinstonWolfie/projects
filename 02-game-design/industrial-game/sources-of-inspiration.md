@@ -5,7 +5,7 @@ Probably most inspiration can come from games. I want people to have fun, not be
 
 *   [[terrafirmagreg]]: realism, no magic; although tier-progression system is a big no-no
 *   [[vintage-story]]: early game; it itself was inspired by [[terrafirmacraft]]
-*   [[gt-6]]: industry and how the tier-progression system was less emphasised
+*   [[gt-6]]: early game material manipulation and how the tier-progression system was less emphasised
 
 Books:
 
